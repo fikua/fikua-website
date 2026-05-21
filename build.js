@@ -1,10 +1,16 @@
 const fs = require('fs');
 const path = require('path');
 
-const DIST = path.join(__dirname, 'dist');
-const SRC = path.join(__dirname, 'src');
-const ASSETS = path.join(__dirname, 'assets');
+const ROOT = __dirname;
+const DIST = path.join(ROOT, 'dist');
+const SRC = path.join(ROOT, 'src');
+const ASSETS = path.join(ROOT, 'assets');
+const TEMPLATES = path.join(ROOT, 'templates');
+const CONTENT = path.join(ROOT, 'content');
 const SITE_URL = 'https://fikua.com';
+
+const LANGS = ['en', 'es', 'ca'];
+const DEFAULT_LANG = 'en';
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
@@ -21,6 +27,23 @@ function copyDir(src, dest) {
   }
 }
 
+function render(template, vars) {
+  let out = template;
+  for (const [key, value] of Object.entries(vars)) {
+    out = out.replaceAll(`{{${key}}}`, value ?? '');
+  }
+  return out;
+}
+
+function readFile(p) {
+  return fs.readFileSync(p, 'utf-8');
+}
+
+function loadContent(lang) {
+  const file = path.join(CONTENT, `${lang}.json`);
+  return JSON.parse(readFile(file));
+}
+
 function build() {
   console.log('Building fikua.com...');
 
@@ -29,35 +52,154 @@ function build() {
 
   copyDir(ASSETS, path.join(DIST, 'assets'));
 
-  for (const file of fs.readdirSync(SRC)) {
-    if (!file.endsWith('.html')) continue;
-    fs.copyFileSync(path.join(SRC, file), path.join(DIST, file));
+  const baseTemplate = readFile(path.join(TEMPLATES, 'base.html'));
+  const homeTemplate = readFile(path.join(TEMPLATES, 'home.html'));
+  const legalTemplate = readFile(path.join(TEMPLATES, 'legal.html'));
+
+  const allPages = [];
+  const today = new Date().toISOString().split('T')[0];
+
+  for (const lang of LANGS) {
+    const c = loadContent(lang);
+    const langDir = path.join(DIST, lang);
+    ensureDir(langDir);
+
+    const otherLangs = LANGS.filter(l => l !== lang);
+    const langSwitcher = otherLangs
+      .map(l => `<a href="/${l}/" hreflang="${l}">${langName(l)}</a>`)
+      .join('');
+
+    const baseVars = {
+      lang,
+      site_url: SITE_URL,
+      lang_current: lang.toUpperCase(),
+      lang_switcher: langSwitcher,
+      nav_home: c.nav.home,
+      nav_legal: c.nav.legal,
+      nav_privacy: c.nav.privacy,
+      route_legal: c.routes.legal,
+      route_privacy: c.routes.privacy,
+      footer_tagline: c.footer.tagline,
+      footer_location: c.footer.location,
+      footer_legal: c.footer.legal,
+      footer_privacy: c.footer.privacy,
+      footer_lab: c.footer.lab,
+      footer_copy: c.footer.copy,
+      year: new Date().getFullYear().toString(),
+    };
+
+    function renderPage(content, vars) {
+      return render(baseTemplate, { ...baseVars, ...vars, content });
+    }
+
+    // --- Home ---
+    const homeContent = render(homeTemplate, {
+      hero_eyebrow: c.hero.eyebrow,
+      hero_title: c.hero.title,
+      hero_lead: c.hero.lead,
+      hero_cta_primary: c.hero.cta_primary,
+      hero_cta_secondary: c.hero.cta_secondary,
+      what_title: c.what.title,
+      what_p1: c.what.p1,
+      what_p2: c.what.p2,
+      principles_title: c.principles.title,
+      principle_1_title: c.principles.items[0].title,
+      principle_1_body: c.principles.items[0].body,
+      principle_2_title: c.principles.items[1].title,
+      principle_2_body: c.principles.items[1].body,
+      principle_3_title: c.principles.items[2].title,
+      principle_3_body: c.principles.items[2].body,
+      areas_title: c.areas.title,
+      lab_title: c.areas.lab.title,
+      lab_badge: c.areas.lab.badge,
+      lab_p1: c.areas.lab.p1,
+      lab_p2: c.areas.lab.p2,
+      lab_link: c.areas.lab.link,
+      soon_title: c.areas.soon.title,
+      soon_body: c.areas.soon.body,
+      contact_title: c.contact.title,
+      contact_body: c.contact.body,
+      contact_email_label: c.contact.email_label,
+    });
+
+    const homeHtml = renderPage(homeContent, {
+      page_title: c.meta.title,
+      page_description: c.meta.description,
+      page_url: `${SITE_URL}/${lang}/`,
+      active_home: 'active',
+      active_legal: '',
+      active_privacy: '',
+    });
+    fs.writeFileSync(path.join(langDir, 'index.html'), homeHtml);
+    allPages.push({ url: `/${lang}/`, lang });
+
+    // --- Aviso Legal ---
+    const legalContent = render(legalTemplate, {
+      page_heading: c.legal.title,
+      page_body: c.legal.body,
+    });
+    const legalDir = path.join(langDir, c.routes.legal);
+    ensureDir(legalDir);
+    const legalHtml = renderPage(legalContent, {
+      page_title: `${c.legal.title} | Fikua`,
+      page_description: c.legal.title,
+      page_url: `${SITE_URL}/${lang}/${c.routes.legal}/`,
+      active_home: '',
+      active_legal: 'active',
+      active_privacy: '',
+    });
+    fs.writeFileSync(path.join(legalDir, 'index.html'), legalHtml);
+    allPages.push({ url: `/${lang}/${c.routes.legal}/`, lang });
+
+    // --- Privacidad ---
+    const privacyContent = render(legalTemplate, {
+      page_heading: c.privacy.title,
+      page_body: c.privacy.body,
+    });
+    const privacyDir = path.join(langDir, c.routes.privacy);
+    ensureDir(privacyDir);
+    const privacyHtml = renderPage(privacyContent, {
+      page_title: `${c.privacy.title} | Fikua`,
+      page_description: c.privacy.title,
+      page_url: `${SITE_URL}/${lang}/${c.routes.privacy}/`,
+      active_home: '',
+      active_legal: '',
+      active_privacy: 'active',
+    });
+    fs.writeFileSync(path.join(privacyDir, 'index.html'), privacyHtml);
+    allPages.push({ url: `/${lang}/${c.routes.privacy}/`, lang });
   }
 
-  const today = new Date().toISOString().split('T')[0];
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>${SITE_URL}/</loc>
-    <lastmod>${today}</lastmod>
-  </url>
-</urlset>`;
+  // --- Root index.html: language detection redirect ---
+  const rootIndex = readFile(path.join(SRC, 'index.html'));
+  fs.writeFileSync(path.join(DIST, 'index.html'), rootIndex);
+
+  // --- 404 page ---
+  const notFound = readFile(path.join(SRC, '404.html'));
+  fs.writeFileSync(path.join(DIST, '404.html'), notFound);
+
+  // --- sitemap.xml ---
+  const sitemapEntries = allPages
+    .map(p => `  <url>\n    <loc>${SITE_URL}${p.url}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`)
+    .join('\n');
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries}\n</urlset>`;
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemap);
 
-  const robots = `User-agent: *
-Allow: /
-
-Sitemap: ${SITE_URL}/sitemap.xml
-`;
+  // --- robots.txt ---
+  const robots = `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`;
   fs.writeFileSync(path.join(DIST, 'robots.txt'), robots);
 
-  console.log('Built to dist/');
+  console.log(`Built ${allPages.length + 2} pages to dist/`);
+}
+
+function langName(code) {
+  return { en: 'English', es: 'Español', ca: 'Català' }[code] || code;
 }
 
 if (process.argv.includes('--watch')) {
   build();
   console.log('Watching for changes...');
-  for (const dir of [SRC, ASSETS]) {
+  for (const dir of [SRC, ASSETS, TEMPLATES, CONTENT]) {
     if (!fs.existsSync(dir)) continue;
     fs.watch(dir, { recursive: true }, () => {
       console.log('Change detected, rebuilding...');

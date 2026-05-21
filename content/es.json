@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Fikua — Estudio de producto digital",
+    "description": "Del suajili fichua, revelar. Construimos software que convierte lo complejo en producto. No somos un proveedor de identidad digital."
+  },
+  "nav": {
+    "home": "Inicio",
+    "legal": "Aviso legal",
+    "privacy": "Privacidad"
+  },
+  "routes": {
+    "legal": "aviso-legal",
+    "privacy": "privacidad"
+  },
+  "hero": {
+    "eyebrow": "Del suajili fichua — revelar, sacar a la luz.",
+    "title": "Estudio de producto digital",
+    "lead": "Construimos software propio que convierte lo complejo en algo que se puede ver, usar y entender. Trabajamos en pocas áreas a la vez. La curiosidad y los problemas reales deciden el resto.",
+    "cta_primary": "Áreas de trabajo",
+    "cta_secondary": "Hablemos"
+  },
+  "what": {
+    "title": "Qué hacemos",
+    "p1": "En suajili, <em>ficha</em> significa esconder. <em>Fichua</em> es su opuesto: destapar lo escondido. Esa es la operación que define a Fikua.",
+    "p2": "Hay tecnología que vive en especificaciones densas, documentos opacos y procesos que nadie entiende del todo. Nuestro trabajo es convertir esa complejidad en producto: código que se ejecuta, interfaces que se entienden, herramientas que se usan."
+  },
+  "principles": {
+    "title": "Principios",
+    "items": [
+      { "title": "Problema antes que solución", "body": "Partimos de problemas reales y documentados, no de tecnologías de moda." },
+      { "title": "Especificación como verdad", "body": "Cuando construimos contra un estándar, el estándar manda. Cuando construimos contra un mercado, lo manda la evidencia." },
+      { "title": "Producto, no servicio", "body": "Construimos software propio. No vendemos horas — vendemos resultado." }
+    ]
+  },
+  "areas": {
+    "title": "Áreas de trabajo",
+    "lab": {
+      "title": "Laboratorio de identidad digital",
+      "badge": "No comercial · Solo investigación",
+      "p1": "Un laboratorio abierto donde estudiamos y reproducimos los protocolos de la OpenID Foundation para identidad digital: OID4VCI, OID4VP, SD-JWT VC. Alineado con eIDAS 2.0 y EUDI ARF 2.8.",
+      "p2": "Es un espacio de aprendizaje y exploración técnica — no es un producto ni un servicio. Fikua no ofrece trabajo comercial en identidad digital. El laboratorio existe solo para leer las specs, ejecutar el código y compartir hallazgos abiertamente.",
+      "link": "Visita el laboratorio"
+    },
+    "soon": {
+      "title": "Próximamente",
+      "body": "Nuevos productos en desarrollo. Las próximas áreas de trabajo se anunciarán aquí. Si quieres saber cuándo publicamos, escríbenos a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
+    }
+  },
+  "contact": {
+    "title": "Hablemos",
+    "body": "Para preguntas sobre Fikua, futuros productos o colaboraciones no relacionadas con servicios de identidad digital, escríbenos. No aceptamos trabajos en el ámbito de la identidad digital.",
+    "email_label": "hola@fikua.com"
+  },
+  "footer": {
+    "tagline": "Estudio de producto digital",
+    "location": "Barcelona",
+    "legal": "Aviso legal",
+    "privacy": "Privacidad",
+    "lab": "Laboratorio",
+    "copy": "Todos los derechos reservados."
+  },
+  "legal": {
+    "title": "Aviso legal",
+    "body": "<h2>Titular del sitio</h2><p>En cumplimiento del artículo 10 de la Ley 34/2002 de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSI-CE), se facilitan los siguientes datos de identificación:</p><ul><li><strong>Titular:</strong> Oriol Canadés Díez</li><li><strong>NIF:</strong> 47173554W</li><li><strong>Domicilio:</strong> Provincia de Barcelona, España</li><li><strong>Correo de contacto:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Sitio web:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua es actualmente un proyecto personal sin actividad económica registrada. No se realiza facturación bajo este nombre en este momento.</p><h2>Objeto del sitio</h2><p>Este sitio ofrece información general sobre Fikua y sobre un laboratorio no comercial dedicado a protocolos de identidad digital. Nada de lo publicado constituye una oferta comercial ni un contrato de servicios.</p><h2>Propiedad intelectual</h2><p>Todos los contenidos del sitio — textos, diseño, código — son propiedad de Oriol Canadés Díez salvo indicación contraria. Su reproducción, distribución o modificación requiere consentimiento previo y por escrito, salvo en el caso de citas breves con la correspondiente atribución.</p><h2>Responsabilidad</h2><p>El titular no asume responsabilidad por daños o perjuicios derivados del uso de este sitio, de la información publicada o de los enlaces a sitios de terceros.</p><h2>Legislación aplicable</h2><p>Este aviso se rige por la legislación española. Cualquier controversia se someterá a los juzgados y tribunales de Barcelona.</p><p><em>Última actualización: 2026-05-21</em></p>"
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "body": "<h2>Responsable del tratamiento</h2><p>El responsable del tratamiento de los datos de este sitio es Oriol Canadés Díez (NIF 47173554W), Provincia de Barcelona, España. Contacto: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>Qué datos recogemos</h2><p>Este sitio no utiliza actualmente cookies, formularios ni scripts de seguimiento. Los únicos datos personales que podemos recibir son los que decidas enviarnos al escribirnos a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — normalmente, nombre, dirección de correo y el contenido del mensaje.</p><h2>Analítica y formularios futuros</h2><p>Prevemos añadir analítica respetuosa con la privacidad (Cloudflare Web Analytics, sin cookies y anonimizada) y, eventualmente, formularios de contacto. Cuando lo hagamos, actualizaremos esta política. Aun así, no se utilizará seguimiento entre sitios, cookies publicitarias ni perfilado por terceros.</p><h2>Base jurídica</h2><p>Para los correos entrantes, la base jurídica es el consentimiento del remitente y nuestro interés legítimo en responder a su mensaje (Art. 6.1.a y 6.1.f del RGPD).</p><h2>Plazo de conservación</h2><p>Los correos se conservan durante el tiempo necesario para atender el asunto y, como máximo, hasta 2 años después. Puedes solicitar su eliminación en cualquier momento.</p><h2>Destinatarios</h2><p>No se ceden datos a terceros. La recepción del correo se realiza mediante Cloudflare Email Routing (que actúa como encargado del transporte) y se almacena en un buzón personal de Microsoft Outlook.</p><h2>Tus derechos</h2><p>De acuerdo con el RGPD, tienes derecho a acceder, rectificar, suprimir, limitar, portar y oponerte al tratamiento de tus datos. Puedes ejercerlos escribiendo a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Cambios en esta política</h2><p>Esta política puede actualizarse. Los cambios significativos se reflejarán en la fecha de \"última actualización\".</p><p><em>Última actualización: 2026-05-21</em></p>"
+  }
+}
