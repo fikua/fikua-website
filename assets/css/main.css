@@ -12,9 +12,9 @@
 
 /* --- Light theme (default) — Joan Miró palette --- */
 :root {
-  --color-bg: #F4ECD8;              /* warm paper */
-  --color-bg-alt: #FBF6EA;          /* raised paper */
-  --color-border: #D9D0BC;          /* line */
+  --color-bg: #ffffff;              /* white page */
+  --color-bg-alt: #F4ECD8;          /* warm paper — cards / raised surfaces */
+  --color-border: #E7E0D0;          /* line (warm-tinted) */
   --color-text: #1A1A1A;            /* ink */
   --color-heading: #1A1A1A;
   --color-muted: #4A4A46;           /* muted ink */
@@ -24,7 +24,7 @@
   --color-highlight-hover: #b81d14;
   --color-link: #1A4C9C;
   --color-link-hover: #1A1A1A;
-  --color-on-accent: #F4ECD8;       /* text on cobalt/vermilion fills */
+  --color-on-accent: #ffffff;       /* text on cobalt/vermilion fills */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
   --max-width: 720px;
