@@ -1,20 +1,35 @@
     <section class="hero">
-      <p class="hero-eyebrow">{{hero_eyebrow}}</p>
-      <h1>{{hero_title}}</h1>
-      <p class="hero-lead">{{hero_lead}}</p>
-      <p class="hero-actions">
-        <a href="#areas" class="btn btn-primary">{{hero_cta_primary}}</a>
-        <a href="#contacto" class="btn btn-secondary">{{hero_cta_secondary}}</a>
-      </p>
+      <div class="hero-aurora" aria-hidden="true"></div>
+
+      <div class="hero-star" aria-hidden="true">
+        <svg viewBox="0 0 500 500" fill="none" role="presentation" preserveAspectRatio="xMidYMid meet">
+          <line class="spoke" x1="250.00" y1="220.00" x2="250.00" y2="35.00"  stroke="#E1241A" stroke-width="26" stroke-linecap="round"/>
+          <line class="spoke" x1="275.98" y1="235.00" x2="436.20" y2="142.50" stroke="#F6C915" stroke-width="26" stroke-linecap="round"/>
+          <line class="spoke" x1="275.98" y1="265.00" x2="436.20" y2="357.50" stroke="#1A1A1A" stroke-width="26" stroke-linecap="round"/>
+          <line class="spoke" x1="250.00" y1="280.00" x2="250.00" y2="465.00" stroke="#1A4C9C" stroke-width="26" stroke-linecap="round"/>
+          <line class="spoke" x1="224.02" y1="265.00" x2="63.80"  y2="357.50" stroke="#F6C915" stroke-width="26" stroke-linecap="round"/>
+          <line class="spoke" x1="224.02" y1="235.00" x2="63.80"  y2="142.50" stroke="#1A1A1A" stroke-width="26" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="hero-body">
+        <p class="hero-eyebrow">{{hero_eyebrow}}</p>
+        <h1 class="hero-title">{{hero_title}}</h1>
+        <p class="hero-lead">{{hero_lead}}</p>
+        <p class="hero-actions">
+          <a href="#areas" class="btn btn-primary">{{hero_cta_primary}}</a>
+          <a href="#contacto" class="btn btn-secondary">{{hero_cta_secondary}}</a>
+        </p>
+      </div>
     </section>
 
-    <section id="que-hacemos" class="section">
+    <section id="que-hacemos" class="section reveal">
       <h2>{{what_title}}</h2>
       <p>{{what_p1}}</p>
       <p>{{what_p2}}</p>
     </section>
 
-    <section id="principios" class="section">
+    <section id="principios" class="section reveal">
       <h2>{{principles_title}}</h2>
       <div class="principles">
         <article class="principle">
@@ -32,7 +47,7 @@
       </div>
     </section>
 
-    <section id="areas" class="section">
+    <section id="areas" class="section reveal">
       <h2>{{areas_title}}</h2>
 
       <article class="area">
@@ -51,6 +66,11 @@
       <article class="area area-soon">
         <h3>{{soon_title}}</h3>
         <p>{{soon_body}}</p>
+        <p class="area-follow">
+          {{follow_label}}
+          <a href="https://github.com/fikua" target="_blank" rel="noopener">GitHub</a> ·
+          <a href="https://www.linkedin.com/company/fikua" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
       </article>
     </section>
 

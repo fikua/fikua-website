@@ -59,8 +59,30 @@ function build() {
   const allPages = [];
   const today = new Date().toISOString().split('T')[0];
 
+  // Preload content for every language so we can build cross-language
+  // hreflang alternate links (each language uses localised route slugs).
+  const contentByLang = {};
+  for (const l of LANGS) contentByLang[l] = loadContent(l);
+
+  // page ∈ "home" | "legal" | "privacy" — resolves the localised path per lang.
+  function pathFor(lang, page) {
+    const c = contentByLang[lang];
+    if (page === 'home') return `/${lang}/`;
+    if (page === 'legal') return `/${lang}/${c.routes.legal}/`;
+    if (page === 'privacy') return `/${lang}/${c.routes.privacy}/`;
+    return `/${lang}/`;
+  }
+
+  function hreflangFor(page) {
+    const lines = LANGS.map(
+      l => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${pathFor(l, page)}">`
+    );
+    lines.push(`<link rel="alternate" hreflang="x-default" href="${SITE_URL}${pathFor(DEFAULT_LANG, page)}">`);
+    return lines.join('\n  ');
+  }
+
   for (const lang of LANGS) {
-    const c = loadContent(lang);
+    const c = contentByLang[lang];
     const langDir = path.join(DIST, lang);
     ensureDir(langDir);
 
@@ -75,6 +97,9 @@ function build() {
       lang_current: lang.toUpperCase(),
       lang_switcher: langSwitcher,
       nav_home: c.nav.home,
+      nav_what: c.nav.what,
+      nav_areas: c.nav.areas,
+      nav_contact: c.nav.contact,
       nav_legal: c.nav.legal,
       nav_privacy: c.nav.privacy,
       route_legal: c.routes.legal,
@@ -86,6 +111,8 @@ function build() {
       footer_lab: c.footer.lab,
       footer_copy: c.footer.copy,
       year: new Date().getFullYear().toString(),
+      skip_to_content: skipLabel(lang),
+      org_jsonld: orgJsonLd(c),
     };
 
     function renderPage(content, vars) {
@@ -118,6 +145,7 @@ function build() {
       lab_link: c.areas.lab.link,
       soon_title: c.areas.soon.title,
       soon_body: c.areas.soon.body,
+      follow_label: c.areas.follow_label,
       contact_title: c.contact.title,
       contact_body: c.contact.body,
       contact_email_label: c.contact.email_label,
@@ -127,6 +155,7 @@ function build() {
       page_title: c.meta.title,
       page_description: c.meta.description,
       page_url: `${SITE_URL}/${lang}/`,
+      hreflang_links: hreflangFor('home'),
       active_home: 'active',
       active_legal: '',
       active_privacy: '',
@@ -142,9 +171,10 @@ function build() {
     const legalDir = path.join(langDir, c.routes.legal);
     ensureDir(legalDir);
     const legalHtml = renderPage(legalContent, {
-      page_title: `${c.legal.title} | Fikua`,
+      page_title: `${c.legal.title} | fikua`,
       page_description: c.legal.title,
       page_url: `${SITE_URL}/${lang}/${c.routes.legal}/`,
+      hreflang_links: hreflangFor('legal'),
       active_home: '',
       active_legal: 'active',
       active_privacy: '',
@@ -160,9 +190,10 @@ function build() {
     const privacyDir = path.join(langDir, c.routes.privacy);
     ensureDir(privacyDir);
     const privacyHtml = renderPage(privacyContent, {
-      page_title: `${c.privacy.title} | Fikua`,
+      page_title: `${c.privacy.title} | fikua`,
       page_description: c.privacy.title,
       page_url: `${SITE_URL}/${lang}/${c.routes.privacy}/`,
+      hreflang_links: hreflangFor('privacy'),
       active_home: '',
       active_legal: '',
       active_privacy: 'active',
@@ -195,6 +226,33 @@ function build() {
 
 function langName(code) {
   return { en: 'English', es: 'Español', ca: 'Català' }[code] || code;
+}
+
+function skipLabel(code) {
+  return {
+    en: 'Skip to main content',
+    es: 'Saltar al contenido principal',
+    ca: 'Vés al contingut principal',
+  }[code] || 'Skip to main content';
+}
+
+// Minimal Organization schema — only facts already on the page. No invented data.
+function orgJsonLd(c) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'fikua',
+    url: SITE_URL,
+    description: c.meta.description,
+    foundingLocation: 'Barcelona, Spain',
+    email: 'hola@fikua.com',
+    sameAs: [
+      'https://github.com/fikua',
+      'https://www.linkedin.com/company/fikua',
+      'https://lab.fikua.com',
+    ],
+  };
+  return JSON.stringify(data);
 }
 
 if (process.argv.includes('--watch')) {

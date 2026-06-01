@@ -1,10 +1,13 @@
 {
   "meta": {
-    "title": "Fikua — Estudi de producte digital",
-    "description": "Del suahili fichua, revelar. Construïm programari que converteix la complexitat en producte, i mantenim un laboratori obert que ho demostra contra els estàndards de l'OpenID Foundation."
+    "title": "fikua — Estudi de producte digital",
+    "description": "Del suahili fichua, revelar. Construïm programari que converteix la complexitat en producte, i mantenim un laboratori obert que ho demostra amb resultats reals d'interoperabilitat de l'OpenID Foundation."
   },
   "nav": {
     "home": "Inici",
+    "what": "Què fem",
+    "areas": "Àrees",
+    "contact": "Contacte",
     "legal": "Avís legal",
     "privacy": "Privacitat"
   },
@@ -15,14 +18,14 @@
   "hero": {
     "eyebrow": "Del suahili fichua — revelar, treure a la llum.",
     "title": "Estudi de producte digital",
-    "lead": "Construïm programari propi que converteix el complex en quelcom que es pot veure, usar i entendre. Treballem en poques àrees alhora. La curiositat i els problemes reals decideixen la resta.",
+    "lead": "Construïm programari propi que converteix el complex en quelcom que es pot veure, usar i entendre. Ara mateix: identitat digital — implementacions reals, resultats d'interoperabilitat reals, compartits obertament.",
     "cta_primary": "Àrees de treball",
     "cta_secondary": "Parlem"
   },
   "what": {
     "title": "Què fem",
-    "p1": "En suahili, <em>ficha</em> significa amagar. <em>Fichua</em> és el seu oposat: destapar el que estava amagat. Aquesta és l'operació que defineix Fikua.",
-    "p2": "Hi ha tecnologia que viu en especificacions denses, documents opacs i processos que ningú no acaba d'entendre. La nostra feina és convertir aquesta complexitat en producte: codi que s'executa, interfícies que s'entenen, eines que s'utilitzen."
+    "p1": "En suahili, <em lang=\"sw\">ficha</em> significa amagar. <em lang=\"sw\">Fichua</em> és el seu oposat: destapar el que estava amagat. Aquesta és l'operació que defineix fikua.",
+    "p2": "Hi ha tecnologia que viu en especificacions denses, documents opacs i processos que ningú no acaba d'entendre. La nostra feina és convertir aquesta complexitat en producte — codi que s'executa, interfícies que s'entenen, eines que s'utilitzen."
   },
   "principles": {
     "title": "Principis",
@@ -36,20 +39,21 @@
     "title": "Àrees de treball",
     "lab": {
       "title": "Laboratori d'identitat digital",
-      "badge": "No comercial per disseny — de moment",
+      "badge": "No comercial per disseny. De moment.",
       "p1": "Un laboratori obert on implementem els protocols de l'OpenID Foundation per a identitat digital —OID4VCI, OID4VP, SD-JWT VC—, alineats amb eIDAS 2.0 i EUDI ARF 2.8, i els validem contra la suite de conformitat oficial de l'OIDF.",
       "p2": "Aquí és on Fikua demostra el que sap construir: resultats reals d'interoperabilitat, superats i compartits obertament. És no comercial avui per decisió deliberada — el laboratori llegeix les specs, executa el codi i en publica l'evidència.",
-      "recognition": "Les implementacions d'Issuer de Fikua es van validar a l'OID4VCI Interop #2 i #3 de l'OpenID Foundation, citades a l'article d'interoperabilitat de la Fundació del 2025.",
+      "recognition": "Les implementacions d'Issuer de fikua van superar l'OID4VCI Interop #2 i #3 de l'OpenID Foundation, i van ser citades a l'<a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">article d'interoperabilitat de la Fundació del 2025</a>.",
       "link": "Visita el laboratori"
     },
     "soon": {
       "title": "Properament",
-      "body": "Nous productes en desenvolupament. Les properes àrees de treball s'anunciaran aquí. Si vols saber quan publiquem, escriu-nos a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
-    }
+      "body": "Nous productes en desenvolupament. Les properes àrees de treball s'anunciaran aquí. Escriu a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> si vols assabentar-te'n primer."
+    },
+    "follow_label": "Segueix fikua a"
   },
   "contact": {
     "title": "Parlem",
-    "body": "Per a preguntes sobre Fikua, futurs productes o col·laboracions, escriu-nos. Triem amb cura en què treballem — la curiositat i els problemes reals decideixen la resta.",
+    "body": "Preguntes sobre fikua, futurs productes o col·laboracions — escriu-nos. Triem amb cura en què treballem.",
     "email_label": "hola@fikua.com"
   },
   "footer": {

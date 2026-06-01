@@ -1,10 +1,13 @@
 {
   "meta": {
-    "title": "Fikua — Digital product studio",
-    "description": "From Swahili fichua — to reveal. We build software that turns complexity into product, and run an open lab proving it against OpenID Foundation standards."
+    "title": "fikua — Digital product studio",
+    "description": "From Swahili fichua — to reveal. We build software that turns complexity into product, and run an open lab that proves it with real OpenID Foundation interoperability results."
   },
   "nav": {
     "home": "Home",
+    "what": "What we do",
+    "areas": "Areas",
+    "contact": "Contact",
     "legal": "Legal notice",
     "privacy": "Privacy"
   },
@@ -15,14 +18,14 @@
   "hero": {
     "eyebrow": "From Swahili fichua — to reveal, to bring to light.",
     "title": "Digital product studio",
-    "lead": "We build software that turns the complex into something visible, usable, and understandable. We work on a few areas at a time. Curiosity and real problems decide the rest.",
+    "lead": "We build software that turns the complex into something visible, usable, and understandable. Right now: digital identity — real implementations, real interoperability results, shared openly.",
     "cta_primary": "Areas of work",
     "cta_secondary": "Get in touch"
   },
   "what": {
     "title": "What we do",
-    "p1": "In Swahili, <em>ficha</em> means to hide. <em>Fichua</em> is its opposite: to uncover what is hidden. That is the operation that defines Fikua.",
-    "p2": "There is technology that lives in dense specifications, opaque documents, and processes nobody fully understands. Our job is to turn that complexity into product: code that runs, interfaces that make sense, tools that get used."
+    "p1": "In Swahili, <em lang=\"sw\">ficha</em> means to hide. <em lang=\"sw\">Fichua</em> is its opposite: to uncover what is hidden. That is the operation that defines fikua.",
+    "p2": "There is technology that lives in dense specifications, opaque documents, and processes nobody fully understands. Our job is to turn that complexity into product — code that runs, interfaces that make sense, tools that get used."
   },
   "principles": {
     "title": "Principles",
@@ -36,20 +39,21 @@
     "title": "Areas of work",
     "lab": {
       "title": "Digital identity laboratory",
-      "badge": "Non-commercial by design — for now",
+      "badge": "Non-commercial by design. For now.",
       "p1": "An open laboratory where we implement the OpenID Foundation protocols for digital identity — OID4VCI, OID4VP, SD-JWT VC — aligned with eIDAS 2.0 and EUDI ARF 2.8, and validate them against the official OIDF conformance suite.",
       "p2": "This is where Fikua proves what it can build: real, passing interoperability results, shared openly. It is non-commercial today by deliberate choice — the lab reads the specs, runs the code, and publishes the evidence.",
-      "recognition": "Fikua's Issuer implementations were validated in the OpenID Foundation's OID4VCI Interop #2 and #3, cited in the Foundation's 2025 interoperability article.",
+      "recognition": "fikua's Issuer implementations passed the OpenID Foundation's OID4VCI Interop #2 and #3, and were cited in the Foundation's <a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">2025 interoperability article</a>.",
       "link": "Visit the laboratory"
     },
     "soon": {
       "title": "Upcoming",
-      "body": "New products in development. The next areas of work will be announced here. If you want to know when we publish, write to us at <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
-    }
+      "body": "New products in development. The next areas of work will be announced here. Write to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> if you want to hear about them first."
+    },
+    "follow_label": "Follow fikua on"
   },
   "contact": {
     "title": "Get in touch",
-    "body": "For questions about Fikua, future products, or collaborations, write to us. We choose what we work on carefully — curiosity and real problems decide the rest.",
+    "body": "Questions about fikua, future products, or collaborations — write to us. We choose what we work on carefully.",
     "email_label": "hola@fikua.com"
   },
   "footer": {

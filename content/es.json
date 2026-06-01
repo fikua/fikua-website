@@ -1,10 +1,13 @@
 {
   "meta": {
-    "title": "Fikua — Estudio de producto digital",
-    "description": "Del suajili fichua, revelar. Construimos software que convierte lo complejo en producto, y mantenemos un laboratorio abierto que lo demuestra contra los estándares de la OpenID Foundation."
+    "title": "fikua — Estudio de producto digital",
+    "description": "Del suajili fichua, revelar. Construimos software que convierte lo complejo en producto, y mantenemos un laboratorio abierto que lo demuestra con resultados reales de interoperabilidad de la OpenID Foundation."
   },
   "nav": {
     "home": "Inicio",
+    "what": "Qué hacemos",
+    "areas": "Áreas",
+    "contact": "Contacto",
     "legal": "Aviso legal",
     "privacy": "Privacidad"
   },
@@ -15,14 +18,14 @@
   "hero": {
     "eyebrow": "Del suajili fichua — revelar, sacar a la luz.",
     "title": "Estudio de producto digital",
-    "lead": "Construimos software propio que convierte lo complejo en algo que se puede ver, usar y entender. Trabajamos en pocas áreas a la vez. La curiosidad y los problemas reales deciden el resto.",
+    "lead": "Construimos software propio que convierte lo complejo en algo que se puede ver, usar y entender. Ahora mismo: identidad digital — implementaciones reales, resultados de interoperabilidad reales, compartidos abiertamente.",
     "cta_primary": "Áreas de trabajo",
     "cta_secondary": "Hablemos"
   },
   "what": {
     "title": "Qué hacemos",
-    "p1": "En suajili, <em>ficha</em> significa esconder. <em>Fichua</em> es su opuesto: destapar lo escondido. Esa es la operación que define a Fikua.",
-    "p2": "Hay tecnología que vive en especificaciones densas, documentos opacos y procesos que nadie entiende del todo. Nuestro trabajo es convertir esa complejidad en producto: código que se ejecuta, interfaces que se entienden, herramientas que se usan."
+    "p1": "En suajili, <em lang=\"sw\">ficha</em> significa esconder. <em lang=\"sw\">Fichua</em> es su opuesto: destapar lo escondido. Esa es la operación que define a fikua.",
+    "p2": "Hay tecnología que vive en especificaciones densas, documentos opacos y procesos que nadie entiende del todo. Nuestro trabajo es convertir esa complejidad en producto — código que se ejecuta, interfaces que se entienden, herramientas que se usan."
   },
   "principles": {
     "title": "Principios",
@@ -36,20 +39,21 @@
     "title": "Áreas de trabajo",
     "lab": {
       "title": "Laboratorio de identidad digital",
-      "badge": "No comercial por diseño — por ahora",
+      "badge": "No comercial por diseño. Por ahora.",
       "p1": "Un laboratorio abierto donde implementamos los protocolos de la OpenID Foundation para identidad digital —OID4VCI, OID4VP, SD-JWT VC—, alineados con eIDAS 2.0 y EUDI ARF 2.8, y los validamos contra la suite de conformidad oficial de la OIDF.",
       "p2": "Aquí es donde Fikua demuestra lo que sabe construir: resultados reales de interoperabilidad, superados y compartidos abiertamente. Es no comercial hoy por decisión deliberada — el laboratorio lee las specs, ejecuta el código y publica la evidencia.",
-      "recognition": "Las implementaciones de Issuer de Fikua se validaron en el OID4VCI Interop #2 y #3 de la OpenID Foundation, citadas en el artículo de interoperabilidad de la Fundación de 2025.",
+      "recognition": "Las implementaciones de Issuer de fikua superaron el OID4VCI Interop #2 y #3 de la OpenID Foundation, y fueron citadas en el <a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">artículo de interoperabilidad de la Fundación de 2025</a>.",
       "link": "Visita el laboratorio"
     },
     "soon": {
       "title": "Próximamente",
-      "body": "Nuevos productos en desarrollo. Las próximas áreas de trabajo se anunciarán aquí. Si quieres saber cuándo publicamos, escríbenos a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
-    }
+      "body": "Nuevos productos en desarrollo. Las próximas áreas de trabajo se anunciarán aquí. Escribe a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> si quieres enterarte primero."
+    },
+    "follow_label": "Sigue a fikua en"
   },
   "contact": {
     "title": "Hablemos",
-    "body": "Para preguntas sobre Fikua, futuros productos o colaboraciones, escríbenos. Elegimos con cuidado en qué trabajamos — la curiosidad y los problemas reales deciden el resto.",
+    "body": "Preguntas sobre fikua, futuros productos o colaboraciones — escríbenos. Elegimos con cuidado en qué trabajamos.",
     "email_label": "hola@fikua.com"
   },
   "footer": {
