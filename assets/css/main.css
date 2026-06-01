@@ -12,8 +12,8 @@
 
 /* --- Light theme (default) — Joan Miró palette --- */
 :root {
-  --color-bg: #F5FBEF;              /* soft off-white paper */
-  --color-bg-alt: #FBFDF7;          /* raised surfaces — slightly lighter */
+  --color-bg: #FCFCFC;              /* near-white paper */
+  --color-bg-alt: #FFFFFF;          /* raised surfaces — slightly lighter */
   --color-border: #E1E6DB;          /* line */
   --color-text: #1A1A1A;            /* ink */
   --color-heading: #1A1A1A;
@@ -36,8 +36,8 @@
   --color-bg: #1A1A1A;              /* black surface */
   --color-bg-alt: #262625;          /* raised dark */
   --color-border: #3a3a37;
-  --color-text: #F5FBEF;            /* paper on dark */
-  --color-heading: #F5FBEF;
+  --color-text: #FCFCFC;            /* paper on dark */
+  --color-heading: #FCFCFC;
   --color-muted: #b8b1a0;
   --color-accent: #6FA0E8;          /* lifted cobalt for contrast on black */
   --color-accent-hover: #9cc0f3;
