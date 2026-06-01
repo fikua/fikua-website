@@ -404,6 +404,16 @@ em {
   border-radius: 999px;
 }
 
+.area-proof {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  font-size: 0.92rem;
+  color: var(--color-muted);
+  background: var(--color-bg-alt);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0 var(--radius, 6px) var(--radius, 6px) 0;
+}
+
 .area-soon h3 {
   color: var(--color-muted);
 }

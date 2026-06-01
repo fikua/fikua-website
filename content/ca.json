@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fikua — Estudi de producte digital",
-    "description": "Del suahili fichua, revelar. Construïm programari que converteix la complexitat en producte. No som un proveïdor d'identitat digital."
+    "description": "Del suahili fichua, revelar. Construïm programari que converteix la complexitat en producte, i mantenim un laboratori obert que ho demostra contra els estàndards de l'OpenID Foundation."
   },
   "nav": {
     "home": "Inici",
@@ -36,9 +36,10 @@
     "title": "Àrees de treball",
     "lab": {
       "title": "Laboratori d'identitat digital",
-      "badge": "No comercial · Només recerca",
-      "p1": "Un laboratori obert on estudiem i reproduïm els protocols de l'OpenID Foundation per a identitat digital: OID4VCI, OID4VP, SD-JWT VC. Alineat amb eIDAS 2.0 i EUDI ARF 2.8.",
-      "p2": "És un espai d'aprenentatge i exploració tècnica — no és un producte ni un servei. Fikua no ofereix treball comercial en identitat digital. El laboratori existeix només per llegir les specs, executar el codi i compartir descobertes obertament.",
+      "badge": "No comercial per disseny — de moment",
+      "p1": "Un laboratori obert on implementem els protocols de l'OpenID Foundation per a identitat digital —OID4VCI, OID4VP, SD-JWT VC—, alineats amb eIDAS 2.0 i EUDI ARF 2.8, i els validem contra la suite de conformitat oficial de l'OIDF.",
+      "p2": "Aquí és on Fikua demostra el que sap construir: resultats reals d'interoperabilitat, superats i compartits obertament. És no comercial avui per decisió deliberada — el laboratori llegeix les specs, executa el codi i en publica l'evidència.",
+      "recognition": "Les implementacions d'Issuer de Fikua es van validar a l'OID4VCI Interop #2 i #3 de l'OpenID Foundation, citades a l'article d'interoperabilitat de la Fundació del 2025.",
       "link": "Visita el laboratori"
     },
     "soon": {
@@ -48,7 +49,7 @@
   },
   "contact": {
     "title": "Parlem",
-    "body": "Per a preguntes sobre Fikua, futurs productes o col·laboracions no relacionades amb serveis d'identitat digital, escriu-nos. No acceptem encàrrecs en l'àmbit de la identitat digital.",
+    "body": "Per a preguntes sobre Fikua, futurs productes o col·laboracions, escriu-nos. Triem amb cura en què treballem — la curiositat i els problemes reals decideixen la resta.",
     "email_label": "hola@fikua.com"
   },
   "footer": {

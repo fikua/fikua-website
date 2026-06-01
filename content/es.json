@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fikua — Estudio de producto digital",
-    "description": "Del suajili fichua, revelar. Construimos software que convierte lo complejo en producto. No somos un proveedor de identidad digital."
+    "description": "Del suajili fichua, revelar. Construimos software que convierte lo complejo en producto, y mantenemos un laboratorio abierto que lo demuestra contra los estándares de la OpenID Foundation."
   },
   "nav": {
     "home": "Inicio",
@@ -36,9 +36,10 @@
     "title": "Áreas de trabajo",
     "lab": {
       "title": "Laboratorio de identidad digital",
-      "badge": "No comercial · Solo investigación",
-      "p1": "Un laboratorio abierto donde estudiamos y reproducimos los protocolos de la OpenID Foundation para identidad digital: OID4VCI, OID4VP, SD-JWT VC. Alineado con eIDAS 2.0 y EUDI ARF 2.8.",
-      "p2": "Es un espacio de aprendizaje y exploración técnica — no es un producto ni un servicio. Fikua no ofrece trabajo comercial en identidad digital. El laboratorio existe solo para leer las specs, ejecutar el código y compartir hallazgos abiertamente.",
+      "badge": "No comercial por diseño — por ahora",
+      "p1": "Un laboratorio abierto donde implementamos los protocolos de la OpenID Foundation para identidad digital —OID4VCI, OID4VP, SD-JWT VC—, alineados con eIDAS 2.0 y EUDI ARF 2.8, y los validamos contra la suite de conformidad oficial de la OIDF.",
+      "p2": "Aquí es donde Fikua demuestra lo que sabe construir: resultados reales de interoperabilidad, superados y compartidos abiertamente. Es no comercial hoy por decisión deliberada — el laboratorio lee las specs, ejecuta el código y publica la evidencia.",
+      "recognition": "Las implementaciones de Issuer de Fikua se validaron en el OID4VCI Interop #2 y #3 de la OpenID Foundation, citadas en el artículo de interoperabilidad de la Fundación de 2025.",
       "link": "Visita el laboratorio"
     },
     "soon": {
@@ -48,7 +49,7 @@
   },
   "contact": {
     "title": "Hablemos",
-    "body": "Para preguntas sobre Fikua, futuros productos o colaboraciones no relacionadas con servicios de identidad digital, escríbenos. No aceptamos trabajos en el ámbito de la identidad digital.",
+    "body": "Para preguntas sobre Fikua, futuros productos o colaboraciones, escríbenos. Elegimos con cuidado en qué trabajamos — la curiosidad y los problemas reales deciden el resto.",
     "email_label": "hola@fikua.com"
   },
   "footer": {

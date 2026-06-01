@@ -35,7 +35,7 @@ fikua-website/
 
 ## Brand
 
-Joan Miró palette — vermilion `#E1241A`, cobalt `#1A4C9C`, cadmium yellow `#F6C915`, black `#1A1A1A`, warm paper `#F4ECD8`. Compass-star logo (north–south needle + six-spoke star). Body type: Inter. Light (paper) / dark (black) mode. Full brand system in `life-system/projects/fikua/brand-guidelines.md`.
+Joan Miró palette — vermilion `#E1241A`, cobalt `#1A4C9C`, cadmium yellow `#F6C915`, black `#1A1A1A`, warm paper `#FCFCFC`. Compass-star logo (north–south needle + six-spoke star). Body type: Inter. Light (paper) / dark (black) mode. Full brand system in `life-system/projects/fikua/brand-guidelines.md`.
 
 ## Deployment
 

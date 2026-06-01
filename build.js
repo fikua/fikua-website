@@ -114,6 +114,7 @@ function build() {
       lab_badge: c.areas.lab.badge,
       lab_p1: c.areas.lab.p1,
       lab_p2: c.areas.lab.p2,
+      lab_recognition: c.areas.lab.recognition,
       lab_link: c.areas.lab.link,
       soon_title: c.areas.soon.title,
       soon_body: c.areas.soon.body,

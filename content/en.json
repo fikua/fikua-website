@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fikua — Digital product studio",
-    "description": "From Swahili fichua — to reveal. We build software that turns complexity into product. Not a digital identity vendor."
+    "description": "From Swahili fichua — to reveal. We build software that turns complexity into product, and run an open lab proving it against OpenID Foundation standards."
   },
   "nav": {
     "home": "Home",
@@ -36,9 +36,10 @@
     "title": "Areas of work",
     "lab": {
       "title": "Digital identity laboratory",
-      "badge": "Non-commercial · Research only",
-      "p1": "An open laboratory where we study and reproduce the OpenID Foundation protocols for digital identity: OID4VCI, OID4VP, SD-JWT VC. Aligned with eIDAS 2.0 and EUDI ARF 2.8.",
-      "p2": "It is a learning and research space — not a product, not a service. Fikua does not offer commercial digital identity work. The lab exists only to read the specs, run the code, and share findings openly.",
+      "badge": "Non-commercial by design — for now",
+      "p1": "An open laboratory where we implement the OpenID Foundation protocols for digital identity — OID4VCI, OID4VP, SD-JWT VC — aligned with eIDAS 2.0 and EUDI ARF 2.8, and validate them against the official OIDF conformance suite.",
+      "p2": "This is where Fikua proves what it can build: real, passing interoperability results, shared openly. It is non-commercial today by deliberate choice — the lab reads the specs, runs the code, and publishes the evidence.",
+      "recognition": "Fikua's Issuer implementations were validated in the OpenID Foundation's OID4VCI Interop #2 and #3, cited in the Foundation's 2025 interoperability article.",
       "link": "Visit the laboratory"
     },
     "soon": {
@@ -48,7 +49,7 @@
   },
   "contact": {
     "title": "Get in touch",
-    "body": "For questions about Fikua, future products, or collaborations unrelated to digital identity services, write to us. We are not currently accepting work in the digital identity space.",
+    "body": "For questions about Fikua, future products, or collaborations, write to us. We choose what we work on carefully — curiosity and real problems decide the rest.",
     "email_label": "hola@fikua.com"
   },
   "footer": {
