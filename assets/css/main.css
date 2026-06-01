@@ -10,40 +10,42 @@
   padding: 0;
 }
 
-/* --- Light theme (default) --- */
+/* --- Light theme (default) — Joan Miró palette --- */
 :root {
-  --color-bg: #ffffff;
-  --color-bg-alt: #f8f9fa;
-  --color-border: #e5e7eb;
-  --color-text: #3A3A3C;
-  --color-heading: #1B263B;
-  --color-muted: #6B7280;
-  --color-accent: #2A9D8F;          /* teal */
-  --color-accent-hover: #238578;
-  --color-highlight: #c2185b;       /* berry */
-  --color-highlight-hover: #a01549;
-  --color-link: #2A9D8F;
-  --color-link-hover: #1B263B;
-  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  --color-bg: #F4ECD8;              /* warm paper */
+  --color-bg-alt: #FBF6EA;          /* raised paper */
+  --color-border: #D9D0BC;          /* line */
+  --color-text: #1A1A1A;            /* ink */
+  --color-heading: #1A1A1A;
+  --color-muted: #4A4A46;           /* muted ink */
+  --color-accent: #1A4C9C;          /* cobalt — safe colored text/link */
+  --color-accent-hover: #143b78;
+  --color-highlight: #E1241A;       /* vermilion — large text / buttons only */
+  --color-highlight-hover: #b81d14;
+  --color-link: #1A4C9C;
+  --color-link-hover: #1A1A1A;
+  --color-on-accent: #F4ECD8;       /* text on cobalt/vermilion fills */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
   --max-width: 720px;
   --header-height: 64px;
 }
 
-/* --- Dark theme --- */
+/* --- Dark theme — Miró on black --- */
 [data-theme="dark"] {
-  --color-bg: #0f172a;
-  --color-bg-alt: #1e293b;
-  --color-border: #334155;
-  --color-text: #cbd5e1;
-  --color-heading: #e2e8f0;
-  --color-muted: #94a3b8;
-  --color-accent: #2dd4bf;
-  --color-accent-hover: #5eead4;
-  --color-highlight: #f06292;
-  --color-highlight-hover: #ec407a;
-  --color-link: #2dd4bf;
-  --color-link-hover: #5eead4;
+  --color-bg: #1A1A1A;              /* black surface */
+  --color-bg-alt: #262625;          /* raised dark */
+  --color-border: #3a3a37;
+  --color-text: #F4ECD8;            /* paper on dark */
+  --color-heading: #F4ECD8;
+  --color-muted: #b8b1a0;
+  --color-accent: #6FA0E8;          /* lifted cobalt for contrast on black */
+  --color-accent-hover: #9cc0f3;
+  --color-highlight: #F6C915;       /* yellow reads as the highlight on black */
+  --color-highlight-hover: #f8d550;
+  --color-link: #6FA0E8;
+  --color-link-hover: #9cc0f3;
+  --color-on-accent: #1A1A1A;       /* dark text on lifted-blue fills */
 }
 
 html {
@@ -94,10 +96,22 @@ em {
 
 .site-brand {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
   text-decoration: none;
   line-height: 1.2;
 }
+
+.site-logo {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+/* swap logo per theme: light lockup on light, dark lockup on dark */
+.site-logo-dark { display: none; }
+[data-theme="dark"] .site-logo-light { display: none; }
+[data-theme="dark"] .site-logo-dark { display: block; }
 
 .site-name {
   font-size: 1.25rem;
@@ -269,12 +283,12 @@ em {
 
 .btn-primary {
   background: var(--color-accent);
-  color: #ffffff;
+  color: var(--color-on-accent);
 }
 
 .btn-primary:hover {
   background: var(--color-accent-hover);
-  color: #ffffff;
+  color: var(--color-on-accent);
 }
 
 .btn-secondary {
