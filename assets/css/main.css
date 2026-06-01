@@ -649,6 +649,13 @@ em {
   border-top: none;
 }
 
+.contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
 .email-link {
   font-weight: 600;
   color: var(--color-highlight);
@@ -777,6 +784,16 @@ em {
   /* Hide section links on mobile — keep theme + language controls */
   .nav-section-link {
     display: none;
+  }
+
+  /* Star moves behind the text and fades back so copy stays readable */
+  .hero-star {
+    right: 50%;
+    transform: translate(50%, -50%);
+    width: clamp(220px, 70vw, 320px);
+    height: clamp(220px, 70vw, 320px);
+    opacity: 0.12;
+    animation: none;
   }
 
   .hero-lead {

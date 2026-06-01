@@ -9,6 +9,10 @@ const TEMPLATES = path.join(ROOT, 'templates');
 const CONTENT = path.join(ROOT, 'content');
 const SITE_URL = 'https://fikua.com';
 
+// Google Calendar appointment-scheduling page (booking happens on Google's side,
+// so the site itself collects no personal data — privacy policy stays accurate).
+const MEETING_URL = 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0wCeTN_rFOggl-Rdkw4h64vJ97xFujzh4egCdqcTi7-BgprNka-bmXpzCEGVd543Z17N7SPHna';
+
 const LANGS = ['en', 'es', 'ca'];
 const DEFAULT_LANG = 'en';
 
@@ -149,6 +153,8 @@ function build() {
       contact_title: c.contact.title,
       contact_body: c.contact.body,
       contact_email_label: c.contact.email_label,
+      contact_meeting_label: c.contact.meeting_label,
+      contact_meeting_url: MEETING_URL,
     });
 
     const homeHtml = renderPage(homeContent, {

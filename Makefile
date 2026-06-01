@@ -30,9 +30,13 @@ build: ## Build the site
 	npm run build
 	@echo "$(GREEN)Build completed$(NC)"
 
-dev: ## Start development server with watch mode
+dev: ## Start dev server (rebuild on change + serve dist/ at :8080)
 	@echo "$(BLUE)Starting dev mode...$(NC)"
-	npm run dev
+	@echo "$(GREEN)Serving http://localhost:8080/en/  (Ctrl-C to stop)$(NC)"
+	@npm run dev & \
+		WATCH_PID=$$!; \
+		trap 'kill $$WATCH_PID 2>/dev/null' EXIT INT TERM; \
+		python3 -m http.server 8080 --directory dist
 
 clean: ## Remove build output
 	@echo "$(BLUE)Cleaning dist/...$(NC)"
