@@ -35,7 +35,7 @@ fikua-website/
 
 ## Brand
 
-Shares visual identity with [oriolcanades.com](https://oriolcanades.com) and [lab.fikua.com](https://lab.fikua.com): teal accent, berry highlight, slate neutrals. Light/dark mode.
+Joan Miró palette — vermilion `#E1241A`, cobalt `#1A4C9C`, cadmium yellow `#F6C915`, black `#1A1A1A`, warm paper `#F4ECD8`. Compass-star logo (north–south needle + six-spoke star). Body type: Inter. Light (paper) / dark (black) mode. Full brand system in `life-system/projects/fikua/brand-guidelines.md`.
 
 ## Deployment
 
