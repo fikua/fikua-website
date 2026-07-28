@@ -1,0 +1,144 @@
+# fikua.yml — Project manifest consumed by Fikua SDD System.
+#
+# Place this file in the ROOT of your project repository. The framework
+# discovers it on session start. See:
+#   <framework-root>/.claude/context/manifest-schema.md
+#
+# Required keys are marked REQUIRED below. Everything else has sensible
+# defaults — delete sections you do not need.
+
+schema_version: "1"   # REQUIRED — only "1" is supported today.
+
+# ── Identity ──────────────────────────────────────────────────────────
+name: "fikua-website"           # REQUIRED — kebab-case slug (e.g. "acme-portal")
+description: "Public marketing website for Fikua (fikua.com) — landing pages, product showcases, brand content"
+owner: "Fikua Studio"
+client: "<client name or N/A>"
+language:
+  team: "es"                     # docs facing humans
+  model: "en"                    # CLAUDE.md and .claude/* facing the model
+
+# ── Documentation paths (relative to PROJECT root, not framework) ─────
+docs:
+  root: "docs/"
+  overview: "docs/overview.md"          # optional product overview
+  architecture: "docs/architecture.md"  # optional architecture doc
+  changes_dir: "docs/changes/"          # REQUIRED — one folder per /define'd item
+  conventions_dir: "docs/conventions/"  # optional, project-local conventions
+  glossary: "docs/glossary.md"          # optional
+  changelog: "CHANGELOG.md"             # used by /commit closing tasks
+
+# ── Tech stack (informational, free-form tags) ────────────────────────
+stack:
+  backend: []                    # e.g. ["python", "fastapi"]
+  frontend: []                   # e.g. ["react", "vite"]
+  database: []                   # e.g. ["postgres"]
+  infra: []                      # e.g. ["docker-compose"]
+architecture_pattern: "none"     # hexagonal | clean | mvc | layered | none
+
+# ── Build / test / run commands (used by agents and hooks) ────────────
+commands:
+  bootstrap: ""                  # e.g. "make setup"
+  up: ""                         # e.g. "make up"
+  down: ""                       # e.g. "make down"
+  test: ""                       # default test command
+  test_backend: ""               # optional override
+  test_frontend: ""              # optional override
+  lint: ""                       # style/format gate — e.g. "ruff check" | "npm run lint"
+  typecheck: ""                  # semantic gate — e.g. "tsc --noEmit" | "mypy"
+                                 # | "./gradlew compileJava" | "cargo check".
+                                 # In dynamic languages without static
+                                 # checking, point this to a fast unit-test
+                                 # invocation (e.g. "pytest -x -q tests/unit").
+                                 # Leave empty to disable the typecheck-on-edit hook.
+  typecheck_on_save: true        # set to false on large monorepos where a
+                                 # whole-project tsc/mypy on every Edit/Write
+                                 # is too slow; /audit still runs typecheck.
+  build: ""                      # e.g. "make build"
+
+# ── Backlog adapter ───────────────────────────────────────────────────
+# REQUIRED. KEY generation is delegated to the adapter — see
+# .claude/context/manifest-schema.md §Backlog adapters.
+backlog:
+  type: "github"               # REQUIRED — jira | linear | github | notion | markdown
+  config:
+    repo: "fikua/fikua-website"
+    issue_prefix: "WEB"
+    type_labels:
+      story: "type:story"
+      task: "type:task"
+      bug: "type:bug"
+  states:                        # REQUIRED — map canonical → project label
+    captured: "state:captured"
+    planned: "state:planned"
+    in_progress: "state:in_progress"
+    reviewed: "state:reviewed"
+    human_review: "state:human_review"
+    done: "state:done"
+
+# ── Workflow tuning ───────────────────────────────────────────────────
+workflow:
+  phases:                        # REQUIRED — all 7 phases must be present
+    capture: true
+    explore: true
+    plan: true
+    code: true
+    review: true
+    commit: true
+    archive: true
+  agents:                        # 6 core + 5 opt-in
+    # Core
+    product_manager: true
+    qa_engineer: true
+    software_architect: true
+    task_planner: true
+    fullstack_developer: true
+    code_reviewer: true
+    # Opt-in (set to true only when relevant)
+    security_engineer: false
+    platform_engineer: false
+    ux_ui_designer: false
+    marketing_strategist: false  # transversal — campaigns, positioning, messaging
+    copywriter: false            # transversal — finished brand-facing copy
+    finance_analyst: false       # transversal — budgets, statements, forecasts, metrics
+  closing:
+    changelog: true              # /commit appends to docs.changelog
+    version_bump: true           # /commit proposes a semver bump (ASK USER)
+  invariants:
+    docker_only: false
+    squash_merge: true
+    single_item_per_session: true
+
+# ── Repositories (multi-repo projects only) ───────────────────────────
+# repositories:
+#   - name: "<project>-backend"
+#     path: "../<project>-backend"
+#     role: "backend"
+#     stack: ["python", "fastapi"]
+#   - name: "<project>-frontend"
+#     path: "../<project>-frontend"
+#     role: "frontend"
+#     stack: ["react"]
+
+# ── Conventions and standards ─────────────────────────────────────────
+conventions:
+  load: []                       # e.g. ["fikua://standards/code-style-python.md",
+                                 #       "docs/conventions/conv-naming.md"]
+  ignore: []
+
+# ── Brand (optional — consumed by marketing_strategist / copywriter) ───
+# Only needed when the marketing_strategist or copywriter agent is enabled.
+# brand:
+#   voice_skill: ".claude/skills/<project>-brand-voice"  # project-local skill
+#   docs: "docs/brand/voice.md"        # path or URL to canonical brand/voice doc
+#   source_note: >-                    # where the REAL canonical truth lives if
+#     Canonical brand docs live in <external source>;                # outside the repo
+#     the repo copy is a snapshot and may be stale.
+#   rules:                             # hard, non-negotiable brand rules (verbatim)
+#     - "Wordmark is lowercase '<mark>' everywhere."
+#     - "No commercial solicitation until <legal block> clears."
+#   copy_language: "en"                # pin copy language (overrides language.team for copy)
+
+# ── Extras (opt-in framework features) ────────────────────────────────
+extras:
+  telemetry: false               # token-usage logging (off by default)
