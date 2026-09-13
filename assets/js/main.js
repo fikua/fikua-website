@@ -2,18 +2,6 @@
   'use strict';
 
   const root = document.documentElement;
-  // The initial theme is applied inline in <head> (before first paint) to
-  // avoid a flash of the wrong theme. Here we only handle the toggle.
-
-  const toggle = document.querySelector('.theme-toggle');
-  if (toggle) {
-    toggle.addEventListener('click', () => {
-      const current = root.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    });
-  }
 
   // Language dropdown — works on touch (hover/:focus-within alone do not).
   const langBtn = document.querySelector('.lang-btn');
