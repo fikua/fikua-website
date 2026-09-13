@@ -45,6 +45,13 @@
       "recognition": "Les implementacions d'Issuer de fikua van superar l'OID4VCI Interop #2 i #3 de l'OpenID Foundation, i van ser citades a l'<a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">article d'interoperabilitat de la Fundació del 2025</a>.",
       "link": "Visita el laboratori"
     },
+    "starflux": {
+      "title": "Starflux",
+      "badge": "Codi obert",
+      "p1": "Una aplicació d'escriptori nativa (macOS, Windows, Linux) per a fotometria d'obertura diferencial sobre sèries d'imatges FITS: trànsits d'exoplanetes, estrelles variables, ocultacions d'asteroides i altra ciència de corbes de llum.",
+      "p2": "Successor espiritual de FotoDif, escrit en Go. És un projecte de codi obert coordinat per Fikua.",
+      "link": "Descarrega Starflux"
+    },
     "soon": {
       "title": "Properament",
       "body": "Nous productes en desenvolupament. Les properes àrees de treball s'anunciaran aquí. Escriu a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> si vols assabentar-te'n primer."

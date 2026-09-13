@@ -45,6 +45,13 @@
       "recognition": "fikua's Issuer implementations passed the OpenID Foundation's OID4VCI Interop #2 and #3, and were cited in the Foundation's <a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">2025 interoperability article</a>.",
       "link": "Visit the laboratory"
     },
+    "starflux": {
+      "title": "Starflux",
+      "badge": "Open source",
+      "p1": "A native desktop app (macOS, Windows, Linux) for differential aperture photometry on FITS image series: exoplanet transits, variable stars, asteroid occultations, and other light-curve science.",
+      "p2": "Spiritual successor to FotoDif, written in Go. It is an open-source project coordinated by Fikua.",
+      "link": "Download Starflux"
+    },
     "soon": {
       "title": "Upcoming",
       "body": "New products in development. The next areas of work will be announced here. Write to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> if you want to hear about them first."

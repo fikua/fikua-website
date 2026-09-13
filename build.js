@@ -147,6 +147,11 @@ function build() {
       lab_p2: c.areas.lab.p2,
       lab_recognition: c.areas.lab.recognition,
       lab_link: c.areas.lab.link,
+      starflux_title: c.areas.starflux.title,
+      starflux_badge: c.areas.starflux.badge,
+      starflux_p1: c.areas.starflux.p1,
+      starflux_p2: c.areas.starflux.p2,
+      starflux_link: c.areas.starflux.link,
       soon_title: c.areas.soon.title,
       soon_body: c.areas.soon.body,
       follow_label: c.areas.follow_label,
@@ -256,6 +261,7 @@ function orgJsonLd(c) {
       'https://github.com/fikua',
       'https://www.linkedin.com/company/fikua',
       'https://lab.fikua.com',
+      'https://starflux.fikua.com',
     ],
   };
   return JSON.stringify(data);
