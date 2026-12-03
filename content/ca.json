@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "fikua — Estudi de producte digital",
-    "description": "Del suahili fichua, revelar. Construïm programari que converteix la complexitat en producte, i mantenim un laboratori obert que ho demostra amb resultats reals d'interoperabilitat de l'OpenID Foundation."
+    "title": "Fikua — Programari senzill per a empreses",
+    "description": "Fikua fa programari senzill per a empreses: eines web que resolen un problema concret, amb una quota mensual clara. Des de Barcelona."
   },
   "nav": {
     "home": "Inici",
     "what": "Què fem",
-    "areas": "Àrees",
+    "areas": "Projectes",
     "contact": "Contacte",
     "legal": "Avís legal",
     "privacy": "Privacitat"
@@ -17,34 +17,35 @@
   },
   "hero": {
     "eyebrow": "Del suahili fichua — revelar, treure a la llum.",
-    "title": "Estudi de producte digital",
-    "lead": "Construïm programari propi que converteix el complex en quelcom que es pot veure, usar i entendre. Ara mateix: identitat digital — implementacions reals, resultats d'interoperabilitat reals, compartits obertament.",
-    "cta_primary": "Àrees de treball",
-    "cta_secondary": "Parlem"
+    "title": "Programari senzill per a problemes concrets",
+    "lead": "Fem eines web per a empreses. Cada producte resol un problema que es repeteix, amb una quota mensual clara. Ara triem el primer: si a la teva empresa hi ha una tasca que us fa perdre hores cada setmana, parlem.",
+    "cta_primary": "Parlem",
+    "cta_secondary": "Què fem"
   },
   "what": {
     "title": "Què fem",
-    "p1": "En suahili, <em lang=\"sw\">ficha</em> significa amagar. <em lang=\"sw\">Fichua</em> és el seu oposat: destapar el que estava amagat. Aquesta és l'operació que defineix fikua.",
-    "p2": "Hi ha tecnologia que viu en especificacions denses, documents opacs i processos que ningú no acaba d'entendre. La nostra feina és convertir aquesta complexitat en producte — codi que s'executa, interfícies que s'entenen, eines que s'utilitzen."
+    "p1": "En suahili, <em lang=\"sw\">ficha</em> significa amagar. <em lang=\"sw\">Fichua</em> és el seu oposat: destapar el que estava amagat. Aquesta és l'operació que defineix Fikua.",
+    "p2": "Moltes empreses perden hores amb fulls de càlcul, correus i processos que ningú no ha arreglat. La nostra feina és trobar aquests problemes i convertir-los en una eina senzilla que es fa servir des del primer dia."
   },
   "principles": {
     "title": "Principis",
     "items": [
-      { "title": "Problema abans que solució", "body": "Partim de problemes reals i documentats, no de tecnologies de moda." },
-      { "title": "Especificació com a veritat", "body": "Quan construïm contra un estàndard, mana l'estàndard. Quan construïm contra un mercat, mana l'evidència." },
-      { "title": "Producte, no servei", "body": "Construïm programari propi. No venem hores — venem resultat." }
+      {
+        "title": "Problema abans que solució",
+        "body": "Partim de problemes reals i documentats, no de tecnologies de moda."
+      },
+      {
+        "title": "Construïm amb clients",
+        "body": "Un producte comença quan una empresa el necessita prou per pagar-lo."
+      },
+      {
+        "title": "Producte, no hores",
+        "body": "Fem programari propi. No fem consultoria ni projectes a mida."
+      }
     ]
   },
   "areas": {
-    "title": "Àrees de treball",
-    "lab": {
-      "title": "Laboratori d'identitat digital",
-      "badge": "No comercial per disseny. De moment.",
-      "p1": "Un laboratori obert on implementem els protocols de l'OpenID Foundation per a identitat digital —OID4VCI, OID4VP, SD-JWT VC—, alineats amb eIDAS 2.0 i EUDI ARF 2.8, i els validem contra la suite de conformitat oficial de l'OIDF.",
-      "p2": "Aquí és on Fikua demostra el que sap construir: resultats reals d'interoperabilitat, superats i compartits obertament. És no comercial avui per decisió deliberada — el laboratori llegeix les specs, executa el codi i en publica l'evidència.",
-      "recognition": "Les implementacions d'Issuer de fikua van superar l'OID4VCI Interop #2 i #3 de l'OpenID Foundation, i van ser citades a l'<a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">article d'interoperabilitat de la Fundació del 2025</a>.",
-      "link": "Visita el laboratori"
-    },
+    "title": "Projectes",
     "starflux": {
       "title": "Starflux",
       "badge": "Codi obert",
@@ -53,31 +54,30 @@
       "link": "Descarrega Starflux"
     },
     "soon": {
-      "title": "Properament",
-      "body": "Nous productes en desenvolupament. Les properes àrees de treball s'anunciaran aquí. Escriu a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> si vols assabentar-te'n primer."
+      "title": "Primer producte per a empreses",
+      "body": "En preparació. El triarem amb les empreses que ens expliquin el seu problema. Escriu a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
     },
-    "follow_label": "Segueix fikua a"
+    "follow_label": "Segueix Fikua a"
   },
   "contact": {
     "title": "Parlem",
-    "body": "Preguntes sobre fikua, futurs productes o col·laboracions — escriu-nos. Triem amb cura en què treballem.",
+    "body": "Hi ha una tasca a la teva empresa que us fa perdre hores cada setmana? Explica-nos-la. Triem els productes a partir d'aquestes converses.",
     "meeting_label": "Reserva una reunió",
     "email_label": "hola@fikua.com"
   },
   "footer": {
-    "tagline": "Estudi de producte digital",
+    "tagline": "Programari senzill per a empreses",
     "location": "Barcelona",
     "legal": "Avís legal",
     "privacy": "Privacitat",
-    "lab": "Laboratori",
     "copy": "Tots els drets reservats."
   },
   "legal": {
     "title": "Avís legal",
-    "body": "<h2>Titular del lloc</h2><p>En compliment de l'article 10 de la Llei 34/2002 de Serveis de la Societat de la Informació i Comerç Electrònic (LSSI-CE), es faciliten les dades d'identificació següents:</p><ul><li><strong>Titular:</strong> Oriol Canadés Díez</li><li><strong>NIF:</strong> 47173554W</li><li><strong>Domicili:</strong> Província de Barcelona, Espanya</li><li><strong>Correu de contacte:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Lloc web:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua és actualment un projecte personal sense activitat econòmica registrada. Actualment no es realitza facturació sota aquest nom.</p><h2>Objecte del lloc</h2><p>Aquest lloc ofereix informació general sobre Fikua i sobre un laboratori no comercial dedicat a protocols d'identitat digital. Res del que s'hi publica constitueix una oferta comercial ni un contracte de serveis.</p><h2>Propietat intel·lectual</h2><p>Tots els continguts del lloc — textos, disseny, codi — són propietat d'Oriol Canadés Díez excepte indicació contrària. La seva reproducció, distribució o modificació requereix consentiment previ i per escrit, llevat del cas de citacions breus amb la corresponent atribució.</p><h2>Responsabilitat</h2><p>El titular no assumeix responsabilitat pels danys o perjudicis derivats de l'ús d'aquest lloc, de la informació publicada o dels enllaços a llocs de tercers.</p><h2>Legislació aplicable</h2><p>Aquest avís es regeix per la legislació espanyola. Qualsevol controvèrsia se sotmetrà als jutjats i tribunals de Barcelona.</p><p><em>Última actualització: 2026-05-21</em></p>"
+    "body": "<h2>Titular del lloc</h2><p>En compliment de l'article 10 de la Llei 34/2002 de Serveis de la Societat de la Informació i Comerç Electrònic (LSSI-CE), es faciliten les dades d'identificació següents:</p><ul><li><strong>Titular:</strong> Oriol Canadés Díez</li><li><strong>NIF:</strong> 47173554W</li><li><strong>Domicili:</strong> Província de Barcelona, Espanya</li><li><strong>Correu de contacte:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Lloc web:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua és actualment un projecte personal sense activitat econòmica registrada. Actualment no es realitza facturació sota aquest nom.</p><h2>Objecte del lloc</h2><p>Aquest lloc ofereix informació general sobre Fikua i els seus projectes. Res del que s'hi publica constitueix una oferta comercial ni un contracte de serveis.</p><h2>Propietat intel·lectual</h2><p>Tots els continguts del lloc — textos, disseny, codi — són propietat d'Oriol Canadés Díez excepte indicació contrària. La seva reproducció, distribució o modificació requereix consentiment previ i per escrit, llevat del cas de citacions breus amb la corresponent atribució.</p><h2>Responsabilitat</h2><p>El titular no assumeix responsabilitat pels danys o perjudicis derivats de l'ús d'aquest lloc, de la informació publicada o dels enllaços a llocs de tercers.</p><h2>Legislació aplicable</h2><p>Aquest avís es regeix per la legislació espanyola. Qualsevol controvèrsia se sotmetrà als jutjats i tribunals de Barcelona.</p><p><em>Última actualització: 2026-12-04</em></p>"
   },
   "privacy": {
     "title": "Política de privacitat",
-    "body": "<h2>Responsable del tractament</h2><p>El responsable del tractament de les dades d'aquest lloc és Oriol Canadés Díez (NIF 47173554W), Província de Barcelona, Espanya. Contacte: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>Quines dades recollim</h2><p>Aquest lloc no utilitza actualment galetes, formularis ni scripts de seguiment. Les úniques dades personals que podem rebre són les que decideixis enviar-nos en escriure'ns a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — normalment, nom, adreça de correu i contingut del missatge.</p><h2>Analítica i formularis futurs</h2><p>Tenim previst afegir analítica respectuosa amb la privacitat (Cloudflare Web Analytics, sense galetes i anonimitzada) i, eventualment, formularis de contacte. Quan ho fem, actualitzarem aquesta política. Tot i així, no s'utilitzarà seguiment entre llocs, galetes publicitàries ni perfilat per part de tercers.</p><h2>Base jurídica</h2><p>Per als correus entrants, la base jurídica és el consentiment del remitent i el nostre interès legítim a respondre el seu missatge (Art. 6.1.a i 6.1.f del RGPD).</p><h2>Termini de conservació</h2><p>Els correus es conserven durant el temps necessari per atendre l'assumpte i, com a màxim, fins a 2 anys després. Pots sol·licitar-ne l'eliminació en qualsevol moment.</p><h2>Destinataris</h2><p>No se cedeixen dades a tercers. La recepció del correu es fa mitjançant Cloudflare Email Routing (que actua com a encarregat del transport) i s'emmagatzema en una bústia personal de Microsoft Outlook.</p><h2>Els teus drets</h2><p>D'acord amb el RGPD, tens dret a accedir, rectificar, suprimir, limitar, portar i oposar-te al tractament de les teves dades. Pots exercir-los escrivint a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. També pots presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Canvis en aquesta política</h2><p>Aquesta política es pot actualitzar. Els canvis significatius es reflectiran a la data d'\"última actualització\".</p><p><em>Última actualització: 2026-05-21</em></p>"
+    "body": "<h2>Responsable del tractament</h2><p>El responsable del tractament de les dades d'aquest lloc és Oriol Canadés Díez (NIF 47173554W), Província de Barcelona, Espanya. Contacte: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>Quines dades recollim</h2><p>Aquest lloc no utilitza actualment galetes, formularis ni scripts de seguiment. Les úniques dades personals que podem rebre són les que decideixis enviar-nos en escriure'ns a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — normalment, nom, adreça de correu i contingut del missatge.</p><h2>Analítica i formularis futurs</h2><p>Tenim previst afegir analítica respectuosa amb la privacitat (Cloudflare Web Analytics, sense galetes i anonimitzada) i, eventualment, formularis de contacte. Quan ho fem, actualitzarem aquesta política. Tot i així, no s'utilitzarà seguiment entre llocs, galetes publicitàries ni perfilat per part de tercers.</p><h2>Base jurídica</h2><p>Per als correus entrants, la base jurídica és el consentiment del remitent i el nostre interès legítim a respondre el seu missatge (Art. 6.1.a i 6.1.f del RGPD).</p><h2>Termini de conservació</h2><p>Els correus es conserven durant el temps necessari per atendre l'assumpte i, com a màxim, fins a 2 anys després. Pots sol·licitar-ne l'eliminació en qualsevol moment.</p><h2>Destinataris</h2><p>No se cedeixen dades a tercers. El correu es gestiona amb Google Workspace (Google Ireland Limited), que actua com a encarregat del tractament.</p><h2>Els teus drets</h2><p>D'acord amb el RGPD, tens dret a accedir, rectificar, suprimir, limitar, portar i oposar-te al tractament de les teves dades. Pots exercir-los escrivint a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. També pots presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Canvis en aquesta política</h2><p>Aquesta política es pot actualitzar. Els canvis significatius es reflectiran a la data d'\"última actualització\".</p><p><em>Última actualització: 2026-12-04</em></p>"
   }
 }

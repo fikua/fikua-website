@@ -7,7 +7,7 @@ Corporate website for [fikua.com](https://fikua.com). Static single-page site, d
 - HTML/CSS/JS vanilla — no frameworks
 - Node build script (`build.js`) — emits `dist/`
 - Hosted on Cloudflare Pages
-- Email via Cloudflare Email Routing (`hola@`, `hello@`, `support@`, catch-all)
+- Email via Google Workspace: `hola@fikua.com` is the only public address (`hello@` is an alias). Texts and contact data come from `fikua-docs/docs/brand.md`.
 
 ## Quick start
 

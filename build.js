@@ -112,7 +112,6 @@ function build() {
       footer_location: c.footer.location,
       footer_legal: c.footer.legal,
       footer_privacy: c.footer.privacy,
-      footer_lab: c.footer.lab,
       footer_copy: c.footer.copy,
       year: new Date().getFullYear().toString(),
       skip_to_content: skipLabel(lang),
@@ -141,12 +140,6 @@ function build() {
       principle_3_title: c.principles.items[2].title,
       principle_3_body: c.principles.items[2].body,
       areas_title: c.areas.title,
-      lab_title: c.areas.lab.title,
-      lab_badge: c.areas.lab.badge,
-      lab_p1: c.areas.lab.p1,
-      lab_p2: c.areas.lab.p2,
-      lab_recognition: c.areas.lab.recognition,
-      lab_link: c.areas.lab.link,
       starflux_title: c.areas.starflux.title,
       starflux_badge: c.areas.starflux.badge,
       starflux_p1: c.areas.starflux.p1,
@@ -252,7 +245,7 @@ function orgJsonLd(c) {
   const data = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'fikua',
+    name: 'Fikua',
     url: SITE_URL,
     description: c.meta.description,
     foundingLocation: 'Barcelona, Spain',
@@ -260,7 +253,6 @@ function orgJsonLd(c) {
     sameAs: [
       'https://github.com/fikua',
       'https://www.linkedin.com/company/fikua',
-      'https://lab.fikua.com',
       'https://starflux.fikua.com',
     ],
   };

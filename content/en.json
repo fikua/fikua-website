@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "fikua — Digital product studio",
-    "description": "From Swahili fichua — to reveal. We build software that turns complexity into product, and run an open lab that proves it with real OpenID Foundation interoperability results."
+    "title": "Fikua — Simple software for businesses",
+    "description": "Fikua builds simple software for businesses: web tools that solve one specific problem, for a clear monthly fee. Based in Barcelona."
   },
   "nav": {
     "home": "Home",
     "what": "What we do",
-    "areas": "Areas",
+    "areas": "Projects",
     "contact": "Contact",
     "legal": "Legal notice",
     "privacy": "Privacy"
@@ -17,34 +17,35 @@
   },
   "hero": {
     "eyebrow": "From Swahili fichua — to reveal, to bring to light.",
-    "title": "Digital product studio",
-    "lead": "We build software that turns the complex into something visible, usable, and understandable. Right now: digital identity — real implementations, real interoperability results, shared openly.",
-    "cta_primary": "Areas of work",
-    "cta_secondary": "Get in touch"
+    "title": "Simple software for specific problems",
+    "lead": "We build web tools for businesses. Each product solves one problem that keeps coming back, for a clear monthly fee. We are now choosing the first one: if a task in your company wastes hours every week, let's talk.",
+    "cta_primary": "Get in touch",
+    "cta_secondary": "What we do"
   },
   "what": {
     "title": "What we do",
-    "p1": "In Swahili, <em lang=\"sw\">ficha</em> means to hide. <em lang=\"sw\">Fichua</em> is its opposite: to uncover what is hidden. That is the operation that defines fikua.",
-    "p2": "There is technology that lives in dense specifications, opaque documents, and processes nobody fully understands. Our job is to turn that complexity into product — code that runs, interfaces that make sense, tools that get used."
+    "p1": "In Swahili, <em lang=\"sw\">ficha</em> means to hide. <em lang=\"sw\">Fichua</em> is its opposite: to uncover what is hidden. That is the operation that defines Fikua.",
+    "p2": "Many businesses lose hours to spreadsheets, emails and processes that nobody has fixed. Our job is to find those problems and turn them into a simple tool that works from day one."
   },
   "principles": {
     "title": "Principles",
     "items": [
-      { "title": "Problem before solution", "body": "We start from documented, real problems — not from trendy technologies." },
-      { "title": "Specification as truth", "body": "When we build against a standard, the standard rules. When we build against a market, evidence rules." },
-      { "title": "Product, not service", "body": "We build our own software. We do not sell hours — we sell outcomes." }
+      {
+        "title": "Problem before solution",
+        "body": "We start from documented, real problems — not from trendy technologies."
+      },
+      {
+        "title": "We build with customers",
+        "body": "A product starts when a business needs it enough to pay for it."
+      },
+      {
+        "title": "Product, not hours",
+        "body": "We build our own software. We do not do consulting or custom projects."
+      }
     ]
   },
   "areas": {
-    "title": "Areas of work",
-    "lab": {
-      "title": "Digital identity laboratory",
-      "badge": "Non-commercial by design. For now.",
-      "p1": "An open laboratory where we implement the OpenID Foundation protocols for digital identity — OID4VCI, OID4VP, SD-JWT VC — aligned with eIDAS 2.0 and EUDI ARF 2.8, and validate them against the official OIDF conformance suite.",
-      "p2": "This is where Fikua proves what it can build: real, passing interoperability results, shared openly. It is non-commercial today by deliberate choice — the lab reads the specs, runs the code, and publishes the evidence.",
-      "recognition": "fikua's Issuer implementations passed the OpenID Foundation's OID4VCI Interop #2 and #3, and were cited in the Foundation's <a href=\"https://openid.net/oidf-demonstrates-interoperability-of-new-digital-identity-issuance-standards/\" target=\"_blank\" rel=\"noopener\">2025 interoperability article</a>.",
-      "link": "Visit the laboratory"
-    },
+    "title": "Projects",
     "starflux": {
       "title": "Starflux",
       "badge": "Open source",
@@ -53,31 +54,30 @@
       "link": "Download Starflux"
     },
     "soon": {
-      "title": "Upcoming",
-      "body": "New products in development. The next areas of work will be announced here. Write to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> if you want to hear about them first."
+      "title": "First product for businesses",
+      "body": "In preparation. We will choose it with the businesses that tell us about their problem. Write to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
     },
-    "follow_label": "Follow fikua on"
+    "follow_label": "Follow Fikua on"
   },
   "contact": {
     "title": "Get in touch",
-    "body": "Questions about fikua, future products, or collaborations — write to us. We choose what we work on carefully.",
+    "body": "Is there a task in your company that wastes hours every week? Tell us about it. We choose our products from these conversations.",
     "meeting_label": "Book a meeting",
     "email_label": "hola@fikua.com"
   },
   "footer": {
-    "tagline": "Digital product studio",
+    "tagline": "Simple software for businesses",
     "location": "Barcelona",
     "legal": "Legal notice",
     "privacy": "Privacy",
-    "lab": "Laboratory",
     "copy": "All rights reserved."
   },
   "legal": {
     "title": "Legal notice",
-    "body": "<h2>Site owner</h2><p>In compliance with article 10 of Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), the following identification details are provided:</p><ul><li><strong>Owner:</strong> Oriol Canadés Díez</li><li><strong>ID (NIF):</strong> 47173554W</li><li><strong>Address:</strong> Province of Barcelona, Spain</li><li><strong>Contact email:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Site:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua is currently a non-commercial personal project. No economic activity is registered under this name at present.</p><h2>Purpose of the site</h2><p>This site provides general information about Fikua and a non-commercial laboratory focused on digital identity protocols. Nothing on this site constitutes a commercial offer or a service contract.</p><h2>Intellectual property</h2><p>All content on this site — texts, design, code — is owned by Oriol Canadés Díez unless otherwise stated. Reproduction, distribution, or modification is allowed only with prior written consent, except for short citations with proper attribution.</p><h2>Liability</h2><p>The owner accepts no liability for damages of any kind arising from the use of this site, the information published on it, or links to third-party sites.</p><h2>Applicable law</h2><p>This notice is governed by Spanish law. Any dispute will be submitted to the courts of Barcelona.</p><p><em>Last updated: 2026-05-21</em></p>"
+    "body": "<h2>Site owner</h2><p>In compliance with article 10 of Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), the following identification details are provided:</p><ul><li><strong>Owner:</strong> Oriol Canadés Díez</li><li><strong>ID (NIF):</strong> 47173554W</li><li><strong>Address:</strong> Province of Barcelona, Spain</li><li><strong>Contact email:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Site:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua is currently a non-commercial personal project. No economic activity is registered under this name at present.</p><h2>Purpose of the site</h2><p>This site provides general information about Fikua and its projects. Nothing on this site constitutes a commercial offer or a service contract.</p><h2>Intellectual property</h2><p>All content on this site — texts, design, code — is owned by Oriol Canadés Díez unless otherwise stated. Reproduction, distribution, or modification is allowed only with prior written consent, except for short citations with proper attribution.</p><h2>Liability</h2><p>The owner accepts no liability for damages of any kind arising from the use of this site, the information published on it, or links to third-party sites.</p><h2>Applicable law</h2><p>This notice is governed by Spanish law. Any dispute will be submitted to the courts of Barcelona.</p><p><em>Last updated: 2026-12-04</em></p>"
   },
   "privacy": {
     "title": "Privacy policy",
-    "body": "<h2>Data controller</h2><p>The data controller of this site is Oriol Canadés Díez (NIF 47173554W), Province of Barcelona, Spain. Contact: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>What data we collect</h2><p>This site does not currently use cookies, forms, or tracking scripts. The only personal data we may receive is whatever you choose to send us when emailing <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — typically your name, email address, and the content of your message.</p><h2>Future analytics and forms</h2><p>We plan to add privacy-friendly analytics (Cloudflare Web Analytics, cookieless and anonymized) and may add contact forms in the future. When we do, this policy will be updated. Even then, no cross-site tracking, advertising cookies, or third-party profiling will be used.</p><h2>Legal basis</h2><p>For inbound emails, the legal basis is your consent and our legitimate interest in responding to your message (Art. 6.1.a and 6.1.f GDPR).</p><h2>How long we keep your data</h2><p>Emails are kept for as long as needed to address the matter, and up to a maximum of 2 years afterwards. You can request earlier deletion at any time.</p><h2>Recipients</h2><p>Your data is not shared with third parties. Email is delivered through Cloudflare Email Routing (which acts as a transport processor) and stored in a personal Microsoft Outlook mailbox.</p><h2>Your rights</h2><p>Under the GDPR, you have the right to access, rectify, erase, restrict, port, and object to the processing of your data. You can exercise these rights by writing to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. You also have the right to lodge a complaint with the Spanish Data Protection Agency (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Changes to this policy</h2><p>We may update this policy. Significant changes will be reflected in the \"last updated\" date below.</p><p><em>Last updated: 2026-05-21</em></p>"
+    "body": "<h2>Data controller</h2><p>The data controller of this site is Oriol Canadés Díez (NIF 47173554W), Province of Barcelona, Spain. Contact: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>What data we collect</h2><p>This site does not currently use cookies, forms, or tracking scripts. The only personal data we may receive is whatever you choose to send us when emailing <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — typically your name, email address, and the content of your message.</p><h2>Future analytics and forms</h2><p>We plan to add privacy-friendly analytics (Cloudflare Web Analytics, cookieless and anonymized) and may add contact forms in the future. When we do, this policy will be updated. Even then, no cross-site tracking, advertising cookies, or third-party profiling will be used.</p><h2>Legal basis</h2><p>For inbound emails, the legal basis is your consent and our legitimate interest in responding to your message (Art. 6.1.a and 6.1.f GDPR).</p><h2>How long we keep your data</h2><p>Emails are kept for as long as needed to address the matter, and up to a maximum of 2 years afterwards. You can request earlier deletion at any time.</p><h2>Recipients</h2><p>Your data is not shared with third parties. Email is handled by Google Workspace (Google Ireland Limited), which acts as a data processor.</p><h2>Your rights</h2><p>Under the GDPR, you have the right to access, rectify, erase, restrict, port, and object to the processing of your data. You can exercise these rights by writing to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. You also have the right to lodge a complaint with the Spanish Data Protection Agency (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Changes to this policy</h2><p>We may update this policy. Significant changes will be reflected in the \"last updated\" date below.</p><p><em>Last updated: 2026-12-04</em></p>"
   }
 }
