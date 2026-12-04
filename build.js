@@ -13,6 +13,43 @@ const SITE_URL = 'https://fikua.com';
 // so the site itself collects no personal data — privacy policy stays accurate).
 const MEETING_URL = 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0wCeTN_rFOggl-Rdkw4h64vJ97xFujzh4egCdqcTi7-BgprNka-bmXpzCEGVd543Z17N7SPHna';
 
+// Cloudflare Web Analytics site token (cookieless). Public by design: it ends
+// up in the HTML. Empty = no beacon. Created in the Cloudflare dashboard
+// (Analytics & Logs > Web Analytics, host fikua.com, manual JS snippet).
+const ANALYTICS_TOKEN = '';
+
+// Contact clicks cannot be counted as events in Web Analytics, so each contact
+// link goes through a small page that loads the beacon and then redirects.
+// A page view of /trucada/ or /correu/ is one click.
+const CONTACT_REDIRECTS = [
+  { dir: 'trucada', target: MEETING_URL },
+  { dir: 'correu', target: 'mailto:hola@fikua.com' },
+];
+
+function analyticsTag() {
+  if (!ANALYTICS_TOKEN) return '';
+  return `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>`;
+}
+
+function redirectPage(target) {
+  return `<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fikua</title>
+  <noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript>
+  ${analyticsTag()}
+</head>
+<body style="font-family:system-ui,sans-serif;padding:2rem">
+  <p><a href="${target}">Continua · Continúa · Continue</a></p>
+  <script>setTimeout(function () { window.location.replace(${JSON.stringify(target)}); }, 400);</script>
+</body>
+</html>
+`;
+}
+
 const LANGS = ['en', 'es', 'ca'];
 const DEFAULT_LANG = 'en';
 
@@ -110,6 +147,7 @@ function build() {
       route_privacy: c.routes.privacy,
       footer_tagline: c.footer.tagline,
       footer_location: c.footer.location,
+      analytics: analyticsTag(),
       footer_legal: c.footer.legal,
       footer_privacy: c.footer.privacy,
       footer_copy: c.footer.copy,
@@ -152,7 +190,7 @@ function build() {
       contact_body: c.contact.body,
       contact_email_label: c.contact.email_label,
       contact_meeting_label: c.contact.meeting_label,
-      contact_meeting_url: MEETING_URL,
+      contact_meeting_url: '/trucada/',
     });
 
     const homeHtml = renderPage(homeContent, {
@@ -209,6 +247,13 @@ function build() {
   // --- Root index.html: language detection redirect ---
   const rootIndex = readFile(path.join(SRC, 'index.html'));
   fs.writeFileSync(path.join(DIST, 'index.html'), rootIndex);
+
+  // --- Contact redirect pages (count clicks) ---
+  for (const r of CONTACT_REDIRECTS) {
+    const dir = path.join(DIST, r.dir);
+    ensureDir(dir);
+    fs.writeFileSync(path.join(dir, 'index.html'), redirectPage(r.target));
+  }
 
   // --- 404 page ---
   const notFound = readFile(path.join(SRC, '404.html'));
