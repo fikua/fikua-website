@@ -16,7 +16,7 @@ const MEETING_URL = 'https://calendar.google.com/calendar/u/0/appointments/sched
 // Cloudflare Web Analytics site token (cookieless). Public by design: it ends
 // up in the HTML. Empty = no beacon. Created in the Cloudflare dashboard
 // (Analytics & Logs > Web Analytics, host fikua.com, manual JS snippet).
-const ANALYTICS_TOKEN = '';
+const ANALYTICS_TOKEN = '91dd8ac0653f45e7ad103fe6f3541fe3';
 
 // Contact clicks cannot be counted as events in Web Analytics, so each contact
 // link goes through a small page that loads the beacon and then redirects.
@@ -28,7 +28,7 @@ const CONTACT_REDIRECTS = [
 
 function analyticsTag() {
   if (!ANALYTICS_TOKEN) return '';
-  return `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>`;
+  return `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>`;
 }
 
 function redirectPage(target) {
