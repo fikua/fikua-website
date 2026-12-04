@@ -1,13 +1,17 @@
 {
   "meta": {
-    "title": "Fikua — Software sencillo para empresas",
-    "description": "Fikua hace software sencillo para empresas: herramientas web que resuelven un problema concreto, con una cuota mensual clara. Desde Barcelona."
+    "title": "Fikua — Herramientas sencillas para pymes",
+    "description": "Hago herramientas web sencillas para pymes. Cada herramienta resuelve una tarea que te hace perder horas cada semana, con una cuota mensual clara. Desde Barcelona."
   },
   "nav": {
+    "label": "Principal",
+    "tasks": "Las tareas",
+    "how": "Cómo trabajo",
+    "who": "Quién hay detrás",
+    "call": "Reserva una llamada",
+    "menu": "Menú",
+    "lang_label": "Idioma",
     "home": "Inicio",
-    "what": "Qué hacemos",
-    "areas": "Proyectos",
-    "contact": "Contacto",
     "legal": "Aviso legal",
     "privacy": "Privacidad"
   },
@@ -16,61 +20,86 @@
     "privacy": "privacidad"
   },
   "hero": {
-    "eyebrow": "Del suajili fichua — revelar, sacar a la luz.",
-    "title": "Software sencillo para problemas concretos",
-    "lead": "Hacemos herramientas web para empresas. Cada producto resuelve un problema que se repite, con una cuota mensual clara. Ahora elegimos el primero: si en tu empresa hay una tarea que os hace perder horas cada semana, hablemos.",
-    "cta_primary": "Hablemos",
-    "cta_secondary": "Qué hacemos"
+    "title": "Herramientas sencillas para las tareas que hacen perder horas a una pyme",
+    "lead": "Hago herramientas web para pymes. Cada herramienta resuelve una tarea que te hace perder horas cada semana, con una cuota mensual clara.",
+    "call": "Reserva una llamada de 20 minutos",
+    "mail": "Escribe a hola@fikua.com",
+    "place": "Desde Barcelona, en catalán, castellano e inglés."
   },
-  "what": {
-    "title": "Qué hacemos",
-    "p1": "En suajili, <em lang=\"sw\">ficha</em> significa esconder. <em lang=\"sw\">Fichua</em> es su opuesto: destapar lo escondido. Esa es la operación que define a Fikua.",
-    "p2": "Muchas empresas pierden horas con hojas de cálculo, correos y procesos que nadie ha arreglado. Nuestro trabajo es encontrar esos problemas y convertirlos en una herramienta sencilla que se usa desde el primer día."
+  "ex": {
+    "label": "Ejemplo ilustrativo: una hoja de cálculo de turnos convertida en una herramienta. Muestra una semana con cuatro turnos: tres confirmados y uno al que le falta la mañana.",
+    "caption": "Ejemplo ilustrativo.",
+    "before": "Antes: una hoja que pasa de mano en mano.",
+    "after": "Ahora: una herramienta que todos entienden.",
+    "file_meta": "Modificado por 4 personas",
+    "note1": "llamar a Jordi",
+    "note2": "ver correo",
+    "note3": "¿versión antigua?",
+    "url": "turnos.ejemplo.es",
+    "ws": "Tienda Ejemplo",
+    "side_shifts": "Turnos",
+    "side_team": "Equipo",
+    "side_alerts": "Avisos",
+    "week": "Semana del 7 de diciembre",
+    "progress": "3 de 4 confirmados",
+    "d1": "Lu 7",
+    "d2": "Ma 8",
+    "d3": "Mi 9",
+    "d4": "Ju 10",
+    "ok": "Confirmado",
+    "wait": "Falta la mañana",
+    "toast": "Pau ha confirmado el turno del martes"
   },
-  "principles": {
-    "title": "Principios",
-    "items": [
-      {
-        "title": "Problema antes que solución",
-        "body": "Partimos de problemas reales y documentados, no de tecnologías de moda."
-      },
-      {
-        "title": "Construimos con clientes",
-        "body": "Un producto empieza cuando una empresa lo necesita lo bastante para pagarlo."
-      },
-      {
-        "title": "Producto, no horas",
-        "body": "Hacemos software propio. No hacemos consultoría ni proyectos a medida."
-      }
-    ]
+  "tasks": {
+    "title": "Las tareas que nadie ha arreglado",
+    "lead": "Muchas empresas pierden horas con hojas de cálculo, correos y procesos que se han hecho siempre igual. Busco estas tareas y hago con ellas una herramienta sencilla que se usa desde el primer día.",
+    "before": "Antes",
+    "after": "Después",
+    "b1": "Una hoja de cálculo que pasa de mano en mano y nadie sabe qué versión es la buena.",
+    "a1": "Una sola lista, siempre al día, que cada uno ve desde el móvil.",
+    "b2": "Correos de ida y vuelta para confirmar una cita, un turno o un pedido.",
+    "a2": "Cada persona confirma con un clic, y tú lo ves al momento.",
+    "b3": "Datos que se escriben dos veces, en dos programas que no se hablan.",
+    "a3": "Los datos se escriben una vez y llegan donde hace falta."
   },
-  "areas": {
-    "title": "Proyectos",
-    "starflux": {
-      "title": "Starflux",
-      "badge": "Código abierto",
-      "p1": "Una aplicación de escritorio nativa (macOS, Windows, Linux) para fotometría de apertura diferencial sobre series de imágenes FITS: tránsitos de exoplanetas, estrellas variables, ocultaciones de asteroides y otra ciencia de curvas de luz.",
-      "p2": "Sucesor espiritual de FotoDif, escrito en Go. Es un proyecto de código abierto coordinado por Fikua.",
-      "link": "Descarga Starflux"
-    },
-    "soon": {
-      "title": "Primer producto para empresas",
-      "body": "En preparación. Lo elegiremos con las empresas que nos expliquen su problema. Escribe a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
-    },
-    "follow_label": "Sigue a Fikua en"
+  "how": {
+    "title": "Cómo trabajo",
+    "lead": "Parto de quejas reales y repetidas, no de tecnologías de moda. Una herramienta empieza cuando una empresa la necesita lo bastante para pagarla.",
+    "step": "Paso",
+    "s1_title": "Me explicas la tarea",
+    "s1_body": "Una llamada de 20 minutos, sin compromiso y sin presentaciones comerciales.",
+    "s2_title": "Te propongo una herramienta y un precio",
+    "s2_body": "Antes de escribir código. Si no sale a cuenta, te lo diré.",
+    "s3_title": "La usas cada día",
+    "s3_body": "Pagas una cuota mensual. No hago proyectos a medida ni facturo horas.",
+    "v1_title": "Llamada con Fikua",
+    "v1_sub": "20 minutos, martes",
+    "v2_title": "Propuesta: herramienta de turnos",
+    "v2_fee": "Cuota mensual",
+    "v2_fixed": "cerrada",
+    "v3_a": "Marta, lunes",
+    "v3_b": "Pau, martes",
+    "v3_c": "Jordi, jueves"
   },
-  "contact": {
-    "title": "Hablemos",
-    "body": "¿Hay una tarea en tu empresa que os hace perder horas cada semana? Cuéntanosla. Elegimos los productos a partir de estas conversaciones.",
-    "meeting_label": "Reserva una llamada de 20 minutos",
-    "email_label": "hola@fikua.com"
+  "who": {
+    "title": "Quién hay detrás",
+    "p1": "<strong>Soy Oriol Canadés.</strong> Trabajo en producto y en desarrollo de software. Fikua es mi estudio: hago herramientas pequeñas que resuelven una cosa y la resuelven bien.",
+    "p2": "El nombre viene del suajili <i lang=\"sw\">fichua</i>, revelar: una buena herramienta hace visible lo que antes estaba escondido en una hoja o en un buzón.",
+    "f1": "Barcelona",
+    "f2": "Catalán, castellano e inglés",
+    "f3": "Reuniones en persona si estás cerca",
+    "linkedin": "Mi perfil en LinkedIn",
+    "photo_alt": "Oriol Canadés, sonriendo, con una chaqueta vaquera"
+  },
+  "end": {
+    "title": "¿Qué tarea te hace perder horas?",
+    "lead": "Cuéntamela en 20 minutos. Si no te puedo ayudar, te lo diré."
   },
   "footer": {
-    "tagline": "Software sencillo para empresas",
-    "location": "Barcelona",
-    "legal": "Aviso legal",
-    "privacy": "Privacidad",
-    "copy": "Todos los derechos reservados."
+    "blurb": "Software sencillo para problemas concretos de las empresas.",
+    "contact": "Contacto",
+    "legal_title": "Legal",
+    "starflux": "Código abierto: Starflux"
   },
   "legal": {
     "title": "Aviso legal",

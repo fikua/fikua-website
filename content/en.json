@@ -1,13 +1,17 @@
 {
   "meta": {
-    "title": "Fikua — Simple software for businesses",
-    "description": "Fikua builds simple software for businesses: web tools that solve one specific problem, for a clear monthly fee. Based in Barcelona."
+    "title": "Fikua — Simple tools for small businesses",
+    "description": "I build simple web tools for small businesses. Each tool solves one task that wastes hours every week, for a clear monthly fee. Based in Barcelona."
   },
   "nav": {
+    "label": "Main",
+    "tasks": "The tasks",
+    "how": "How I work",
+    "who": "Who's behind it",
+    "call": "Book a call",
+    "menu": "Menu",
+    "lang_label": "Language",
     "home": "Home",
-    "what": "What we do",
-    "areas": "Projects",
-    "contact": "Contact",
     "legal": "Legal notice",
     "privacy": "Privacy"
   },
@@ -16,61 +20,86 @@
     "privacy": "privacy"
   },
   "hero": {
-    "eyebrow": "From Swahili fichua — to reveal, to bring to light.",
-    "title": "Simple software for specific problems",
-    "lead": "We build web tools for businesses. Each product solves one problem that keeps coming back, for a clear monthly fee. We are now choosing the first one: if a task in your company wastes hours every week, let's talk.",
-    "cta_primary": "Get in touch",
-    "cta_secondary": "What we do"
+    "title": "Simple tools for the tasks that waste a small business hours",
+    "lead": "I build web tools for small businesses. Each tool solves one task that wastes hours every week, for a clear monthly fee.",
+    "call": "Book a 20-minute call",
+    "mail": "Write to hola@fikua.com",
+    "place": "Based in Barcelona. I work in Catalan, Spanish and English."
   },
-  "what": {
-    "title": "What we do",
-    "p1": "In Swahili, <em lang=\"sw\">ficha</em> means to hide. <em lang=\"sw\">Fichua</em> is its opposite: to uncover what is hidden. That is the operation that defines Fikua.",
-    "p2": "Many businesses lose hours to spreadsheets, emails and processes that nobody has fixed. Our job is to find those problems and turn them into a simple tool that works from day one."
+  "ex": {
+    "label": "Illustrative example: a shift spreadsheet turned into a tool. It shows a week with four shifts: three confirmed and one missing the morning.",
+    "caption": "Illustrative example.",
+    "before": "Before: a spreadsheet passed from hand to hand.",
+    "after": "Now: a tool everyone understands.",
+    "file_meta": "Edited by 4 people",
+    "note1": "call Jordi",
+    "note2": "check email",
+    "note3": "old version?",
+    "url": "shifts.example.com",
+    "ws": "Example Shop",
+    "side_shifts": "Shifts",
+    "side_team": "Team",
+    "side_alerts": "Alerts",
+    "week": "Week of 7 December",
+    "progress": "3 of 4 confirmed",
+    "d1": "Mon 7",
+    "d2": "Tue 8",
+    "d3": "Wed 9",
+    "d4": "Thu 10",
+    "ok": "Confirmed",
+    "wait": "Morning missing",
+    "toast": "Pau confirmed Tuesday's shift"
   },
-  "principles": {
-    "title": "Principles",
-    "items": [
-      {
-        "title": "Problem before solution",
-        "body": "We start from documented, real problems — not from trendy technologies."
-      },
-      {
-        "title": "We build with customers",
-        "body": "A product starts when a business needs it enough to pay for it."
-      },
-      {
-        "title": "Product, not hours",
-        "body": "We build our own software. We do not do consulting or custom projects."
-      }
-    ]
+  "tasks": {
+    "title": "The tasks nobody has fixed",
+    "lead": "Many businesses lose hours to spreadsheets, emails and processes that have always been done the same way. I find these tasks and turn them into a simple tool that works from day one.",
+    "before": "Before",
+    "after": "After",
+    "b1": "A spreadsheet passed from hand to hand, and nobody knows which version is the right one.",
+    "a1": "One list, always up to date, that everyone sees on their phone.",
+    "b2": "Emails back and forth to confirm an appointment, a shift or an order.",
+    "a2": "Each person confirms with one click, and you see it at once.",
+    "b3": "Data typed twice, in two programs that don't talk to each other.",
+    "a3": "Data is typed once and gets where it needs to go."
   },
-  "areas": {
-    "title": "Projects",
-    "starflux": {
-      "title": "Starflux",
-      "badge": "Open source",
-      "p1": "A native desktop app (macOS, Windows, Linux) for differential aperture photometry on FITS image series: exoplanet transits, variable stars, asteroid occultations, and other light-curve science.",
-      "p2": "Spiritual successor to FotoDif, written in Go. It is an open-source project coordinated by Fikua.",
-      "link": "Download Starflux"
-    },
-    "soon": {
-      "title": "First product for businesses",
-      "body": "In preparation. We will choose it with the businesses that tell us about their problem. Write to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
-    },
-    "follow_label": "Follow Fikua on"
+  "how": {
+    "title": "How I work",
+    "lead": "I start from real, repeated complaints, not from trendy technology. A tool starts when a business needs it enough to pay for it.",
+    "step": "Step",
+    "s1_title": "You tell me about the task",
+    "s1_body": "A 20-minute call, with no commitment and no sales pitch.",
+    "s2_title": "I propose a tool and a price",
+    "s2_body": "Before I write any code. If it doesn't pay off, I'll tell you.",
+    "s3_title": "You use it every day",
+    "s3_body": "You pay a monthly fee. I do not do custom projects or bill hours.",
+    "v1_title": "Call with Fikua",
+    "v1_sub": "20 minutes, Tuesday",
+    "v2_title": "Proposal: shift tool",
+    "v2_fee": "Monthly fee",
+    "v2_fixed": "fixed",
+    "v3_a": "Marta, Monday",
+    "v3_b": "Pau, Tuesday",
+    "v3_c": "Jordi, Thursday"
   },
-  "contact": {
-    "title": "Get in touch",
-    "body": "Is there a task in your company that wastes hours every week? Tell us about it. We choose our products from these conversations.",
-    "meeting_label": "Book a 20-minute call",
-    "email_label": "hola@fikua.com"
+  "who": {
+    "title": "Who's behind it",
+    "p1": "<strong>I'm Oriol Canadés.</strong> I work in product and software development. Fikua is my studio: I build small tools that solve one thing and solve it well.",
+    "p2": "The name comes from the Swahili <i lang=\"sw\">fichua</i>, to reveal: a good tool makes visible what was hidden in a spreadsheet or an inbox.",
+    "f1": "Barcelona",
+    "f2": "Catalan, Spanish and English",
+    "f3": "Meetings in person if you are nearby",
+    "linkedin": "My LinkedIn profile",
+    "photo_alt": "Oriol Canadés, smiling, in a denim jacket"
+  },
+  "end": {
+    "title": "Which task wastes your hours?",
+    "lead": "Tell me about it in 20 minutes. If I can't help, I'll tell you."
   },
   "footer": {
-    "tagline": "Simple software for businesses",
-    "location": "Barcelona",
-    "legal": "Legal notice",
-    "privacy": "Privacy",
-    "copy": "All rights reserved."
+    "blurb": "Simple software for specific business problems.",
+    "contact": "Contact",
+    "legal_title": "Legal",
+    "starflux": "Open source: Starflux"
   },
   "legal": {
     "title": "Legal notice",
