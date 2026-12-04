@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="191" viewBox="0 0 1128 191" fill="none" role="img" aria-label="Fikua">
+  <!-- LinkedIn company banner, 1128x191. The page logo covers the bottom-left
+       corner on desktop and mobile crops the sides: keep the left third empty
+       and the content in the centre-right. Only the domain as text, so it
+       works in every language of the page. -->
+  <rect width="1128" height="191" fill="#FCFCFC"/>
+  <rect x="0" y="183" width="1128" height="8" fill="#1A4C9C"/>
+
+  <!-- Compass star, centred at (900, 92) -->
+  <g transform="translate(900 92) scale(0.36) translate(-250 -250)" stroke-width="26" stroke-linecap="round">
+    <line x1="250.00" y1="220.00" x2="250.00" y2="35.00"  stroke="#E1241A"/>
+    <line x1="275.98" y1="235.00" x2="436.20" y2="142.50" stroke="#F6C915"/>
+    <line x1="275.98" y1="265.00" x2="436.20" y2="357.50" stroke="#1A1A1A"/>
+    <line x1="250.00" y1="280.00" x2="250.00" y2="465.00" stroke="#1A4C9C"/>
+    <line x1="224.02" y1="265.00" x2="63.80"  y2="357.50" stroke="#F6C915"/>
+    <line x1="224.02" y1="235.00" x2="63.80"  y2="142.50" stroke="#1A1A1A"/>
+  </g>
+
+  <!-- Small echo stars, fading to the left -->
+  <g transform="translate(600 70) scale(0.12) translate(-250 -250)" stroke-width="26" stroke-linecap="round" opacity="0.55">
+    <line x1="250" y1="220" x2="250" y2="35" stroke="#E1241A"/>
+    <line x1="276" y1="235" x2="436" y2="142" stroke="#F6C915"/>
+    <line x1="276" y1="265" x2="436" y2="358" stroke="#1A1A1A"/>
+    <line x1="250" y1="280" x2="250" y2="465" stroke="#1A4C9C"/>
+    <line x1="224" y1="265" x2="64" y2="358" stroke="#F6C915"/>
+    <line x1="224" y1="235" x2="64" y2="142" stroke="#1A1A1A"/>
+  </g>
+  <g transform="translate(480 130) scale(0.08) translate(-250 -250)" stroke-width="26" stroke-linecap="round" opacity="0.35">
+    <line x1="250" y1="220" x2="250" y2="35" stroke="#E1241A"/>
+    <line x1="276" y1="235" x2="436" y2="142" stroke="#F6C915"/>
+    <line x1="276" y1="265" x2="436" y2="358" stroke="#1A1A1A"/>
+    <line x1="250" y1="280" x2="250" y2="465" stroke="#1A4C9C"/>
+    <line x1="224" y1="265" x2="64" y2="358" stroke="#F6C915"/>
+    <line x1="224" y1="235" x2="64" y2="142" stroke="#1A1A1A"/>
+  </g>
+  <g transform="translate(395 60) scale(0.05) translate(-250 -250)" stroke-width="26" stroke-linecap="round" opacity="0.2">
+    <line x1="250" y1="220" x2="250" y2="35" stroke="#E1241A"/>
+    <line x1="276" y1="235" x2="436" y2="142" stroke="#F6C915"/>
+    <line x1="276" y1="265" x2="436" y2="358" stroke="#1A1A1A"/>
+    <line x1="250" y1="280" x2="250" y2="465" stroke="#1A4C9C"/>
+    <line x1="224" y1="265" x2="64" y2="358" stroke="#F6C915"/>
+    <line x1="224" y1="235" x2="64" y2="142" stroke="#1A1A1A"/>
+  </g>
+
+  <text x="1090" y="160" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#1A1A1A">fikua.com</text>
+</svg>
