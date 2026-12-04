@@ -76,6 +76,15 @@ function render(template, vars) {
   return out;
 }
 
+function flatten(obj, prefix = '', out = {}) {
+  for (const [k, v] of Object.entries(obj)) {
+    const key = prefix ? `${prefix}_${k}` : k;
+    if (v && typeof v === 'object') flatten(v, key, out);
+    else out[key] = String(v);
+  }
+  return out;
+}
+
 function readFile(p) {
   return fs.readFileSync(p, 'utf-8');
 }
@@ -132,25 +141,15 @@ function build() {
       .map(l => `<a href="/${l}/" hreflang="${l}">${langName(l)}</a>`)
       .join('');
 
+    // Every content key is available to the templates as {{section_key}}
+    // (nested keys joined with "_"), plus the computed values below.
     const baseVars = {
+      ...flatten(c),
       lang,
       site_url: SITE_URL,
       lang_current: lang.toUpperCase(),
       lang_switcher: langSwitcher,
-      nav_home: c.nav.home,
-      nav_what: c.nav.what,
-      nav_areas: c.nav.areas,
-      nav_contact: c.nav.contact,
-      nav_legal: c.nav.legal,
-      nav_privacy: c.nav.privacy,
-      route_legal: c.routes.legal,
-      route_privacy: c.routes.privacy,
-      footer_tagline: c.footer.tagline,
-      footer_location: c.footer.location,
       analytics: analyticsTag(),
-      footer_legal: c.footer.legal,
-      footer_privacy: c.footer.privacy,
-      footer_copy: c.footer.copy,
       year: new Date().getFullYear().toString(),
       skip_to_content: skipLabel(lang),
       org_jsonld: orgJsonLd(c),
@@ -161,37 +160,7 @@ function build() {
     }
 
     // --- Home ---
-    const homeContent = render(homeTemplate, {
-      hero_eyebrow: c.hero.eyebrow,
-      hero_title: c.hero.title,
-      hero_lead: c.hero.lead,
-      hero_cta_primary: c.hero.cta_primary,
-      hero_cta_secondary: c.hero.cta_secondary,
-      what_title: c.what.title,
-      what_p1: c.what.p1,
-      what_p2: c.what.p2,
-      principles_title: c.principles.title,
-      principle_1_title: c.principles.items[0].title,
-      principle_1_body: c.principles.items[0].body,
-      principle_2_title: c.principles.items[1].title,
-      principle_2_body: c.principles.items[1].body,
-      principle_3_title: c.principles.items[2].title,
-      principle_3_body: c.principles.items[2].body,
-      areas_title: c.areas.title,
-      starflux_title: c.areas.starflux.title,
-      starflux_badge: c.areas.starflux.badge,
-      starflux_p1: c.areas.starflux.p1,
-      starflux_p2: c.areas.starflux.p2,
-      starflux_link: c.areas.starflux.link,
-      soon_title: c.areas.soon.title,
-      soon_body: c.areas.soon.body,
-      follow_label: c.areas.follow_label,
-      contact_title: c.contact.title,
-      contact_body: c.contact.body,
-      contact_email_label: c.contact.email_label,
-      contact_meeting_label: c.contact.meeting_label,
-      contact_meeting_url: '/trucada/',
-    });
+    const homeContent = render(homeTemplate, baseVars);
 
     const homeHtml = renderPage(homeContent, {
       page_title: c.meta.title,
@@ -298,7 +267,6 @@ function orgJsonLd(c) {
     sameAs: [
       'https://github.com/fikua',
       'https://www.linkedin.com/company/fikua',
-      'https://starflux.fikua.com',
     ],
   };
   return JSON.stringify(data);

@@ -5,6 +5,7 @@ Corporate website for [fikua.com](https://fikua.com). Static single-page site, d
 ## Stack
 
 - HTML/CSS/JS vanilla — no frameworks
+- Geist font, self-hosted in `assets/fonts/` (SIL OFL, licence next to the file)
 - Node build script (`build.js`) — emits `dist/`
 - Hosted on Cloudflare Pages
 - Email via Google Workspace: `hola@fikua.com` is the only public address (`hello@` is an alias). Texts and contact data come from `fikua-docs/docs/brand.md`.

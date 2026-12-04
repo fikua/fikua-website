@@ -1,13 +1,17 @@
 {
   "meta": {
-    "title": "Fikua — Programari senzill per a empreses",
-    "description": "Fikua fa programari senzill per a empreses: eines web que resolen un problema concret, amb una quota mensual clara. Des de Barcelona."
+    "title": "Fikua — Eines senzilles per a pimes",
+    "description": "Faig eines web senzilles per a pimes. Cada eina resol una tasca que et fa perdre hores cada setmana, amb una quota mensual clara. Des de Barcelona."
   },
   "nav": {
+    "label": "Principal",
+    "tasks": "Les tasques",
+    "how": "Com treballo",
+    "who": "Qui hi ha darrere",
+    "call": "Reserva una trucada",
+    "menu": "Menú",
+    "lang_label": "Idioma",
     "home": "Inici",
-    "what": "Què fem",
-    "areas": "Projectes",
-    "contact": "Contacte",
     "legal": "Avís legal",
     "privacy": "Privacitat"
   },
@@ -16,61 +20,86 @@
     "privacy": "privacitat"
   },
   "hero": {
-    "eyebrow": "Del suahili fichua — revelar, treure a la llum.",
-    "title": "Programari senzill per a problemes concrets",
-    "lead": "Fem eines web per a empreses. Cada producte resol un problema que es repeteix, amb una quota mensual clara. Ara triem el primer: si a la teva empresa hi ha una tasca que us fa perdre hores cada setmana, parlem.",
-    "cta_primary": "Parlem",
-    "cta_secondary": "Què fem"
+    "title": "Eines senzilles per a les tasques que fan perdre hores a una pime",
+    "lead": "Faig eines web per a pimes. Cada eina resol una tasca que et fa perdre hores cada setmana, amb una quota mensual clara.",
+    "call": "Reserva una trucada de 20 minuts",
+    "mail": "Escriu a hola@fikua.com",
+    "place": "Des de Barcelona, en català, castellà i anglès."
   },
-  "what": {
-    "title": "Què fem",
-    "p1": "En suahili, <em lang=\"sw\">ficha</em> significa amagar. <em lang=\"sw\">Fichua</em> és el seu oposat: destapar el que estava amagat. Aquesta és l'operació que defineix Fikua.",
-    "p2": "Moltes empreses perden hores amb fulls de càlcul, correus i processos que ningú no ha arreglat. La nostra feina és trobar aquests problemes i convertir-los en una eina senzilla que es fa servir des del primer dia."
+  "ex": {
+    "label": "Exemple il·lustratiu: un full de càlcul de torns convertit en una eina. Mostra una setmana amb quatre torns: tres de confirmats i un al qual falta el matí.",
+    "caption": "Exemple il·lustratiu.",
+    "before": "Abans: un full que passa de mà en mà.",
+    "after": "Ara: una eina que tothom entén.",
+    "file_meta": "Modificat per 4 persones",
+    "note1": "trucar Jordi",
+    "note2": "veure correu",
+    "note3": "versió antiga?",
+    "url": "torns.exemple.cat",
+    "ws": "Botiga Exemple",
+    "side_shifts": "Torns",
+    "side_team": "Equip",
+    "side_alerts": "Avisos",
+    "week": "Setmana del 7 de desembre",
+    "progress": "3 de 4 confirmats",
+    "d1": "Dl 7",
+    "d2": "Dt 8",
+    "d3": "Dc 9",
+    "d4": "Dj 10",
+    "ok": "Confirmat",
+    "wait": "Falta el matí",
+    "toast": "Pau ha confirmat el torn de dimarts"
   },
-  "principles": {
-    "title": "Principis",
-    "items": [
-      {
-        "title": "Problema abans que solució",
-        "body": "Partim de problemes reals i documentats, no de tecnologies de moda."
-      },
-      {
-        "title": "Construïm amb clients",
-        "body": "Un producte comença quan una empresa el necessita prou per pagar-lo."
-      },
-      {
-        "title": "Producte, no hores",
-        "body": "Fem programari propi. No fem consultoria ni projectes a mida."
-      }
-    ]
+  "tasks": {
+    "title": "Les tasques que ningú no ha arreglat",
+    "lead": "Moltes empreses perden hores amb fulls de càlcul, correus i processos que s'han fet sempre igual. Busco aquestes tasques i en faig una eina senzilla que es fa servir des del primer dia.",
+    "before": "Abans",
+    "after": "Després",
+    "b1": "Un full de càlcul que passa de mà en mà i ningú no sap quina versió és la bona.",
+    "a1": "Una sola llista, sempre al dia, que cadascú veu des del mòbil.",
+    "b2": "Correus d'anada i tornada per confirmar una cita, un torn o una comanda.",
+    "a2": "Cada persona confirma amb un clic, i tu ho veus al moment.",
+    "b3": "Dades que s'escriuen dues vegades, en dos programes que no es parlen.",
+    "a3": "Les dades s'escriuen una vegada i arriben on calen."
   },
-  "areas": {
-    "title": "Projectes",
-    "starflux": {
-      "title": "Starflux",
-      "badge": "Codi obert",
-      "p1": "Una aplicació d'escriptori nativa (macOS, Windows, Linux) per a fotometria d'obertura diferencial sobre sèries d'imatges FITS: trànsits d'exoplanetes, estrelles variables, ocultacions d'asteroides i altra ciència de corbes de llum.",
-      "p2": "Successor espiritual de FotoDif, escrit en Go. És un projecte de codi obert coordinat per Fikua.",
-      "link": "Descarrega Starflux"
-    },
-    "soon": {
-      "title": "Primer producte per a empreses",
-      "body": "En preparació. El triarem amb les empreses que ens expliquin el seu problema. Escriu a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>."
-    },
-    "follow_label": "Segueix Fikua a"
+  "how": {
+    "title": "Com treballo",
+    "lead": "Parteixo de queixes reals i repetides, no de tecnologies de moda. Una eina comença quan una empresa la necessita prou per pagar-la.",
+    "step": "Pas",
+    "s1_title": "M'expliques la tasca",
+    "s1_body": "Una trucada de 20 minuts, sense compromís i sense presentacions comercials.",
+    "s2_title": "Et proposo una eina i un preu",
+    "s2_body": "Abans d'escriure codi. Si no surt a compte, t'ho diré.",
+    "s3_title": "La fas servir cada dia",
+    "s3_body": "Pagues una quota mensual. No faig projectes a mida ni facturo hores.",
+    "v1_title": "Trucada amb Fikua",
+    "v1_sub": "20 minuts, dimarts",
+    "v2_title": "Proposta: eina de torns",
+    "v2_fee": "Quota mensual",
+    "v2_fixed": "tancada",
+    "v3_a": "Marta, dilluns",
+    "v3_b": "Pau, dimarts",
+    "v3_c": "Jordi, dijous"
   },
-  "contact": {
-    "title": "Parlem",
-    "body": "Hi ha una tasca a la teva empresa que us fa perdre hores cada setmana? Explica-nos-la. Triem els productes a partir d'aquestes converses.",
-    "meeting_label": "Reserva una trucada de 20 minuts",
-    "email_label": "hola@fikua.com"
+  "who": {
+    "title": "Qui hi ha darrere",
+    "p1": "<strong>Sóc l'Oriol Canadés.</strong> Treballo en producte i en desenvolupament de programari. Fikua és el meu estudi: hi faig eines petites que resolen una cosa i la resolen bé.",
+    "p2": "El nom ve del suahili <i lang=\"sw\">fichua</i>, revelar: una bona eina fa visible el que abans estava amagat en un full o en una bústia.",
+    "f1": "Barcelona",
+    "f2": "Català, castellà i anglès",
+    "f3": "Reunions en persona si ets a prop",
+    "linkedin": "El meu perfil a LinkedIn",
+    "photo_alt": "Oriol Canadés, somrient, amb una jaqueta texana"
+  },
+  "end": {
+    "title": "Quina tasca et fa perdre hores?",
+    "lead": "Explica-me-la en 20 minuts. Si no et puc ajudar, t'ho diré."
   },
   "footer": {
-    "tagline": "Programari senzill per a empreses",
-    "location": "Barcelona",
-    "legal": "Avís legal",
-    "privacy": "Privacitat",
-    "copy": "Tots els drets reservats."
+    "blurb": "Programari senzill per a problemes concrets de les empreses.",
+    "contact": "Contacte",
+    "legal_title": "Legal",
+    "starflux": "Codi obert: Starflux"
   },
   "legal": {
     "title": "Avís legal",
