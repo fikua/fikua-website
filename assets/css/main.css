@@ -121,6 +121,7 @@ h1, h2, h3 { font-weight: 600; text-wrap: balance; }
 .day b { display: block; color: var(--ink); font-size: 14px; font-weight: 600; }
 .ppl { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px 3px 3px; border-radius: 99px; background: var(--panel); font-size: 13px; white-space: nowrap; }
+.av-blue { background: #1A4C9C; } .av-ink { background: #0E1116; } .av-red { background: #C8251B; } .av-violet { background: #6B4BB8; }
 .av { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 10px; font-weight: 600; color: #fff; }
 .st { font-size: 12px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .st.ok { color: var(--green); } .st.ok::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #2BA36B; }
