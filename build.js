@@ -1,3 +1,4 @@
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
@@ -42,7 +43,7 @@ function redirectPage(target) {
   <noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript>
   ${analyticsTag()}
 </head>
-<body style="font-family:system-ui,sans-serif;padding:2rem">
+<body>
   <p><a href="${target}">Continua · Continúa · Continue</a></p>
   <script>setTimeout(function () { window.location.replace(${JSON.stringify(target)}); }, 400);</script>
 </body>
@@ -239,7 +240,50 @@ function build() {
   const robots = `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`;
   fs.writeFileSync(path.join(DIST, 'robots.txt'), robots);
 
+  // --- _headers (security headers; Workers static assets read it, do not serve it) ---
+  fs.writeFileSync(path.join(DIST, '_headers'), securityHeaders());
+
   console.log(`Built ${allPages.length + 2} pages to dist/`);
+}
+
+// Content-Security-Policy for every page. Inline scripts are allowed one by
+// one by their SHA-256 hash, computed from the built pages, so a new inline
+// script is blocked until the next build. No inline styles (style="" or
+// <style>): use classes in main.css. Cloudflare Web Analytics loads its beacon
+// from static.cloudflareinsights.com and reports to cloudflareinsights.com.
+function inlineScriptHashes(dir) {
+  const hashes = new Set();
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      inlineScriptHashes(full).forEach(h => hashes.add(h));
+    } else if (entry.name.endsWith('.html')) {
+      const html = fs.readFileSync(full, 'utf8');
+      for (const m of html.matchAll(/<script(\s[^>]*)?>([\s\S]*?)<\/script>/g)) {
+        const attrs = m[1] || '';
+        if (/\ssrc=/.test(attrs) || /application\/ld\+json/.test(attrs)) continue;
+        hashes.add(`'sha256-${crypto.createHash('sha256').update(m[2]).digest('base64')}'`);
+      }
+    }
+  }
+  return hashes;
+}
+
+function securityHeaders() {
+  const scripts = [...inlineScriptHashes(DIST)].sort().join(' ');
+  const csp = [
+    "default-src 'self'",
+    `script-src 'self' https://static.cloudflareinsights.com ${scripts}`.trim(),
+    "style-src 'self'",
+    "img-src 'self' data:",
+    "font-src 'self'",
+    "connect-src 'self' https://cloudflareinsights.com",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+    "frame-ancestors 'none'",
+  ].join('; ');
+  return ['/*', `  Content-Security-Policy: ${csp}`, '  X-Frame-Options: DENY', ''].join('\n');
 }
 
 function langName(code) {
