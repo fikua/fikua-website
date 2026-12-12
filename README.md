@@ -1,6 +1,6 @@
 # fikua-website
 
-Corporate website for [fikua.com](https://fikua.com). Static single-page site, deployed to Cloudflare Pages.
+Corporate website for [fikua.com](https://fikua.com). Static single-page site, deployed to Cloudflare Workers (Static Assets).
 
 ## Stack
 
@@ -25,7 +25,7 @@ fikua-website/
 ├── build.js              ← static site generator
 ├── Makefile              ← build / dev / deploy helpers
 ├── package.json
-├── wrangler.toml         ← Cloudflare Pages config
+├── wrangler.toml         ← Cloudflare Worker config (name, domain, assets)
 ├── src/
 │   └── index.html        ← single-page template
 └── assets/
@@ -40,4 +40,4 @@ Joan Miró palette — vermilion `#E1241A`, cobalt `#1A4C9C`, cadmium yellow `#F
 
 ## Deployment
 
-Pushing to `main` triggers a Cloudflare Pages build.
+Every push to `main` runs `.github/workflows/deploy.yml`: it builds `dist/` with `node build.js` and publishes it with `wrangler deploy` (shared `worker-deploy.yml` of `fikua-ci-workflows`, fikua-docs ADR 0019).
