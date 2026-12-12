@@ -40,4 +40,4 @@ Joan Miró palette — vermilion `#E1241A`, cobalt `#1A4C9C`, cadmium yellow `#F
 
 ## Deployment
 
-Every push to `main` runs `.github/workflows/deploy.yml`: it builds `dist/` with `node build.js` and publishes it with `wrangler deploy` (shared `worker-deploy.yml` of `fikua-ci-workflows`, fikua-docs ADR 0019).
+Every push to `main` runs `.github/workflows/deploy.yml`: it builds `dist/` with `node build.js` and publishes it with `wrangler deploy` (shared `worker-deploy.yml` of `fikua-platform-ci-workflows`, fikua-docs ADR 0019).
