@@ -1,4 +1,4 @@
-# Cloudflare Pages (Static Assets) configuration
+# Cloudflare Workers (Static Assets) configuration
 # https://developers.cloudflare.com/workers/static-assets/
 #
 # This site is static-only: `npm run build` runs build.js and emits dist/.
@@ -6,6 +6,13 @@
 
 name = "fikua-website"
 compatibility_date = "2026-05-21"
+
+# The domain is attached by `wrangler deploy` (CI, .github/workflows/deploy.yml).
+# workers.dev is off: fikua.com is the only public URL.
+workers_dev = false
+routes = [
+    { pattern = "fikua.com", custom_domain = true }
+]
 
 [assets]
 directory = "./dist"
