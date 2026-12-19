@@ -22,7 +22,7 @@
   },
   "hero": {
     "title": "Construyo sistemas complejos para entenderlos, y explico cómo funcionan",
-    "lead": "Fikua es mi laboratorio de software. Aquí puedes ver los sistemas en marcha. Si hay uno que te sirve, hablamos.",
+    "lead": "Fikua es mi laboratorio de software. Aquí puedes ver los sistemas en marcha y cómo están hechos. Si te interesa alguno, escríbeme.",
     "see": "Mira los proyectos",
     "mail": "Escribe a hola@fikua.com",
     "place": "Desde Barcelona, en catalán, castellano e inglés."
@@ -91,13 +91,13 @@
   },
   "how": {
     "title": "Si un proyecto te interesa",
-    "lead": "Fikua es pequeño: hablas directamente con quien lo ha construido.",
-    "s1_title": "Quieres verlo",
+    "lead": "Escribe a hola@fikua.com. Fikua es pequeño: te responde quien lo ha construido.",
+    "s1_title": "Quieres saber cómo funciona",
     "s1_body": "Te enseño el sistema en marcha y respondo a tus preguntas, también las técnicas.",
-    "s2_title": "Lo necesitas en tu empresa",
-    "s2_body": "Miramos qué le falta para usarlo de verdad y si sale a cuenta. Si no encaja, te lo diré.",
+    "s2_title": "Le ves un uso en tu trabajo",
+    "s2_body": "Explícamelo y miramos juntos si el sistema encaja.",
     "s3_title": "Quieres montar algo juntos",
-    "s3_body": "Si conoces el sector y ves un negocio, hablamos de colaborar o de crear una empresa."
+    "s3_body": "Si conoces el sector y ves una oportunidad, podemos hablarlo."
   },
   "who": {
     "title": "Quién hay detrás",
