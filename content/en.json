@@ -38,6 +38,52 @@
     "state": "State",
     "items": [
       {
+        "id": "fikua-trust",
+        "status": "Sandbox",
+        "name": "Fikua Trust",
+        "summary": "A test certification authority and remote signing service that really work.",
+        "note": "Sandbox. Fikua is not a trust service provider. The entities in it are fictitious, and the certificates have no legal validity.",
+        "problem": "To test a digital identity wallet or a signing flow you need certificates, seals and revocation lists. A real provider does not give them for testing, and making them by hand is slow and easy to get wrong.",
+        "built": [
+          "Fikua CA issues natural person, electronic seal and access certificates, and publishes the list of revoked ones every day.",
+          "Fikua Sign signs through the CSC API and keeps the keys in a software HSM (SoftHSM). The keys never leave it.",
+          "The key of a person's certificate is made in the browser. The server never sees it.",
+          "One console for both services, with a second factor.",
+          "The roots are kept offline, on two USB drives."
+        ],
+        "state": "It runs in production for the test environments of Fikua Ohvea and other systems. The videos were recorded in a local environment, with single-use authorities.",
+        "videos_title": "How it is used",
+        "links": [
+          [
+            "Public certificates and CRLs",
+            "https://pki.fikua.com"
+          ],
+          [
+            "Fikua Sign code",
+            "https://github.com/fikua/fikua-sign-service"
+          ],
+          [
+            "Fikua CA code",
+            "https://github.com/fikua/fikua-ca-service"
+          ]
+        ],
+        "alt": "The Fikua Trust console, with the authorities of Fikua CA and the state of their CRLs",
+        "videos": [
+          {
+            "id": "emet",
+            "title": "Issuing a person's certificate"
+          },
+          {
+            "id": "revoca",
+            "title": "Revoking a certificate"
+          },
+          {
+            "id": "segell",
+            "title": "Issuing a seal for Fikua Sign"
+          }
+        ]
+      },
+      {
         "id": "qr-dinamics",
         "status": "Closed beta",
         "name": "QR dinàmics",

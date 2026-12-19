@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00.147 --> 00:03.970
+Las autoridades de Fikua CA y el estado de sus CRL.
+
+00:03.970 --> 00:06.339
+Emitir un certificado: el tipo es persona física.
+
+00:06.339 --> 00:11.507
+Los datos de la persona son inventados.
+
+00:11.507 --> 00:18.120
+La contraseña del .p12. La clave se crea en el navegador.
+
+00:18.120 --> 00:22.015
+Revisas qué dirá el certificado y lo confirmas.
+
+00:22.015 --> 00:27.334
+La CA lo firma. Descargas la clave y el certificado en un .p12.
