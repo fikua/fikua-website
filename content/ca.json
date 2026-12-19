@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Fikua — Eines senzilles per a pimes",
-    "description": "Faig eines web senzilles per a pimes. Cada eina resol una tasca que et fa perdre hores cada setmana, amb una quota mensual clara. Des de Barcelona."
+    "title": "Fikua — Sistemes que funcionen, explicats",
+    "description": "El laboratori de programari de l'Oriol Canadés. Construeixo sistemes complets, els ensenyo en marxa i explico com estan fets. Des de Barcelona."
   },
   "nav": {
     "label": "Principal",
-    "tasks": "Les tasques",
-    "how": "Com treballo",
+    "projects": "Projectes",
+    "how": "Com podem treballar",
     "who": "Qui hi ha darrere",
-    "call": "Reserva una trucada",
+    "call": "Escriu-me",
     "menu": "Menú",
     "lang_label": "Idioma",
     "home": "Inici",
@@ -16,75 +16,93 @@
     "privacy": "Privacitat"
   },
   "routes": {
+    "projects": "projectes",
     "legal": "avis-legal",
     "privacy": "privacitat"
   },
   "hero": {
-    "title": "Eines senzilles per a les tasques que fan perdre hores a una pime",
-    "lead": "Faig eines web per a pimes. Cada eina resol una tasca que et fa perdre hores cada setmana, amb una quota mensual clara.",
-    "call": "Reserva una trucada de 20 minuts",
+    "title": "Construeixo sistemes complexos per entendre'ls, i explico com funcionen",
+    "lead": "Fikua és el meu laboratori de programari. Aquí pots veure els sistemes en marxa. Si n'hi ha un que et serveix, en parlem.",
+    "see": "Mira els projectes",
     "mail": "Escriu a hola@fikua.com",
     "place": "Des de Barcelona, en català, castellà i anglès."
   },
-  "ex": {
-    "label": "Exemple il·lustratiu: un full de càlcul de torns convertit en una eina. Mostra una setmana amb quatre torns: tres de confirmats i un al qual falta el matí.",
-    "caption": "Exemple il·lustratiu.",
-    "before": "Abans: un full que passa de mà en mà.",
-    "after": "Ara: una eina que tothom entén.",
-    "file_meta": "Modificat per 4 persones",
-    "note1": "trucar Jordi",
-    "note2": "veure correu",
-    "note3": "versió antiga?",
-    "url": "torns.exemple.cat",
-    "ws": "Botiga Exemple",
-    "side_shifts": "Torns",
-    "side_team": "Equip",
-    "side_alerts": "Avisos",
-    "week": "Setmana del 7 de desembre",
-    "progress": "3 de 4 confirmats",
-    "d1": "Dl 7",
-    "d2": "Dt 8",
-    "d3": "Dc 9",
-    "d4": "Dj 10",
-    "ok": "Confirmat",
-    "wait": "Falta el matí",
-    "toast": "Pau ha confirmat el torn de dimarts"
-  },
-  "tasks": {
-    "title": "Les tasques que ningú no ha arreglat",
-    "lead": "Moltes empreses perden hores amb fulls de càlcul, correus i processos que s'han fet sempre igual. Busco aquestes tasques i en faig una eina senzilla que es fa servir des del primer dia.",
-    "before": "Abans",
-    "after": "Després",
-    "b1": "Un full de càlcul que passa de mà en mà i ningú no sap quina versió és la bona.",
-    "a1": "Una sola llista, sempre al dia, que cadascú veu des del mòbil.",
-    "b2": "Correus d'anada i tornada per confirmar una cita, un torn o una comanda.",
-    "a2": "Cada persona confirma amb un clic, i tu ho veus al moment.",
-    "b3": "Dades que s'escriuen dues vegades, en dos programes que no es parlen.",
-    "a3": "Les dades s'escriuen una vegada i arriben on calen."
+  "projects": {
+    "title": "Projectes",
+    "lead": "Cada projecte diu en quin estat està. Tots es poden veure en marxa.",
+    "all": "Tots els projectes, en detall",
+    "page_title": "Projectes",
+    "page_lead": "Què resol cada sistema, com està fet i en quin estat està.",
+    "problem": "El problema",
+    "built": "Com està fet",
+    "state": "Estat",
+    "items": [
+      {
+        "id": "qr-dinamics",
+        "status": "Beta tancada",
+        "name": "QR dinàmics",
+        "summary": "Un codi QR imprès que pots fer apuntar a un altre lloc, sense tornar-lo a imprimir.",
+        "problem": "Un restaurant canvia la carta i ha de reimprimir els codis de totes les taules. Amb QR dinàmics, canvia l'enllaç des del mòbil i els codis impresos continuen servint.",
+        "built": [
+          "Dos serveis en Go i una base de dades PostgreSQL.",
+          "Les redireccions continuen funcionant encara que el panell o la base de dades caiguin.",
+          "No guarda l'adreça IP de qui escaneja.",
+          "El codi es pot llegir a GitHub, amb llicència propietària."
+        ],
+        "state": "Funciona, i s'hi entra amb invitació. Encara no es cobra.",
+        "alt": "Portada del web de QR dinàmics, amb un codi QR d'exemple",
+        "links": [
+          [
+            "Web de QR dinàmics",
+            "https://qr.fikua.com"
+          ],
+          [
+            "Codi a GitHub",
+            "https://github.com/fikua/qr-dinamics"
+          ]
+        ]
+      },
+      {
+        "id": "starflux",
+        "name": "Starflux",
+        "status": "En proves · versió 0.2",
+        "summary": "Mesura la brillantor d'una estrella al llarg d'una nit, a partir de les fotos d'un telescopi.",
+        "problem": "Qui observa trànsits d'exoplanetes o estrelles variables treballa amb centenars d'imatges per nit. Starflux les mesura totes i en treu una corba de llum que es pot publicar.",
+        "built": [
+          "Aplicació d'escriptori en Go, per a Windows, macOS i Linux.",
+          "Les imatges no surten de l'ordinador: una sessió pot ocupar 20 GB.",
+          "Exporta els resultats en el format de l'AAVSO.",
+          "Codi obert, amb llicència Apache 2.0."
+        ],
+        "state": "Fa tot el recorregut, de la imatge a la corba. Falta comparar-ne els resultats amb els de FotoDif.",
+        "alt": "Portada del web de Starflux, amb una corba de llum d'exemple",
+        "links": [
+          [
+            "Web de Starflux",
+            "https://starflux.fikua.com"
+          ],
+          [
+            "Codi a GitHub",
+            "https://github.com/fikua/fikua-starflux"
+          ]
+        ]
+      }
+    ]
   },
   "how": {
-    "title": "Com treballo",
-    "lead": "Parteixo de queixes reals i repetides, no de tecnologies de moda. Una eina comença quan una empresa la necessita prou per pagar-la.",
-    "step": "Pas",
-    "s1_title": "M'expliques la tasca",
-    "s1_body": "Una trucada de 20 minuts, sense compromís i sense presentacions comercials.",
-    "s2_title": "Et proposo una eina i un preu",
-    "s2_body": "Abans d'escriure codi. Si no surt a compte, t'ho diré.",
-    "s3_title": "La fas servir cada dia",
-    "s3_body": "Pagues una quota mensual. No faig projectes a mida ni facturo hores.",
-    "v1_title": "Trucada amb Fikua",
-    "v1_sub": "20 minuts, dimarts",
-    "v2_title": "Proposta: eina de torns",
-    "v2_fee": "Quota mensual",
-    "v2_fixed": "tancada",
-    "v3_a": "Marta, dilluns",
-    "v3_b": "Pau, dimarts",
-    "v3_c": "Jordi, dijous"
+    "title": "Si un projecte t'interessa",
+    "lead": "Fikua és petit: parles directament amb qui ho ha construït.",
+    "s1_title": "El vols veure",
+    "s1_body": "T'ensenyo el sistema en marxa i et responc les preguntes, també les tècniques.",
+    "s2_title": "El necessites a la teva empresa",
+    "s2_body": "Mirem què hi falta per fer-lo servir de debò i si surt a compte. Si no hi encaixa, t'ho diré.",
+    "s3_title": "Vols muntar alguna cosa junts",
+    "s3_body": "Si coneixes el sector i hi veus un negoci, parlem de col·laborar o de crear una empresa."
   },
   "who": {
     "title": "Qui hi ha darrere",
-    "p1": "<strong>Sóc l'Oriol Canadés.</strong> Treballo en producte i en desenvolupament de programari. Fikua és el meu estudi: hi faig eines petites que resolen una cosa i la resolen bé.",
-    "p2": "El nom ve del suahili <i lang=\"sw\">fichua</i>, revelar: una bona eina fa visible el que abans estava amagat en un full o en una bústia.",
+    "p1": "<strong>Sóc l'Oriol Canadés.</strong> Treballo en producte i en desenvolupament de programari. Fikua és el meu laboratori: hi construeixo sistemes sencers, de la idea a l'operació.",
+    "p2": "El nom ve del suahili <i lang=\"sw\">fichua</i>, revelar: aquí ensenyo com són per dins les coses que construeixo.",
     "f1": "Barcelona",
     "f2": "Català, castellà i anglès",
     "f3": "Reunions en persona si ets a prop",
@@ -92,11 +110,11 @@
     "photo_alt": "Oriol Canadés, somrient, amb una jaqueta texana"
   },
   "end": {
-    "title": "Quina tasca et fa perdre hores?",
-    "lead": "Explica-me-la en 20 minuts. Si no et puc ajudar, t'ho diré."
+    "title": "Vols veure'n un en marxa?",
+    "lead": "Digues-me quin projecte i per què t'interessa. Et respon l'Oriol."
   },
   "footer": {
-    "blurb": "Programari senzill per a problemes concrets de les empreses.",
+    "blurb": "Laboratori de programari: sistemes reals, explicats.",
     "contact": "Contacte",
     "legal_title": "Legal"
   },

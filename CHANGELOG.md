@@ -7,6 +7,17 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 ## [Unreleased]
 
 ### Changed
+- fikua.com is the public lab (`fikua-docs/docs/brand.md` 2.0): new home page with the projects and their state, and three reasons to write.
+- The contact button opens an e-mail, not a call booking. `/trucada/` stays for links already sent.
+- The language menu goes to the same page in the other language.
+
+### Added
+- Projects page (`/ca/projectes/`, `/es/proyectos/`, `/en/projects/`) with QR dinàmics and Starflux.
+
+### Removed
+- The example shift-planning tool, the before/after list and the steps with a monthly fee.
+
+### Changed
 - Redesign B+ "from the problem to the tool" (UX brief and heuristic evaluation of 2026-12-04): example app window as the hero picture, before/after list, three steps, "who's behind it" with photo, closing band, full footer.
 - Copy in first person singular (jo + tu) in ca/es/en; new home title per language.
 - Geist font served from fikua.com (no Google Fonts request).
