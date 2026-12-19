@@ -100,7 +100,27 @@ function projectCard(p, projectsPath) {
           </li>`;
 }
 
-function projectDetail(p, t) {
+// Videos: assets/video/<project id>/<video id>.mp4, its poster <video id>.webp
+// and one caption file per language, <video id>.<lang>.vtt. No sound.
+function projectVideos(p, lang) {
+  if (!p.videos) return '';
+  const dir = `/assets/video/${p.id}`;
+  return `
+        <div class="videos">
+          <h3>${p.videos_title}</h3>
+          <ul>${p.videos.map(v => `
+            <li><figure>
+              <video controls muted playsinline preload="none" width="1280" height="800" poster="${dir}/${v.id}.webp">
+                <source src="${dir}/${v.id}.mp4" type="video/mp4">
+                <track kind="captions" src="${dir}/${v.id}.${lang}.vtt" srclang="${lang}" label="${langName(lang)}" default>
+              </video>
+              <figcaption>${v.title}</figcaption>
+            </figure></li>`).join('')}
+          </ul>
+        </div>`;
+}
+
+function projectDetail(p, t, lang) {
   return `
     <section id="${p.id}" class="sec project" aria-labelledby="t-${p.id}">
       <div class="in">
@@ -108,12 +128,13 @@ function projectDetail(p, t) {
         <div>
           <span class="status">${p.status}</span>
           <h2 id="t-${p.id}">${p.name}</h2>
-          <p class="lead">${p.summary}</p>
+          <p class="lead">${p.summary}</p>${p.note ? `
+          <p class="note">${p.note}</p>` : ''}
           <h3>${t.problem}</h3><p>${p.problem}</p>
           <h3>${t.built}</h3><ul>${p.built.map(b => `<li>${b}</li>`).join('')}</ul>
           <h3>${t.state}</h3><p>${p.state}</p>
           <p class="plinks">${p.links.map(([label, url]) => `<a class="textlink" href="${url}" rel="noopener">${label}</a>`).join('')}</p>
-        </div>
+        </div>${projectVideos(p, lang)}
       </div>
     </section>`;
 }
@@ -188,7 +209,7 @@ function build() {
       skip_to_content: skipLabel(lang),
       org_jsonld: orgJsonLd(c),
       project_cards: c.projects.items.map(p => projectCard(p, pathFor(lang, 'projects'))).join('\n'),
-      project_details: c.projects.items.map(p => projectDetail(p, c.projects)).join('\n'),
+      project_details: c.projects.items.map(p => projectDetail(p, c.projects, lang)).join('\n'),
     };
 
     function renderPage(content, vars) {

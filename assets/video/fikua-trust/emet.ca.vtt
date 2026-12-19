@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00.147 --> 00:03.970
+Les autoritats de Fikua CA i l'estat de les seves CRL.
+
+00:03.970 --> 00:06.339
+Emetre un certificat: el tipus és persona física.
+
+00:06.339 --> 00:11.507
+Les dades de la persona són inventades.
+
+00:11.507 --> 00:18.120
+La contrasenya del .p12. La clau es crea al navegador.
+
+00:18.120 --> 00:22.015
+Revises què dirà el certificat i el confirmes.
+
+00:22.015 --> 00:27.334
+La CA el signa. Baixes la clau i el certificat en un .p12.

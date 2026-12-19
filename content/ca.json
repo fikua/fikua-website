@@ -38,6 +38,52 @@
     "state": "Estat",
     "items": [
       {
+        "id": "fikua-trust",
+        "status": "Sandbox",
+        "name": "Fikua Trust",
+        "summary": "Una autoritat de certificació i un servei de signatura remota, de proves, que funcionen de debò.",
+        "note": "Sandbox. Fikua no és un prestador de serveis de confiança. Les entitats que hi surten són fictícies, i els certificats no tenen validesa legal.",
+        "problem": "Per provar una cartera d'identitat digital o un flux de signatura calen certificats, segells i llistes de revocació. Un prestador real no els dona per fer proves, i fer-los a mà és lent i fàcil d'equivocar.",
+        "built": [
+          "Fikua CA emet certificats de persona física, de segell electrònic i d'accés, i publica cada dia la llista dels revocats.",
+          "Fikua Sign signa amb l'API CSC i guarda les claus en un HSM per programari (SoftHSM). Les claus no en surten mai.",
+          "La clau d'un certificat de persona es crea al navegador. El servidor no la veu.",
+          "Una sola consola per als dos serveis, amb segon factor.",
+          "Les arrels es guarden fora de línia, en dos llapis USB."
+        ],
+        "state": "Funciona en producció per als entorns de proves de Fikua Ohvea i d'altres sistemes. Els vídeos s'han gravat en un entorn local, amb autoritats d'un sol ús.",
+        "videos_title": "Com es fa servir",
+        "links": [
+          [
+            "Certificats i CRL públics",
+            "https://pki.fikua.com"
+          ],
+          [
+            "Codi de Fikua Sign",
+            "https://github.com/fikua/fikua-sign-service"
+          ],
+          [
+            "Codi de Fikua CA",
+            "https://github.com/fikua/fikua-ca-service"
+          ]
+        ],
+        "alt": "La consola de Fikua Trust, amb les autoritats de Fikua CA i l'estat de les seves CRL",
+        "videos": [
+          {
+            "id": "emet",
+            "title": "Emetre un certificat de persona"
+          },
+          {
+            "id": "revoca",
+            "title": "Revocar un certificat"
+          },
+          {
+            "id": "segell",
+            "title": "Emetre un segell per a Fikua Sign"
+          }
+        ]
+      },
+      {
         "id": "qr-dinamics",
         "status": "Beta tancada",
         "name": "QR dinàmics",
