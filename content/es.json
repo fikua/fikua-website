@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Fikua — Herramientas sencillas para pymes",
-    "description": "Hago herramientas web sencillas para pymes. Cada herramienta resuelve una tarea que te hace perder horas cada semana, con una cuota mensual clara. Desde Barcelona."
+    "title": "Fikua — Sistemas que funcionan, explicados",
+    "description": "El laboratorio de software de Oriol Canadés. Construyo sistemas completos, los enseño en marcha y explico cómo están hechos. Desde Barcelona."
   },
   "nav": {
     "label": "Principal",
-    "tasks": "Las tareas",
-    "how": "Cómo trabajo",
+    "projects": "Proyectos",
+    "how": "Cómo podemos trabajar",
     "who": "Quién hay detrás",
-    "call": "Reserva una llamada",
+    "call": "Escríbeme",
     "menu": "Menú",
     "lang_label": "Idioma",
     "home": "Inicio",
@@ -16,75 +16,93 @@
     "privacy": "Privacidad"
   },
   "routes": {
+    "projects": "proyectos",
     "legal": "aviso-legal",
     "privacy": "privacidad"
   },
   "hero": {
-    "title": "Herramientas sencillas para las tareas que hacen perder horas a una pyme",
-    "lead": "Hago herramientas web para pymes. Cada herramienta resuelve una tarea que te hace perder horas cada semana, con una cuota mensual clara.",
-    "call": "Reserva una llamada de 20 minutos",
+    "title": "Construyo sistemas complejos para entenderlos, y explico cómo funcionan",
+    "lead": "Fikua es mi laboratorio de software. Aquí puedes ver los sistemas en marcha y cómo están hechos. Si te interesa alguno, escríbeme.",
+    "see": "Mira los proyectos",
     "mail": "Escribe a hola@fikua.com",
     "place": "Desde Barcelona, en catalán, castellano e inglés."
   },
-  "ex": {
-    "label": "Ejemplo ilustrativo: una hoja de cálculo de turnos convertida en una herramienta. Muestra una semana con cuatro turnos: tres confirmados y uno al que le falta la mañana.",
-    "caption": "Ejemplo ilustrativo.",
-    "before": "Antes: una hoja que pasa de mano en mano.",
-    "after": "Ahora: una herramienta que todos entienden.",
-    "file_meta": "Modificado por 4 personas",
-    "note1": "llamar a Jordi",
-    "note2": "ver correo",
-    "note3": "¿versión antigua?",
-    "url": "turnos.ejemplo.es",
-    "ws": "Tienda Ejemplo",
-    "side_shifts": "Turnos",
-    "side_team": "Equipo",
-    "side_alerts": "Avisos",
-    "week": "Semana del 7 de diciembre",
-    "progress": "3 de 4 confirmados",
-    "d1": "Lu 7",
-    "d2": "Ma 8",
-    "d3": "Mi 9",
-    "d4": "Ju 10",
-    "ok": "Confirmado",
-    "wait": "Falta la mañana",
-    "toast": "Pau ha confirmado el turno del martes"
-  },
-  "tasks": {
-    "title": "Las tareas que nadie ha arreglado",
-    "lead": "Muchas empresas pierden horas con hojas de cálculo, correos y procesos que se han hecho siempre igual. Busco estas tareas y hago con ellas una herramienta sencilla que se usa desde el primer día.",
-    "before": "Antes",
-    "after": "Después",
-    "b1": "Una hoja de cálculo que pasa de mano en mano y nadie sabe qué versión es la buena.",
-    "a1": "Una sola lista, siempre al día, que cada uno ve desde el móvil.",
-    "b2": "Correos de ida y vuelta para confirmar una cita, un turno o un pedido.",
-    "a2": "Cada persona confirma con un clic, y tú lo ves al momento.",
-    "b3": "Datos que se escriben dos veces, en dos programas que no se hablan.",
-    "a3": "Los datos se escriben una vez y llegan donde hace falta."
+  "projects": {
+    "title": "Proyectos",
+    "lead": "Cada proyecto dice en qué estado está. Todos se pueden ver en marcha.",
+    "all": "Todos los proyectos, en detalle",
+    "page_title": "Proyectos",
+    "page_lead": "Qué resuelve cada sistema, cómo está hecho y en qué estado está.",
+    "problem": "El problema",
+    "built": "Cómo está hecho",
+    "state": "Estado",
+    "items": [
+      {
+        "id": "qr-dinamics",
+        "status": "Beta cerrada",
+        "name": "QR dinàmics",
+        "summary": "Un código QR impreso que puedes hacer apuntar a otro sitio, sin volver a imprimirlo.",
+        "problem": "Un restaurante cambia la carta y tiene que reimprimir los códigos de todas las mesas. Con QR dinàmics, cambia el enlace desde el móvil y los códigos impresos siguen sirviendo.",
+        "built": [
+          "Dos servicios en Go y una base de datos PostgreSQL.",
+          "Las redirecciones siguen funcionando aunque el panel o la base de datos caigan.",
+          "No guarda la dirección IP de quien escanea.",
+          "El código se puede leer en GitHub, con licencia propietaria."
+        ],
+        "state": "Funciona, y se entra con invitación. Todavía no se cobra.",
+        "alt": "Portada de la web de QR dinàmics, con un código QR de ejemplo",
+        "links": [
+          [
+            "Web de QR dinàmics",
+            "https://qr.fikua.com"
+          ],
+          [
+            "Código en GitHub",
+            "https://github.com/fikua/qr-dinamics"
+          ]
+        ]
+      },
+      {
+        "id": "starflux",
+        "name": "Starflux",
+        "status": "En pruebas · versión 0.2",
+        "summary": "Mide el brillo de una estrella a lo largo de una noche, a partir de las fotos de un telescopio.",
+        "problem": "Quien observa tránsitos de exoplanetas o estrellas variables trabaja con cientos de imágenes por noche. Starflux las mide todas y obtiene una curva de luz que se puede publicar.",
+        "built": [
+          "Aplicación de escritorio en Go, para Windows, macOS y Linux.",
+          "Las imágenes no salen del ordenador: una sesión puede ocupar 20 GB.",
+          "Exporta los resultados en el formato de la AAVSO.",
+          "Código abierto, con licencia Apache 2.0."
+        ],
+        "state": "Hace todo el recorrido, de la imagen a la curva. Falta comparar sus resultados con los de FotoDif.",
+        "alt": "Portada de la web de Starflux, con una curva de luz de ejemplo",
+        "links": [
+          [
+            "Web de Starflux",
+            "https://starflux.fikua.com"
+          ],
+          [
+            "Código en GitHub",
+            "https://github.com/fikua/fikua-starflux"
+          ]
+        ]
+      }
+    ]
   },
   "how": {
-    "title": "Cómo trabajo",
-    "lead": "Parto de quejas reales y repetidas, no de tecnologías de moda. Una herramienta empieza cuando una empresa la necesita lo bastante para pagarla.",
-    "step": "Paso",
-    "s1_title": "Me explicas la tarea",
-    "s1_body": "Una llamada de 20 minutos, sin compromiso y sin presentaciones comerciales.",
-    "s2_title": "Te propongo una herramienta y un precio",
-    "s2_body": "Antes de escribir código. Si no sale a cuenta, te lo diré.",
-    "s3_title": "La usas cada día",
-    "s3_body": "Pagas una cuota mensual. No hago proyectos a medida ni facturo horas.",
-    "v1_title": "Llamada con Fikua",
-    "v1_sub": "20 minutos, martes",
-    "v2_title": "Propuesta: herramienta de turnos",
-    "v2_fee": "Cuota mensual",
-    "v2_fixed": "cerrada",
-    "v3_a": "Marta, lunes",
-    "v3_b": "Pau, martes",
-    "v3_c": "Jordi, jueves"
+    "title": "Si un proyecto te interesa",
+    "lead": "Escribe a hola@fikua.com. Fikua es pequeño: te responde quien lo ha construido.",
+    "s1_title": "Quieres saber cómo funciona",
+    "s1_body": "Te enseño el sistema en marcha y respondo a tus preguntas, también las técnicas.",
+    "s2_title": "Le ves un uso en tu trabajo",
+    "s2_body": "Explícamelo y miramos juntos si el sistema encaja.",
+    "s3_title": "Quieres montar algo juntos",
+    "s3_body": "Si conoces el sector y ves una oportunidad, podemos hablarlo."
   },
   "who": {
     "title": "Quién hay detrás",
-    "p1": "<strong>Soy Oriol Canadés.</strong> Trabajo en producto y en desarrollo de software. Fikua es mi estudio: hago herramientas pequeñas que resuelven una cosa y la resuelven bien.",
-    "p2": "El nombre viene del suajili <i lang=\"sw\">fichua</i>, revelar: una buena herramienta hace visible lo que antes estaba escondido en una hoja o en un buzón.",
+    "p1": "<strong>Soy Oriol Canadés.</strong> Trabajo en producto y en desarrollo de software. Fikua es mi laboratorio: construyo sistemas enteros, de la idea a la operación.",
+    "p2": "El nombre viene del suajili <i lang=\"sw\">fichua</i>, revelar: aquí enseño cómo son por dentro las cosas que construyo.",
     "f1": "Barcelona",
     "f2": "Catalán, castellano e inglés",
     "f3": "Reuniones en persona si estás cerca",
@@ -92,11 +110,11 @@
     "photo_alt": "Oriol Canadés, sonriendo, con una chaqueta vaquera"
   },
   "end": {
-    "title": "¿Qué tarea te hace perder horas?",
-    "lead": "Cuéntamela en 20 minutos. Si no te puedo ayudar, te lo diré."
+    "title": "¿Quieres ver uno en marcha?",
+    "lead": "Dime qué proyecto y por qué te interesa. Te responde Oriol."
   },
   "footer": {
-    "blurb": "Software sencillo para problemas concretos de las empresas.",
+    "blurb": "Laboratorio de software: sistemas reales, explicados.",
     "contact": "Contacto",
     "legal_title": "Legal"
   },

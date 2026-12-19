@@ -23,6 +23,7 @@ const ANALYTICS_TOKEN = '91dd8ac0653f45e7ad103fe6f3541fe3';
 // link goes through a small page that loads the beacon and then redirects.
 // A page view of /trucada/ or /correu/ is one click.
 const CONTACT_REDIRECTS = [
+  // No page links to /trucada/ any more; it stays for links already sent.
   { dir: 'trucada', target: MEETING_URL },
   { dir: 'correu', target: 'mailto:hola@fikua.com' },
 ];
@@ -86,6 +87,37 @@ function flatten(obj, prefix = '', out = {}) {
   return out;
 }
 
+// A project comes from content/<lang>.json, projects.items. Its picture is
+// assets/img/projects/<id>.webp, 1280x800.
+function projectImg(p, lazy) {
+  return `<img src="/assets/img/projects/${p.id}.webp" width="1280" height="800" alt="${p.alt}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
+}
+
+function projectCard(p, projectsPath) {
+  return `          <li class="pcard">
+            ${projectImg(p, true)}
+            <div class="b"><span class="status">${p.status}</span><h3><a href="${projectsPath}#${p.id}">${p.name}</a></h3><p>${p.summary}</p></div>
+          </li>`;
+}
+
+function projectDetail(p, t) {
+  return `
+    <section id="${p.id}" class="sec project" aria-labelledby="t-${p.id}">
+      <div class="in">
+        <figure>${projectImg(p, false)}</figure>
+        <div>
+          <span class="status">${p.status}</span>
+          <h2 id="t-${p.id}">${p.name}</h2>
+          <p class="lead">${p.summary}</p>
+          <h3>${t.problem}</h3><p>${p.problem}</p>
+          <h3>${t.built}</h3><ul>${p.built.map(b => `<li>${b}</li>`).join('')}</ul>
+          <h3>${t.state}</h3><p>${p.state}</p>
+          <p class="plinks">${p.links.map(([label, url]) => `<a class="textlink" href="${url}" rel="noopener">${label}</a>`).join('')}</p>
+        </div>
+      </div>
+    </section>`;
+}
+
 function readFile(p) {
   return fs.readFileSync(p, 'utf-8');
 }
@@ -105,6 +137,7 @@ function build() {
 
   const baseTemplate = readFile(path.join(TEMPLATES, 'base.html'));
   const homeTemplate = readFile(path.join(TEMPLATES, 'home.html'));
+  const projectsTemplate = readFile(path.join(TEMPLATES, 'projects.html'));
   const legalTemplate = readFile(path.join(TEMPLATES, 'legal.html'));
 
   const allPages = [];
@@ -120,6 +153,7 @@ function build() {
     const c = contentByLang[lang];
     if (page === 'home') return `/${lang}/`;
     if (page === 'legal') return `/${lang}/${c.routes.legal}/`;
+    if (page === 'projects') return `/${lang}/${c.routes.projects}/`;
     if (page === 'privacy') return `/${lang}/${c.routes.privacy}/`;
     return `/${lang}/`;
   }
@@ -137,9 +171,9 @@ function build() {
     const langDir = path.join(DIST, lang);
     ensureDir(langDir);
 
-    const otherLangs = LANGS.filter(l => l !== lang);
-    const langSwitcher = otherLangs
-      .map(l => `<a href="/${l}/" hreflang="${l}">${langName(l)}</a>`)
+    // The language menu goes to the same page in the other language.
+    const langSwitcher = page => LANGS.filter(l => l !== lang)
+      .map(l => `<a href="${pathFor(l, page)}" hreflang="${l}">${langName(l)}</a>`)
       .join('');
 
     // Every content key is available to the templates as {{section_key}}
@@ -149,11 +183,12 @@ function build() {
       lang,
       site_url: SITE_URL,
       lang_current: lang.toUpperCase(),
-      lang_switcher: langSwitcher,
       analytics: analyticsTag(),
       year: new Date().getFullYear().toString(),
       skip_to_content: skipLabel(lang),
       org_jsonld: orgJsonLd(c),
+      project_cards: c.projects.items.map(p => projectCard(p, pathFor(lang, 'projects'))).join('\n'),
+      project_details: c.projects.items.map(p => projectDetail(p, c.projects)).join('\n'),
     };
 
     function renderPage(content, vars) {
@@ -168,12 +203,22 @@ function build() {
       page_description: c.meta.description,
       page_url: `${SITE_URL}/${lang}/`,
       hreflang_links: hreflangFor('home'),
-      active_home: 'active',
-      active_legal: '',
-      active_privacy: '',
+      lang_switcher: langSwitcher('home'),
     });
     fs.writeFileSync(path.join(langDir, 'index.html'), homeHtml);
     allPages.push({ url: `/${lang}/`, lang });
+
+    // --- Projects ---
+    const projectsDir = path.join(langDir, c.routes.projects);
+    ensureDir(projectsDir);
+    fs.writeFileSync(path.join(projectsDir, 'index.html'), renderPage(render(projectsTemplate, baseVars), {
+      page_title: `${c.projects.page_title} | Fikua`,
+      page_description: c.projects.page_lead,
+      page_url: `${SITE_URL}${pathFor(lang, 'projects')}`,
+      hreflang_links: hreflangFor('projects'),
+      lang_switcher: langSwitcher('projects'),
+    }));
+    allPages.push({ url: pathFor(lang, 'projects'), lang });
 
     // --- Aviso Legal ---
     const legalContent = render(legalTemplate, {
@@ -187,9 +232,7 @@ function build() {
       page_description: c.legal.title,
       page_url: `${SITE_URL}/${lang}/${c.routes.legal}/`,
       hreflang_links: hreflangFor('legal'),
-      active_home: '',
-      active_legal: 'active',
-      active_privacy: '',
+      lang_switcher: langSwitcher('legal'),
     });
     fs.writeFileSync(path.join(legalDir, 'index.html'), legalHtml);
     allPages.push({ url: `/${lang}/${c.routes.legal}/`, lang });
@@ -206,9 +249,7 @@ function build() {
       page_description: c.privacy.title,
       page_url: `${SITE_URL}/${lang}/${c.routes.privacy}/`,
       hreflang_links: hreflangFor('privacy'),
-      active_home: '',
-      active_legal: '',
-      active_privacy: 'active',
+      lang_switcher: langSwitcher('privacy'),
     });
     fs.writeFileSync(path.join(privacyDir, 'index.html'), privacyHtml);
     allPages.push({ url: `/${lang}/${c.routes.privacy}/`, lang });

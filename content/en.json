@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Fikua — Simple tools for small businesses",
-    "description": "I build simple web tools for small businesses. Each tool solves one task that wastes hours every week, for a clear monthly fee. Based in Barcelona."
+    "title": "Fikua — Systems that work, explained",
+    "description": "The software lab of Oriol Canadés. I build complete systems, show them running and explain how they are made. From Barcelona."
   },
   "nav": {
     "label": "Main",
-    "tasks": "The tasks",
-    "how": "How I work",
-    "who": "Who's behind it",
-    "call": "Book a call",
+    "projects": "Projects",
+    "how": "How we can work",
+    "who": "Who is behind it",
+    "call": "Write to me",
     "menu": "Menu",
     "lang_label": "Language",
     "home": "Home",
@@ -16,75 +16,93 @@
     "privacy": "Privacy"
   },
   "routes": {
+    "projects": "projects",
     "legal": "legal-notice",
     "privacy": "privacy"
   },
   "hero": {
-    "title": "Simple tools for the tasks that waste a small business hours",
-    "lead": "I build web tools for small businesses. Each tool solves one task that wastes hours every week, for a clear monthly fee.",
-    "call": "Book a 20-minute call",
+    "title": "I build complex systems to understand them, and I explain how they work",
+    "lead": "Fikua is my software lab. Here you can see the systems running and how they are made. If one interests you, write to me.",
+    "see": "See the projects",
     "mail": "Write to hola@fikua.com",
-    "place": "Based in Barcelona. I work in Catalan, Spanish and English."
+    "place": "From Barcelona, in Catalan, Spanish and English."
   },
-  "ex": {
-    "label": "Illustrative example: a shift spreadsheet turned into a tool. It shows a week with four shifts: three confirmed and one missing the morning.",
-    "caption": "Illustrative example.",
-    "before": "Before: a spreadsheet passed from hand to hand.",
-    "after": "Now: a tool everyone understands.",
-    "file_meta": "Edited by 4 people",
-    "note1": "call Jordi",
-    "note2": "check email",
-    "note3": "old version?",
-    "url": "shifts.example.com",
-    "ws": "Example Shop",
-    "side_shifts": "Shifts",
-    "side_team": "Team",
-    "side_alerts": "Alerts",
-    "week": "Week of 7 December",
-    "progress": "3 of 4 confirmed",
-    "d1": "Mon 7",
-    "d2": "Tue 8",
-    "d3": "Wed 9",
-    "d4": "Thu 10",
-    "ok": "Confirmed",
-    "wait": "Morning missing",
-    "toast": "Pau confirmed Tuesday's shift"
-  },
-  "tasks": {
-    "title": "The tasks nobody has fixed",
-    "lead": "Many businesses lose hours to spreadsheets, emails and processes that have always been done the same way. I find these tasks and turn them into a simple tool that works from day one.",
-    "before": "Before",
-    "after": "After",
-    "b1": "A spreadsheet passed from hand to hand, and nobody knows which version is the right one.",
-    "a1": "One list, always up to date, that everyone sees on their phone.",
-    "b2": "Emails back and forth to confirm an appointment, a shift or an order.",
-    "a2": "Each person confirms with one click, and you see it at once.",
-    "b3": "Data typed twice, in two programs that don't talk to each other.",
-    "a3": "Data is typed once and gets where it needs to go."
+  "projects": {
+    "title": "Projects",
+    "lead": "Each project says what state it is in. You can see all of them running.",
+    "all": "All the projects, in detail",
+    "page_title": "Projects",
+    "page_lead": "What each system solves, how it is made and what state it is in.",
+    "problem": "The problem",
+    "built": "How it is made",
+    "state": "State",
+    "items": [
+      {
+        "id": "qr-dinamics",
+        "status": "Closed beta",
+        "name": "QR dinàmics",
+        "summary": "A printed QR code that you can point to another place, without printing it again.",
+        "problem": "A restaurant changes its menu and has to reprint the codes on every table. With QR dinàmics, it changes the link from a phone and the printed codes keep working.",
+        "built": [
+          "Two services in Go and a PostgreSQL database.",
+          "Redirects keep working even if the panel or the database go down.",
+          "It does not store the IP address of the person who scans.",
+          "The code can be read on GitHub, under a proprietary licence."
+        ],
+        "state": "It works, by invitation. It is not charged for yet.",
+        "alt": "Home page of QR dinàmics, with an example QR code",
+        "links": [
+          [
+            "QR dinàmics website",
+            "https://qr.fikua.com"
+          ],
+          [
+            "Code on GitHub",
+            "https://github.com/fikua/qr-dinamics"
+          ]
+        ]
+      },
+      {
+        "id": "starflux",
+        "name": "Starflux",
+        "status": "In testing · version 0.2",
+        "summary": "Measures the brightness of a star through a night, from the pictures of a telescope.",
+        "problem": "People who observe exoplanet transits or variable stars work with hundreds of images a night. Starflux measures all of them and produces a light curve that can be published.",
+        "built": [
+          "Desktop application in Go, for Windows, macOS and Linux.",
+          "The images never leave the computer: one session can take 20 GB.",
+          "Exports the results in the AAVSO format.",
+          "Open source, under the Apache 2.0 licence."
+        ],
+        "state": "It covers the whole path, from the image to the curve. Its results still have to be compared with those of FotoDif.",
+        "alt": "Home page of Starflux, with an example light curve",
+        "links": [
+          [
+            "Starflux website",
+            "https://starflux.fikua.com"
+          ],
+          [
+            "Code on GitHub",
+            "https://github.com/fikua/fikua-starflux"
+          ]
+        ]
+      }
+    ]
   },
   "how": {
-    "title": "How I work",
-    "lead": "I start from real, repeated complaints, not from trendy technology. A tool starts when a business needs it enough to pay for it.",
-    "step": "Step",
-    "s1_title": "You tell me about the task",
-    "s1_body": "A 20-minute call, with no commitment and no sales pitch.",
-    "s2_title": "I propose a tool and a price",
-    "s2_body": "Before I write any code. If it doesn't pay off, I'll tell you.",
-    "s3_title": "You use it every day",
-    "s3_body": "You pay a monthly fee. I do not do custom projects or bill hours.",
-    "v1_title": "Call with Fikua",
-    "v1_sub": "20 minutes, Tuesday",
-    "v2_title": "Proposal: shift tool",
-    "v2_fee": "Monthly fee",
-    "v2_fixed": "fixed",
-    "v3_a": "Marta, Monday",
-    "v3_b": "Pau, Tuesday",
-    "v3_c": "Jordi, Thursday"
+    "title": "If a project interests you",
+    "lead": "Write to hola@fikua.com. Fikua is small: the person who built it answers.",
+    "s1_title": "You want to know how it works",
+    "s1_body": "I show you the system running and answer your questions, the technical ones too.",
+    "s2_title": "You see a use for it in your work",
+    "s2_body": "Tell me about it and we look together at whether the system fits.",
+    "s3_title": "You want to build something together",
+    "s3_body": "If you know the sector and see an opportunity, we can talk about it."
   },
   "who": {
     "title": "Who's behind it",
-    "p1": "<strong>I'm Oriol Canadés.</strong> I work in product and software development. Fikua is my studio: I build small tools that solve one thing and solve it well.",
-    "p2": "The name comes from the Swahili <i lang=\"sw\">fichua</i>, to reveal: a good tool makes visible what was hidden in a spreadsheet or an inbox.",
+    "p1": "<strong>I'm Oriol Canadés.</strong> I work in product and in software development. Fikua is my lab: I build whole systems there, from the idea to running them.",
+    "p2": "The name comes from the Swahili <i lang=\"sw\">fichua</i>, to reveal: here I show how the things I build look inside.",
     "f1": "Barcelona",
     "f2": "Catalan, Spanish and English",
     "f3": "Meetings in person if you are nearby",
@@ -92,11 +110,11 @@
     "photo_alt": "Oriol Canadés, smiling, in a denim jacket"
   },
   "end": {
-    "title": "Which task wastes your hours?",
-    "lead": "Tell me about it in 20 minutes. If I can't help, I'll tell you."
+    "title": "Do you want to see one running?",
+    "lead": "Tell me which project and why it interests you. Oriol will answer."
   },
   "footer": {
-    "blurb": "Simple software for specific business problems.",
+    "blurb": "Software lab: real systems, explained.",
     "contact": "Contact",
     "legal_title": "Legal"
   },
