@@ -88,7 +88,7 @@ h1, h2, h3 { font-weight: 600; text-wrap: balance; }
 .intro { max-width: 660px; }
 .sec h2 { font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -.035em; margin: 0; }
 .lead { font-size: 18px; color: var(--soft); margin: 16px 0 0; max-width: 54ch; }
-.pcards { margin: 40px 0 24px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.pcards { margin: 40px 0 24px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .pcard { position: relative; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px var(--hair2), var(--sh1); overflow: hidden; transition: box-shadow .2s, transform .2s var(--ease); }
 .pcard:hover { box-shadow: 0 0 0 1px rgba(14,17,22,.26), var(--sh2); transform: translateY(-2px); }
 .pcard img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--hair); }

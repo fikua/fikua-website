@@ -84,6 +84,37 @@
         ]
       },
       {
+        "id": "ohvea",
+        "name": "Fikua Ohvea",
+        "status": "Sandbox",
+        "summary": "La cartera europea de identidad digital, en pequeño y entera: un emisor, una cartera y un verificador que se hablan.",
+        "note": "Sandbox. No es un producto certificado ni declara conformidad con eIDAS. Las entidades son ficticias. Usa solo datos inventados.",
+        "problem": "La cartera europea se explica en cientos de páginas de reglamentos y normas. Cuesta entender cómo encajan las piezas hasta que las ves funcionar juntas.",
+        "built": [
+          "El emisor pone credenciales en la cartera, en los formatos SD-JWT VC y mdoc.",
+          "La cartera web las guarda y solo enseña los datos que la persona acepta.",
+          "El verificador comprueba la firma, la caducidad y si la credencial está revocada.",
+          "Una aplicación con OpenID Connect puede usarla sin cambiar su código de acceso.",
+          "Seis servicios en Go y código abierto, con licencia Apache 2.0. Fikua Trust pone las firmas."
+        ],
+        "state": "El acceso con la cartera funciona y lo puedes probar. Todavía falta que el verificador compruebe el emisor en las listas de confianza, y que las claves salgan del navegador.",
+        "alt": "La demostración de Fikua Ohvea, con el acceso con la cartera y dos casos que vendrán",
+        "links": [
+          [
+            "Prueba la demostración",
+            "https://ohvea-demo.fikua.com"
+          ],
+          [
+            "Abre la cartera",
+            "https://ohvea-wallet.fikua.com"
+          ],
+          [
+            "Código en GitHub",
+            "https://github.com/fikua/fikua-ohvea"
+          ]
+        ]
+      },
+      {
         "id": "qr-dinamics",
         "status": "Beta cerrada",
         "name": "QR dinàmics",

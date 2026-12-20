@@ -84,6 +84,37 @@
         ]
       },
       {
+        "id": "ohvea",
+        "name": "Fikua Ohvea",
+        "status": "Sandbox",
+        "summary": "The European digital identity wallet, small but complete: an issuer, a wallet and a verifier that talk to each other.",
+        "note": "Sandbox. It is not a certified product and does not claim conformity with eIDAS. The entities are fictitious. Use invented data only.",
+        "problem": "The European wallet is explained in hundreds of pages of regulations and standards. It is hard to see how the parts fit until you see them work together.",
+        "built": [
+          "The issuer puts credentials in the wallet, in the SD-JWT VC and mdoc formats.",
+          "The web wallet keeps them and only shows the data that the person accepts.",
+          "The verifier checks the signature, the expiry and whether the credential is revoked.",
+          "An application with OpenID Connect can use it without changing its sign-in code.",
+          "Six services in Go and open source, under the Apache 2.0 licence. Fikua Trust makes the signatures."
+        ],
+        "state": "Sign-in with the wallet works, and you can try it. The verifier still has to check the issuer against the trust lists, and the keys still have to leave the browser.",
+        "alt": "The Fikua Ohvea demo, with wallet sign-in and two cases to come",
+        "links": [
+          [
+            "Try the demo",
+            "https://ohvea-demo.fikua.com"
+          ],
+          [
+            "Open the wallet",
+            "https://ohvea-wallet.fikua.com"
+          ],
+          [
+            "Code on GitHub",
+            "https://github.com/fikua/fikua-ohvea"
+          ]
+        ]
+      },
+      {
         "id": "qr-dinamics",
         "status": "Closed beta",
         "name": "QR dinàmics",
