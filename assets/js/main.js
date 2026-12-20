@@ -4,13 +4,6 @@
 
   const nav = document.getElementById('nav');
 
-  // Header border once the page scrolls.
-  if (nav) {
-    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  }
-
   // Generic disclosure: a button that opens a panel; closes on outside click and Escape.
   function disclosure(button, container, openClass) {
     if (!button || !container) return;
@@ -33,10 +26,6 @@
     });
     return set;
   }
-
-  // Language dropdown.
-  const langBtn = document.querySelector('.lang-btn');
-  disclosure(langBtn, langBtn && langBtn.closest('.lang-switcher'), 'is-open');
 
   // Phone menu: closes when a link inside it is followed.
   const menuBtn = document.querySelector('.menu-btn');

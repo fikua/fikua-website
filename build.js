@@ -52,7 +52,7 @@ function redirectPage(target) {
 `;
 }
 
-const LANGS = ['en', 'es', 'ca'];
+const LANGS = ['ca', 'es', 'en'];
 const DEFAULT_LANG = 'en';
 
 function ensureDir(dir) {
@@ -194,9 +194,9 @@ function build() {
     const langDir = path.join(DIST, lang);
     ensureDir(langDir);
 
-    // The language menu goes to the same page in the other language.
-    const langSwitcher = page => LANGS.filter(l => l !== lang)
-      .map(l => `<a href="${pathFor(l, page)}" hreflang="${l}">${langName(l)}</a>`)
+    // The languages of the footer go to the same page in the other language.
+    const langSwitcher = page => LANGS
+      .map(l => `<a href="${pathFor(l, page)}" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="true"' : ''}>${langName(l)}</a>`)
       .join('');
 
     // Every content key is available to the templates as {{section_key}}
@@ -205,7 +205,6 @@ function build() {
       ...flatten(c),
       lang,
       site_url: SITE_URL,
-      lang_current: lang.toUpperCase(),
       analytics: analyticsTag(),
       year: new Date().getFullYear().toString(),
       skip_to_content: skipLabel(lang),

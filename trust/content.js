@@ -9,7 +9,8 @@ module.exports = {
   ca: {
     title: 'Fikua Trust: certificats i signatura remota de proves',
     skip: 'Vés al contingut principal',
-    nav: { what: 'Què és', how: 'Com funciona', videos: 'Vídeos', open: 'Què és públic' },
+    nav: { what: 'Què és', how: 'Com funciona', videos: 'Mira els vídeos', open: 'Què és públic' },
+    by: 'Fikua Trust · un projecte de',
     hero: 'Certificats i signatures de proves que funcionen de debò',
     what: {
       title: 'Dos serveis, una consola',
@@ -61,7 +62,8 @@ module.exports = {
   es: {
     title: 'Fikua Trust: certificados y firma remota de pruebas',
     skip: 'Saltar al contenido principal',
-    nav: { what: 'Qué es', how: 'Cómo funciona', videos: 'Vídeos', open: 'Qué es público' },
+    nav: { what: 'Qué es', how: 'Cómo funciona', videos: 'Mira los vídeos', open: 'Qué es público' },
+    by: 'Fikua Trust · un proyecto de',
     hero: 'Certificados y firmas de pruebas que funcionan de verdad',
     what: {
       title: 'Dos servicios, una consola',
@@ -113,7 +115,8 @@ module.exports = {
   en: {
     title: 'Fikua Trust: test certificates and remote signing',
     skip: 'Skip to main content',
-    nav: { what: 'What it is', how: 'How it works', videos: 'Videos', open: 'What is public' },
+    nav: { what: 'What it is', how: 'How it works', videos: 'Watch the videos', open: 'What is public' },
+    by: 'Fikua Trust · a project by',
     hero: 'Test certificates and signatures that really work',
     what: {
       title: 'Two services, one console',
