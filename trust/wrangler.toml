@@ -1,0 +1,13 @@
+# Cloudflare Workers, static assets only. The same workflow as fikua.com
+# (.github/workflows/deploy.yml) builds and publishes this folder.
+name = "fikua-trust-web"
+compatibility_date = "2026-12-12"
+
+workers_dev = false
+routes = [
+    { pattern = "trust.fikua.com", custom_domain = true }
+]
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
