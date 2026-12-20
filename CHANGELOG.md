@@ -7,6 +7,7 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 ## [Unreleased]
 
 ### Changed
+- The links to the projects keep the language of the page. Fikua Ohvea links to its home page.
 - fikua.com is the public lab (`fikua-docs/docs/brand.md` 2.0): new home page with the projects and their state. It invites people to write; it makes no commercial offer.
 - The contact button opens an e-mail, not a call booking. `/trucada/` stays for links already sent.
 - The language menu goes to the same page in the other language.

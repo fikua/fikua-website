@@ -101,12 +101,16 @@
         "alt": "La demostración de Fikua Ohvea, con el acceso con la cartera y dos casos que vendrán",
         "links": [
           [
+            "Web de Fikua Ohvea",
+            "https://ohvea.fikua.com/?lang=es"
+          ],
+          [
             "Prueba la demostración",
-            "https://ohvea-demo.fikua.com"
+            "https://ohvea-demo.fikua.com/?lang=es"
           ],
           [
             "Abre la cartera",
-            "https://ohvea-wallet.fikua.com"
+            "https://ohvea-wallet.fikua.com/?lang=es"
           ],
           [
             "Código en GitHub",
@@ -131,7 +135,7 @@
         "links": [
           [
             "Web de QR dinàmics",
-            "https://qr.fikua.com"
+            "https://qr.fikua.com/lang/es"
           ],
           [
             "Código en GitHub",
@@ -156,7 +160,7 @@
         "links": [
           [
             "Web de Starflux",
-            "https://starflux.fikua.com"
+            "https://starflux.fikua.com/es/"
           ],
           [
             "Código en GitHub",
