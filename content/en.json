@@ -13,12 +13,14 @@
     "lang_label": "Language",
     "home": "Home",
     "legal": "Legal notice",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "build": "How I build"
   },
   "routes": {
     "projects": "projects",
     "legal": "legal-notice",
-    "privacy": "privacy"
+    "privacy": "privacy",
+    "build": "how-i-build"
   },
   "hero": {
     "title": "I build complex systems to understand them, and I explain how they work",
@@ -205,10 +207,117 @@
   },
   "legal": {
     "title": "Legal notice",
-    "body": "<h2>Site owner</h2><p>In compliance with article 10 of Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), the following identification details are provided:</p><ul><li><strong>Owner:</strong> Oriol Canadés Díez</li><li><strong>ID (NIF):</strong> 47173554W</li><li><strong>Address:</strong> Province of Barcelona, Spain</li><li><strong>Contact email:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Site:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua is currently a non-commercial personal project. No economic activity is registered under this name at present.</p><h2>Purpose of the site</h2><p>This site provides general information about Fikua and its projects. Nothing on this site constitutes a commercial offer or a service contract.</p><h2>Intellectual property</h2><p>All content on this site — texts, design, code — is owned by Oriol Canadés Díez unless otherwise stated. Reproduction, distribution, or modification is allowed only with prior written consent, except for short citations with proper attribution.</p><h2>Liability</h2><p>The owner accepts no liability for damages of any kind arising from the use of this site, the information published on it, or links to third-party sites.</p><h2>Applicable law</h2><p>This notice is governed by Spanish law. Any dispute will be submitted to the courts of Barcelona.</p><p><em>Last updated: 2026-12-04</em></p>"
+    "body": "<h2>Site owner</h2><p>In compliance with article 10 of Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), the following identification details are provided:</p><ul><li><strong>Owner:</strong> Oriol Canadés Díez</li><li><strong>ID (NIF):</strong> 47173554W</li><li><strong>Address:</strong> Province of Barcelona, Spain</li><li><strong>Contact email:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Site:</strong> <a href=\"https://fikua.com\">https://fikua.com</a> and every site under fikua.com. If a project has its own legal notice, the project's one applies</li></ul><p>Fikua is currently a non-commercial personal project. No economic activity is registered under this name at present.</p><h2>Purpose of the site</h2><p>This site provides general information about Fikua and its projects. Nothing on this site constitutes a commercial offer or a service contract.</p><h2>Intellectual property</h2><p>The texts and the design of the sites are owned by Oriol Canadés Díez unless otherwise stated. Reproduction, distribution, or modification is allowed only with prior written consent, except for short citations with proper attribution.</p><p>The code of the projects is governed by the licence of each repository. Those with an open-source licence can be used under that licence.</p><h2>Liability</h2><p>The owner accepts no liability for damages of any kind arising from the use of this site, the information published on it, or links to third-party sites.</p><h2>Applicable law</h2><p>This notice is governed by Spanish law. Any dispute will be submitted to the courts of Barcelona.</p><p><em>Last updated: 2026-12-20</em></p>"
   },
   "privacy": {
     "title": "Privacy policy",
     "body": "<h2>Data controller</h2><p>The data controller of this site is Oriol Canadés Díez (NIF 47173554W), Province of Barcelona, Spain. Contact: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>What data we collect</h2><p>This site does not use cookies or forms. The only personal data we may receive is whatever you choose to send us when emailing <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — typically your name, email address, and the content of your message.</p><h2>Analytics</h2><p>We use Cloudflare Web Analytics to count visits and measure the speed of the site. It uses no cookies, does not identify you by your IP address and does not track you across sites. It only gives aggregate figures: page views, referring page, country and device type. The processor is Cloudflare, Inc., under its data processing agreement. The legal basis is our legitimate interest in knowing how the site is used (GDPR Art. 6.1.f). We use no advertising cookies or third-party profiles. It is audience measurement exempt from consent under the Spanish DPA (AEPD) guide on audience measurement tools (January 2024): aggregate data, a single purpose and no cross-site tracking. That is why this site shows no cookie banner.</p><h2>Legal basis</h2><p>For inbound emails, the legal basis is your consent and our legitimate interest in responding to your message (Art. 6.1.a and 6.1.f GDPR).</p><h2>How long we keep your data</h2><p>Emails are kept for as long as needed to address the matter, and up to a maximum of 2 years afterwards. You can request earlier deletion at any time.</p><h2>Recipients</h2><p>Your data is not shared with third parties. Email is handled by Google Workspace (Google Ireland Limited), which acts as a data processor.</p><h2>Your rights</h2><p>Under the GDPR, you have the right to access, rectify, erase, restrict, port, and object to the processing of your data. You can exercise these rights by writing to <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. You also have the right to lodge a complaint with the Spanish Data Protection Agency (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Changes to this policy</h2><p>We may update this policy. Significant changes will be reflected in the \"last updated\" date below.</p><p><em>Last updated: 2026-12-04</em></p>"
+  },
+  "build": {
+    "title": "How I build: from the idea to production",
+    "lead": "Fikua is one person and a team of AI agents. I make the decisions as if it were a company: with a product, an architecture, a cost and someone who answers when it fails.",
+    "cycle_title": "From the idea to production, with a specification",
+    "cycle_lead": "I work with Claude and with spec-driven development (SDD). First we write what the system must do. The code comes later. I decide and approve each step; the agents write, program and review.",
+    "cycle": [
+      [
+        "Idea",
+        "What we want to change, for whom and which options there are. Many stop here."
+      ],
+      [
+        "Product",
+        "A living PRD for each feature: what it does and how we know that it works well."
+      ],
+      [
+        "Design",
+        "How it is built, with the alternatives and the reason for each decision."
+      ],
+      [
+        "Work order",
+        "Acceptance criteria and small tasks. An agent does them one by one, with tests."
+      ],
+      [
+        "Review",
+        "Another agent compares the code with the specification. Then I look at it."
+      ],
+      [
+        "Operation",
+        "It is deployed and measured, and the documentation is updated with what was really built."
+      ]
+    ],
+    "cycle_note": "When a behaviour is wrong, we correct the specification, not only the code. Not every project followed the cycle from day one: the older ones catch up as I work on them.",
+    "ci_title": "What happens to each change",
+    "ci_lead": "No application is deployed by hand. Each proposed change goes through this:",
+    "ci": [
+      "Tests and build.",
+      "Search for secrets, before the commit and in CI.",
+      "Security analysis of the code and of the dependencies.",
+      "Quality and coverage analysis.",
+      "Review.",
+      "Automatic deployment from the infrastructure repository, and a health check."
+    ],
+    "ci_note": "A robot proposes the dependency updates. The CI workflows are shared: an improvement reaches every project.",
+    "stack_title": "What it is made with",
+    "stack_lead": "I choose open source whenever I can. That way I can understand it from the inside, and change provider without rebuilding the system.",
+    "stack_head": [
+      "Area",
+      "Open source",
+      "Paid or closed"
+    ],
+    "stack": [
+      [
+        "Software",
+        "Go, Java and Spring Boot, TypeScript, PostgreSQL",
+        "—"
+      ],
+      [
+        "Identity and signing",
+        "Keycloak, SoftHSM, the European Commission's DSS library, OpenSSL",
+        "—"
+      ],
+      [
+        "Infrastructure as code",
+        "OpenTofu, Ansible, Docker, SOPS",
+        "One server at OVH, Cloudflare"
+      ],
+      [
+        "Observability",
+        "OpenTelemetry, OpenObserve",
+        "—"
+      ],
+      [
+        "Quality and delivery",
+        "Gitleaks, Trivy, Renovate, OWASP ZAP",
+        "GitHub, CodeQL, SonarQube Cloud"
+      ],
+      [
+        "Documentation",
+        "Docusaurus, Mermaid",
+        "—"
+      ],
+      [
+        "Agents",
+        "My own SDD instructions and templates",
+        "Claude"
+      ]
+    ],
+    "company_title": "Deciding as if it were a company",
+    "company_lead": "The code is a small part. These are the things that nobody sees and that taught me the most.",
+    "company": [
+      [
+        "Product",
+        "Each project has a reason and an audience. I also decide what stops: I have frozen several."
+      ],
+      [
+        "Technology",
+        "Each important decision is written down, with the alternatives and the price of each one. So I can change my mind with reasons."
+      ],
+      [
+        "Operations",
+        "Backups with a rehearsed restore, alerts, an audit trail, accepted risks with a review date, and runbooks for when it fails."
+      ]
+    ],
+    "public": "The code of several projects is public on <a href=\"https://github.com/fikua\" rel=\"noopener\">GitHub</a>. I do not publish the security configuration or the internal reports.",
+    "end_title": "Do you want to talk about how a product like this is run?",
+    "end_lead": "About product, technology or operations. Oriol will answer."
   }
 }

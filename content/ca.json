@@ -13,12 +13,14 @@
     "lang_label": "Idioma",
     "home": "Inici",
     "legal": "Avís legal",
-    "privacy": "Privacitat"
+    "privacy": "Privacitat",
+    "build": "Com ho faig"
   },
   "routes": {
     "projects": "projectes",
     "legal": "avis-legal",
-    "privacy": "privacitat"
+    "privacy": "privacitat",
+    "build": "com-ho-faig"
   },
   "hero": {
     "title": "Construeixo sistemes complexos per entendre'ls, i explico com funcionen",
@@ -205,10 +207,117 @@
   },
   "legal": {
     "title": "Avís legal",
-    "body": "<h2>Titular del lloc</h2><p>En compliment de l'article 10 de la Llei 34/2002 de Serveis de la Societat de la Informació i Comerç Electrònic (LSSI-CE), es faciliten les dades d'identificació següents:</p><ul><li><strong>Titular:</strong> Oriol Canadés Díez</li><li><strong>NIF:</strong> 47173554W</li><li><strong>Domicili:</strong> Província de Barcelona, Espanya</li><li><strong>Correu de contacte:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Lloc web:</strong> <a href=\"https://fikua.com\">https://fikua.com</a></li></ul><p>Fikua és actualment un projecte personal sense activitat econòmica registrada. Actualment no es realitza facturació sota aquest nom.</p><h2>Objecte del lloc</h2><p>Aquest lloc ofereix informació general sobre Fikua i els seus projectes. Res del que s'hi publica constitueix una oferta comercial ni un contracte de serveis.</p><h2>Propietat intel·lectual</h2><p>Tots els continguts del lloc — textos, disseny, codi — són propietat d'Oriol Canadés Díez excepte indicació contrària. La seva reproducció, distribució o modificació requereix consentiment previ i per escrit, llevat del cas de citacions breus amb la corresponent atribució.</p><h2>Responsabilitat</h2><p>El titular no assumeix responsabilitat pels danys o perjudicis derivats de l'ús d'aquest lloc, de la informació publicada o dels enllaços a llocs de tercers.</p><h2>Legislació aplicable</h2><p>Aquest avís es regeix per la legislació espanyola. Qualsevol controvèrsia se sotmetrà als jutjats i tribunals de Barcelona.</p><p><em>Última actualització: 2026-12-04</em></p>"
+    "body": "<h2>Titular del lloc</h2><p>En compliment de l'article 10 de la Llei 34/2002 de Serveis de la Societat de la Informació i Comerç Electrònic (LSSI-CE), es faciliten les dades d'identificació següents:</p><ul><li><strong>Titular:</strong> Oriol Canadés Díez</li><li><strong>NIF:</strong> 47173554W</li><li><strong>Domicili:</strong> Província de Barcelona, Espanya</li><li><strong>Correu de contacte:</strong> <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a></li><li><strong>Lloc web:</strong> <a href=\"https://fikua.com\">https://fikua.com</a> i tots els webs sota fikua.com. Si un projecte té un avís legal propi, val el del projecte</li></ul><p>Fikua és actualment un projecte personal sense activitat econòmica registrada. Actualment no es realitza facturació sota aquest nom.</p><h2>Objecte del lloc</h2><p>Aquest lloc ofereix informació general sobre Fikua i els seus projectes. Res del que s'hi publica constitueix una oferta comercial ni un contracte de serveis.</p><h2>Propietat intel·lectual</h2><p>Els textos i el disseny dels webs són propietat d'Oriol Canadés Díez excepte indicació contrària. La seva reproducció, distribució o modificació requereix consentiment previ i per escrit, llevat del cas de citacions breus amb la corresponent atribució.</p><p>El codi dels projectes es regeix per la llicència de cada repositori. Els que tenen llicència de codi obert es poden fer servir segons aquella llicència.</p><h2>Responsabilitat</h2><p>El titular no assumeix responsabilitat pels danys o perjudicis derivats de l'ús d'aquest lloc, de la informació publicada o dels enllaços a llocs de tercers.</p><h2>Legislació aplicable</h2><p>Aquest avís es regeix per la legislació espanyola. Qualsevol controvèrsia se sotmetrà als jutjats i tribunals de Barcelona.</p><p><em>Última actualització: 2026-12-20</em></p>"
   },
   "privacy": {
     "title": "Política de privacitat",
     "body": "<h2>Responsable del tractament</h2><p>El responsable del tractament de les dades d'aquest lloc és Oriol Canadés Díez (NIF 47173554W), Província de Barcelona, Espanya. Contacte: <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>.</p><h2>Quines dades recollim</h2><p>Aquest lloc no utilitza galetes ni formularis. Les úniques dades personals que podem rebre són les que decideixis enviar-nos en escriure'ns a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a> — normalment, nom, adreça de correu i contingut del missatge.</p><h2>Analítica</h2><p>Fem servir Cloudflare Web Analytics per comptar les visites i mesurar la velocitat del lloc. No fa servir galetes, no identifica ningú per l'adreça IP i no segueix ningú entre llocs. Només dona xifres agregades: pàgines vistes, pàgina d'origen, país i tipus de dispositiu. L'encarregat del tractament és Cloudflare, Inc., segons el seu acord de tractament de dades. La base jurídica és el nostre interès legítim a saber com es fa servir el lloc (art. 6.1.f del RGPD). No fem servir galetes publicitàries ni perfils de tercers. És una mesura d'audiència exempta de consentiment segons la guia de l'AEPD sobre eines de mesura d'audiència (gener de 2024): dades agregades, una sola finalitat i cap seguiment entre llocs. Per això aquest lloc no mostra cap bàner de galetes.</p><h2>Base jurídica</h2><p>Per als correus entrants, la base jurídica és el consentiment del remitent i el nostre interès legítim a respondre el seu missatge (Art. 6.1.a i 6.1.f del RGPD).</p><h2>Termini de conservació</h2><p>Els correus es conserven durant el temps necessari per atendre l'assumpte i, com a màxim, fins a 2 anys després. Pots sol·licitar-ne l'eliminació en qualsevol moment.</p><h2>Destinataris</h2><p>No se cedeixen dades a tercers. El correu es gestiona amb Google Workspace (Google Ireland Limited), que actua com a encarregat del tractament.</p><h2>Els teus drets</h2><p>D'acord amb el RGPD, tens dret a accedir, rectificar, suprimir, limitar, portar i oposar-te al tractament de les teves dades. Pots exercir-los escrivint a <a href=\"mailto:hola@fikua.com\">hola@fikua.com</a>. També pots presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (AEPD, <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">aepd.es</a>).</p><h2>Canvis en aquesta política</h2><p>Aquesta política es pot actualitzar. Els canvis significatius es reflectiran a la data d'\"última actualització\".</p><p><em>Última actualització: 2026-12-04</em></p>"
+  },
+  "build": {
+    "title": "Com ho faig: de la idea a producció",
+    "lead": "Fikua som una persona i un equip d'agents d'IA. Prenc les decisions com si fos una empresa: amb un producte, una arquitectura, un cost i algú que respon quan falla.",
+    "cycle_title": "De la idea a producció, amb especificació",
+    "cycle_lead": "Treballo amb Claude i amb desenvolupament guiat per especificació (SDD). Primer s'escriu què ha de fer el sistema. El codi ve després. Jo decideixo i aprovo cada pas; els agents redacten, programen i revisen.",
+    "cycle": [
+      [
+        "Idea",
+        "Què volem canviar, per a qui i quines opcions hi ha. Moltes s'aturen aquí."
+      ],
+      [
+        "Producte",
+        "Un PRD viu per a cada funcionalitat: què fa i com se sap que va bé."
+      ],
+      [
+        "Disseny",
+        "Com es construeix, amb les alternatives i el motiu de cada decisió."
+      ],
+      [
+        "Ordre de treball",
+        "Criteris d'acceptació i tasques petites. Un agent en fa una a una, amb tests."
+      ],
+      [
+        "Revisió",
+        "Un altre agent compara el codi amb l'especificació. Després ho miro jo."
+      ],
+      [
+        "Operació",
+        "Es desplega, es mesura i la documentació s'actualitza amb el que s'ha fet de debò."
+      ]
+    ],
+    "cycle_note": "Quan surt un error de comportament, es corregeix l'especificació, no només el codi. No tots els projectes han seguit el cicle des del primer dia: els més antics s'hi posen a mesura que els toco.",
+    "ci_title": "Què passa amb cada canvi",
+    "ci_lead": "Cap aplicació no es desplega a mà. Cada proposta de canvi passa per aquí:",
+    "ci": [
+      "Tests i compilació.",
+      "Cerca de secrets, abans del commit i a la CI.",
+      "Anàlisi de seguretat del codi i de les dependències.",
+      "Anàlisi de qualitat i cobertura.",
+      "Revisió.",
+      "Desplegament automàtic des del repositori d'infraestructura, i comprovació de salut."
+    ],
+    "ci_note": "Les actualitzacions de dependències les proposa un robot. Els fluxos de CI són compartits: una millora arriba a tots els projectes.",
+    "stack_title": "Amb què està fet",
+    "stack_lead": "Trio codi obert sempre que puc. Així ho puc entendre per dins, i canviar de proveïdor sense refer el sistema.",
+    "stack_head": [
+      "Àrea",
+      "Codi obert",
+      "De pagament o tancat"
+    ],
+    "stack": [
+      [
+        "Programari",
+        "Go, Java i Spring Boot, TypeScript, PostgreSQL",
+        "—"
+      ],
+      [
+        "Identitat i signatura",
+        "Keycloak, SoftHSM, la biblioteca DSS de la Comissió Europea, OpenSSL",
+        "—"
+      ],
+      [
+        "Infraestructura com a codi",
+        "OpenTofu, Ansible, Docker, SOPS",
+        "Un servidor a OVH, Cloudflare"
+      ],
+      [
+        "Observabilitat",
+        "OpenTelemetry, OpenObserve",
+        "—"
+      ],
+      [
+        "Qualitat i lliurament",
+        "Gitleaks, Trivy, Renovate, OWASP ZAP",
+        "GitHub, CodeQL, SonarQube Cloud"
+      ],
+      [
+        "Documentació",
+        "Docusaurus, Mermaid",
+        "—"
+      ],
+      [
+        "Agents",
+        "Les meves pròpies instruccions i plantilles de SDD",
+        "Claude"
+      ]
+    ],
+    "company_title": "Decidir com si fos una empresa",
+    "company_lead": "El codi és una part petita. Aquestes són les coses que no es veuen i que més m'han ensenyat.",
+    "company": [
+      [
+        "Producte",
+        "Cada projecte té un per què i un públic. També decideixo què s'atura: n'he congelat uns quants."
+      ],
+      [
+        "Tecnologia",
+        "Cada decisió important queda escrita, amb les alternatives i el preu de cadascuna. Així puc canviar d'opinió amb motius."
+      ],
+      [
+        "Operacions",
+        "Còpies de seguretat amb restauració assajada, alertes, auditoria, riscos acceptats amb data de revisió i manuals per quan falla."
+      ]
+    ],
+    "public": "El codi d'uns quants projectes és públic a <a href=\"https://github.com/fikua\" rel=\"noopener\">GitHub</a>. No publico la configuració de seguretat ni els informes interns.",
+    "end_title": "Vols parlar de com es porta un producte així?",
+    "end_lead": "De producte, de tecnologia o d'operacions. Et respon l'Oriol."
   }
 }
