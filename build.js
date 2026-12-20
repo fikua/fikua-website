@@ -159,6 +159,7 @@ function build() {
   const baseTemplate = readFile(path.join(TEMPLATES, 'base.html'));
   const homeTemplate = readFile(path.join(TEMPLATES, 'home.html'));
   const projectsTemplate = readFile(path.join(TEMPLATES, 'projects.html'));
+  const buildTemplate = readFile(path.join(TEMPLATES, 'how-i-build.html'));
   const legalTemplate = readFile(path.join(TEMPLATES, 'legal.html'));
 
   const allPages = [];
@@ -169,12 +170,13 @@ function build() {
   const contentByLang = {};
   for (const l of LANGS) contentByLang[l] = loadContent(l);
 
-  // page ∈ "home" | "legal" | "privacy" — resolves the localised path per lang.
+  // page ∈ "home" | "projects" | "build" | "legal" | "privacy" — resolves the localised path per lang.
   function pathFor(lang, page) {
     const c = contentByLang[lang];
     if (page === 'home') return `/${lang}/`;
     if (page === 'legal') return `/${lang}/${c.routes.legal}/`;
     if (page === 'projects') return `/${lang}/${c.routes.projects}/`;
+    if (page === 'build') return `/${lang}/${c.routes.build}/`;
     if (page === 'privacy') return `/${lang}/${c.routes.privacy}/`;
     return `/${lang}/`;
   }
@@ -240,6 +242,27 @@ function build() {
       lang_switcher: langSwitcher('projects'),
     }));
     allPages.push({ url: pathFor(lang, 'projects'), lang });
+
+    // --- How I build ---
+    const b = c.build;
+    const steps = list => list.map(([name, text]) => `<li><h3>${name}</h3><p>${text}</p></li>`).join('');
+    const buildDir = path.join(langDir, c.routes.build);
+    ensureDir(buildDir);
+    fs.writeFileSync(path.join(buildDir, 'index.html'), renderPage(render(buildTemplate, {
+      ...baseVars,
+      cycle: steps(b.cycle),
+      gates: b.ci.map(g => `<li>${g}</li>`).join(''),
+      stack_header: b.stack_head.map(h => `<th scope="col">${h}</th>`).join(''),
+      stack_rows: b.stack.map(([area, ...cells]) => `<tr><th scope="row">${area}</th>${cells.map(x => `<td>${x}</td>`).join('')}</tr>`).join(''),
+      company: steps(b.company),
+    }), {
+      page_title: `${b.title} | Fikua`,
+      page_description: b.lead,
+      page_url: `${SITE_URL}${pathFor(lang, 'build')}`,
+      hreflang_links: hreflangFor('build'),
+      lang_switcher: langSwitcher('build'),
+    }));
+    allPages.push({ url: pathFor(lang, 'build'), lang });
 
     // --- Aviso Legal ---
     const legalContent = render(legalTemplate, {

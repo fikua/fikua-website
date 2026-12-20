@@ -7,12 +7,14 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 ## [Unreleased]
 
 ### Changed
+- The legal notice covers every site under fikua.com, and leaves the code to the licence of each repository.
 - The links to the projects keep the language of the page. Fikua Ohvea links to its home page.
 - fikua.com is the public lab (`fikua-docs/docs/brand.md` 2.0): new home page with the projects and their state. It invites people to write; it makes no commercial offer.
 - The contact button opens an e-mail, not a call booking. `/trucada/` stays for links already sent.
 - The language menu goes to the same page in the other language.
 
 ### Added
+- "How I build" (`/ca/com-ho-faig/`, `/es/como-lo-hago/`, `/en/how-i-build/`): the SDD cycle, the gates of each change, the tools and the decisions. It names no version, perimeter product or weakness.
 - `trust.fikua.com`, the public page of Fikua Trust, in ca, es and en (`trust/`, a second Worker). The projects page links to it.
 - Fikua Ohvea on the projects page, with links to the demo and the web wallet.
 - Fikua Trust on the projects page, with three videos with captions in ca, es and en. They were recorded on a local environment, with invented data.
