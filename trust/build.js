@@ -25,7 +25,7 @@ const HEADERS = `/*
   Referrer-Policy: strict-origin-when-cross-origin
 `;
 
-const LOGO = '<svg width="24" height="24" viewBox="0 0 500 500" aria-hidden="true"><g stroke-width="46" stroke-linecap="round"><line x1="250" y1="210" x2="250" y2="40" stroke="#E1241A"/><line x1="285" y1="230" x2="432" y2="145" stroke="#F6C915"/><line x1="285" y1="270" x2="432" y2="355" stroke="#0E1116"/><line x1="250" y1="290" x2="250" y2="460" stroke="#1A4C9C"/><line x1="215" y1="270" x2="68" y2="355" stroke="#F6C915"/><line x1="215" y1="230" x2="68" y2="145" stroke="#0E1116"/></g></svg>';
+const LOGO = '<svg width="28" height="28" viewBox="0 0 500 500" aria-hidden="true"><g stroke-width="46" stroke-linecap="round"><line x1="250" y1="210" x2="250" y2="40" stroke="#E1241A"/><line x1="285" y1="230" x2="432" y2="145" stroke="#F6C915"/><line x1="285" y1="270" x2="432" y2="355" stroke="#0E1116"/><line x1="250" y1="290" x2="250" y2="460" stroke="#1A4C9C"/><line x1="215" y1="270" x2="68" y2="355" stroke="#F6C915"/><line x1="215" y1="230" x2="68" y2="145" stroke="#0E1116"/></g></svg>';
 
 const list = items => items.map(i => `<li>${i}</li>`).join('');
 
@@ -34,7 +34,7 @@ function page(lang) {
   const site = JSON.parse(fs.readFileSync(path.join(SITE, 'content', `${lang}.json`), 'utf8'));
   const p = site.projects.items.find(i => i.id === 'fikua-trust');
   const home = `https://fikua.com/${lang}/`;
-  const nav = `<a href="#que">${t.nav.what}</a><a href="#com">${t.nav.how}</a><a href="#videos">${t.nav.videos}</a><a href="#public">${t.nav.open}</a>`;
+  const nav = `<a href="#que">${t.nav.what}</a><a href="#com">${t.nav.how}</a><a href="#public">${t.nav.open}</a>`;
   const video = v => `
           <li><figure>
             <video controls muted playsinline preload="none" width="1280" height="800" poster="/assets/video/fikua-trust/${v.id}.webp">
@@ -72,17 +72,12 @@ function page(lang) {
     <div class="in">
       <a class="logo" href="/${lang}/">${LOGO} Fikua Trust</a>
       <nav class="links" aria-label="${site.nav.label}">${nav}</nav>
-      <div class="lang-switcher">
-        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false"><span class="sr">${site.nav.lang_label}: </span>${lang.toUpperCase()}
-          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 4l3 3 3-3"/></svg>
-        </button>
-        <div class="lang-dropdown">${Object.keys(LANGS).filter(l => l !== lang).map(l => `<a href="/${l}/" hreflang="${l}" lang="${l}">${LANGS[l]}</a>`).join('')}</div>
-      </div>
+      <a class="btn btn-p btn-sm" href="#videos">${t.nav.videos}</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="${site.nav.menu}">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 5h13M2.5 9h13M2.5 13h13"/></svg>
       </button>
     </div>
-    <nav class="menu-panel" id="menu-panel" aria-label="${site.nav.label}">${nav}</nav>
+    <nav class="menu-panel" id="menu-panel" aria-label="${site.nav.label}">${nav}<a class="btn btn-p" href="#videos">${t.nav.videos}</a></nav>
   </header>
 
   <main id="main-content">
@@ -142,16 +137,13 @@ function page(lang) {
 
   <footer class="site-footer">
     <div class="in">
-      <div class="cols">
-        <div><a class="logo" href="${home}">fikua</a><p class="blurb">${site.footer.blurb}</p></div>
-        <div><h2>Fikua</h2><ul><li><a href="${home}${site.routes.projects}/">${site.nav.projects}</a></li></ul></div>
-        <div><h2>${site.footer.contact}</h2><ul><li><a href="mailto:hola@fikua.com">hola@fikua.com</a></li></ul></div>
-        <div><h2>${site.footer.legal_title}</h2><ul>
-          <li><a href="${home}${site.routes.legal}/">${site.nav.legal}</a></li>
-          <li><a href="${home}${site.routes.privacy}/">${site.nav.privacy}</a></li>
-        </ul></div>
-      </div>
-      <div class="base"><span>&copy; ${new Date().getFullYear()} Oriol Canadés Díez, Barcelona</span></div>
+      <span>${t.by} <a href="${home}${site.routes.projects}/">Fikua</a></span>
+      <nav aria-label="${site.footer.legal_title}">
+        <a href="${home}${site.routes.legal}/">${site.nav.legal}</a>
+        <a href="${home}${site.routes.privacy}/">${site.nav.privacy}</a>
+        <a href="mailto:hola@fikua.com">hola@fikua.com</a>
+      </nav>
+      <nav aria-label="${site.nav.lang_label}">${Object.entries(LANGS).map(([l, name]) => `<a href="/${l}/" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</nav>
     </div>
   </footer>
 </body>
