@@ -55,6 +55,10 @@
         "videos_title": "Cómo se usa",
         "links": [
           [
+            "Web de Fikua Trust",
+            "https://trust.fikua.com/es/"
+          ],
+          [
             "Certificados y CRL públicos",
             "https://pki.fikua.com"
           ],

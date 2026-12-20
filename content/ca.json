@@ -55,6 +55,10 @@
         "videos_title": "Com es fa servir",
         "links": [
           [
+            "Web de Fikua Trust",
+            "https://trust.fikua.com/ca/"
+          ],
+          [
             "Certificats i CRL públics",
             "https://pki.fikua.com"
           ],

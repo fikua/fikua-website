@@ -1,0 +1,9 @@
+{
+  "name": "fikua-trust-web",
+  "version": "0.1.0",
+  "description": "Public page of Fikua Trust (trust.fikua.com)",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
