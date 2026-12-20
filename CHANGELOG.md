@@ -12,6 +12,7 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 - The language menu goes to the same page in the other language.
 
 ### Added
+- Fikua Ohvea on the projects page, with links to the demo and the web wallet.
 - Fikua Trust on the projects page, with three videos with captions in ca, es and en. They were recorded on a local environment, with invented data.
 - Projects page (`/ca/projectes/`, `/es/proyectos/`, `/en/projects/`) with QR dinàmics and Starflux.
 
