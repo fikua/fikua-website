@@ -7,6 +7,7 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 ## [Unreleased]
 
 ### Changed
+- The privacy policy says which Fikua sites it covers.
 - fikua.com and trust.fikua.com have the header and the one-line footer of every Fikua site (`fikua-docs/docs/brand.md`, "Webs"): palette hairline, one cobalt button, and the languages in the footer.
 - The legal notice covers every site under fikua.com, and leaves the code to the licence of each repository.
 - The links to the projects keep the language of the page. Fikua Ohvea links to its home page.
