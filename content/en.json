@@ -101,12 +101,16 @@
         "alt": "The Fikua Ohvea demo, with wallet sign-in and two cases to come",
         "links": [
           [
+            "Fikua Ohvea website",
+            "https://ohvea.fikua.com/?lang=en"
+          ],
+          [
             "Try the demo",
-            "https://ohvea-demo.fikua.com"
+            "https://ohvea-demo.fikua.com/?lang=en"
           ],
           [
             "Open the wallet",
-            "https://ohvea-wallet.fikua.com"
+            "https://ohvea-wallet.fikua.com/?lang=en"
           ],
           [
             "Code on GitHub",
@@ -131,7 +135,7 @@
         "links": [
           [
             "QR dinàmics website",
-            "https://qr.fikua.com"
+            "https://qr.fikua.com/lang/en"
           ],
           [
             "Code on GitHub",
@@ -156,7 +160,7 @@
         "links": [
           [
             "Starflux website",
-            "https://starflux.fikua.com"
+            "https://starflux.fikua.com/en/"
           ],
           [
             "Code on GitHub",
