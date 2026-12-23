@@ -9,6 +9,8 @@ const ASSETS = path.join(ROOT, 'assets');
 const TEMPLATES = path.join(ROOT, 'templates');
 const CONTENT = path.join(ROOT, 'content');
 const SITE_URL = 'https://fikua.com';
+const LEGAL = path.join(ROOT, 'legal');
+const { APPS, TITLES, TRANSLATED, LABELS } = require('./legal/apps.js');
 
 // Google Calendar appointment-scheduling page (booking happens on Google's side,
 // so the site itself collects no personal data — privacy policy stays accurate).
@@ -177,6 +179,7 @@ function build() {
     if (page === 'legal') return `/${lang}/${c.routes.legal}/`;
     if (page === 'projects') return `/${lang}/${c.routes.projects}/`;
     if (page === 'build') return `/${lang}/${c.routes.build}/`;
+    if (page.startsWith('legal/')) return `/${lang}/${page}/`;
     if (page === 'privacy') return `/${lang}/${c.routes.privacy}/`;
     return `/${lang}/`;
   }
@@ -296,6 +299,36 @@ function build() {
     });
     fs.writeFileSync(path.join(privacyDir, 'index.html'), privacyHtml);
     allPages.push({ url: `/${lang}/${c.routes.privacy}/`, lang });
+    // --- Legal texts of the applications: /<lang>/legal/<app>/<doc>/ ---
+    for (const [app, a] of Object.entries(APPS)) {
+      const L = LABELS[lang];
+      const nav = doc => [...a.docs.map(d => `<a href="/${lang}/legal/${app}/${d}/"${d === doc ? ' aria-current="page"' : ''}>${TITLES[d][lang]}</a>`),
+        `<a href="${a.licenses(lang)}">${L.licenses}</a>`].join('');
+      const meta = a.version ? `${L.version} ${a.version}` : `${L.updated}: ${a.updated}`;
+      const pages = [['', a.docs[0]], ...a.docs.map(d => [`${d}/`, d])];
+      for (const [sub, doc] of pages) {
+        const route = `legal/${app}/${sub}`.replace(/\/$/, '');
+        const body = readFile(path.join(LEGAL, app, `${doc}.${lang}.html`));
+        const content = render(legalTemplate, {
+          page_heading: `${TITLES[doc][lang]} · ${a.name}`,
+          page_body: `<p><a href="${a.home}">← ${L.back} ${a.name}</a></p>
+      <nav class="legal-nav" aria-label="${L.texts} · ${a.name}">${nav(doc)}</nav>
+      <p class="meta">${meta}</p>
+      ${TRANSLATED[lang] ? `<p class="note">${TRANSLATED[lang]}</p>` : ''}
+${body}`,
+        });
+        const dir = path.join(langDir, route);
+        ensureDir(dir);
+        fs.writeFileSync(path.join(dir, 'index.html'), renderPage(content, {
+          page_title: `${TITLES[doc][lang]} · ${a.name} | Fikua`,
+          page_description: `${a.name}: ${TITLES[doc][lang]}`,
+          page_url: `${SITE_URL}/${lang}/${route}/`,
+          hreflang_links: hreflangFor(route),
+          lang_switcher: langSwitcher(route),
+        }));
+        allPages.push({ url: `/${lang}/${route}/`, lang });
+      }
+    }
   }
 
   // --- Root index.html: language detection redirect ---
