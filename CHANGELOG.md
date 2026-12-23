@@ -16,6 +16,7 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 - The language menu goes to the same page in the other language.
 
 ### Added
+- The legal texts of QR dinàmics and Fikua Ohvea, at `/<lang>/legal/<app>/<doc>/` (`legal/`): every Fikua application uses the texts of fikua.com (fikua-docs `docs/legal/README.md`). The texts are the published ones, unchanged.
 - "How I build" (`/ca/com-ho-faig/`, `/es/como-lo-hago/`, `/en/how-i-build/`): the SDD cycle, the gates of each change, the tools and the decisions. It names no version, perimeter product or weakness.
 - `trust.fikua.com`, the public page of Fikua Trust, in ca, es and en (`trust/`, a second Worker). The projects page links to it.
 - Fikua Ohvea on the projects page, with links to the demo and the web wallet.

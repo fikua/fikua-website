@@ -161,6 +161,16 @@ h1, h2, h3 { font-weight: 600; text-wrap: balance; }
 .page a { color: var(--cob); text-underline-offset: 3px; }
 .page ul { padding-left: 20px; }
 .page strong { color: var(--ink); font-weight: 600; }
+.legal-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 16px 0 0; font-size: 15px; }
+.legal-nav a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+.page .meta { color: var(--faint); font-size: 14px; margin: 8px 0 0; }
+.page .note { border-left: 4px solid var(--hair2); padding: 8px 12px; background: var(--panel); font-size: 15px; }
+.page .pending { border-left: 4px solid var(--yel); padding: 8px 12px; background: #FEF3C7; color: #6B4600; }
+.page table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+.page th, .page td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--hair2); color: var(--soft); }
+.page th { color: var(--ink); font-weight: 600; }
+.page .tbl, .page table { overflow-x: auto; }
+@media (max-width: 640px) { .page table { display: block; overflow-x: auto; } }
 .code404 { font-size: 15px; font-weight: 600; color: var(--red); margin: 0 0 8px; }
 
 /* ---------- Narrow screens ---------- */
