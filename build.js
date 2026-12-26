@@ -10,7 +10,7 @@ const TEMPLATES = path.join(ROOT, 'templates');
 const CONTENT = path.join(ROOT, 'content');
 const SITE_URL = 'https://fikua.com';
 const LEGAL = path.join(ROOT, 'legal');
-const { HOST, MAIL_LINK, measureTag } = require('./measure.js');
+const { HOST, MAIL_LINK, countMailLinks, measureTag } = require('./measure.js');
 const { APPS, TITLES, TRANSLATED, LABELS } = require('./legal/apps.js');
 
 // Google Calendar appointment-scheduling page (booking happens on Google's side,
@@ -206,7 +206,7 @@ function build() {
     };
 
     function renderPage(content, vars) {
-      return render(baseTemplate, { ...baseVars, ...vars, content });
+      return countMailLinks(render(baseTemplate, { ...baseVars, ...vars, content }));
     }
 
     // --- Home ---

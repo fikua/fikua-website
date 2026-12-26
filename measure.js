@@ -13,13 +13,19 @@ const WEBS = {
 // async: a slow or stopped server never holds the page or its other scripts.
 // crossorigin: the request carries and accepts no cookie.
 // data-domains: a local copy or a preview is not counted.
-// data-exclude-search: no query string, which can carry the id of an advert.
+// data-exclude-search and -hash: no query string or fragment, which can carry the
+// id of an advert.
 function measureTag(web) {
-  return `<script async src="${HOST}/script.js" crossorigin="anonymous" data-website-id="${WEBS[web]}" data-domains="${web}" data-do-not-track="true" data-exclude-search="true"></script>`;
+  return `<script async src="${HOST}/script.js" crossorigin="anonymous" data-website-id="${WEBS[web]}" data-domains="${web}" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>`;
 }
 
 // The attributes of a link to write to us. The script counts the click; without
 // the script it is an ordinary mailto link.
 const MAIL_LINK = 'href="mailto:hola@fikua.com" data-umami-event="mail"';
 
-module.exports = { HOST, MAIL_LINK, measureTag };
+// The same event on the mail links of a text that is not a template (legal texts).
+function countMailLinks(html) {
+  return html.replace(/href="mailto:hola@fikua\.com[^"]*"(?! data-umami-event)/g, '$& data-umami-event="mail"');
+}
+
+module.exports = { HOST, MAIL_LINK, countMailLinks, measureTag };
