@@ -58,7 +58,7 @@ module.exports = {
         ['Veure el codi de Fikua Sign', SIGN, 'A GitHub.'],
       ],
       limits: [
-        ['No donem certificats a tercers, de moment', "El motiu és que Fikua Trust és un laboratori. Una persona aprova cada emissió, i no hi ha suport per a gent de fora. La consola és només per a qui opera el servei."],
+        ['Fikua no dona certificats a tercers, de moment', "El motiu és que Fikua Trust és un laboratori. Una persona aprova cada emissió, i no hi ha suport per a gent de fora. La consola és només per a qui opera el servei."],
         ['El codi es pot llegir', 'És a la vista a GitHub. Per a qualsevol altre ús, com copiar-lo o instal·lar-lo, cal permís per escrit.'],
       ],
     },
@@ -116,7 +116,7 @@ module.exports = {
         ['Ver el código de Fikua Sign', SIGN, 'En GitHub.'],
       ],
       limits: [
-        ['No damos certificados a terceros, de momento', 'El motivo es que Fikua Trust es un laboratorio. Una persona aprueba cada emisión, y no hay soporte para gente de fuera. La consola es solo para quien opera el servicio.'],
+        ['Fikua no da certificados a terceros, de momento', 'El motivo es que Fikua Trust es un laboratorio. Una persona aprueba cada emisión, y no hay soporte para gente de fuera. La consola es solo para quien opera el servicio.'],
         ['El código se puede leer', 'Está a la vista en GitHub. Para cualquier otro uso, como copiarlo o instalarlo, hace falta permiso por escrito.'],
       ],
     },
@@ -174,7 +174,7 @@ module.exports = {
         ['See the code of Fikua Sign', SIGN, 'On GitHub.'],
       ],
       limits: [
-        ['We do not give certificates to third parties, for now', 'The reason is that Fikua Trust is a laboratory. A person approves every issuance, and there is no support for people from outside. The console is only for the people who operate the service.'],
+        ['Fikua gives no certificates to third parties, for now', 'The reason is that Fikua Trust is a laboratory. A person approves every issuance, and there is no support for people from outside. The console is only for the people who operate the service.'],
         ['You can read the code', 'It is in plain view on GitHub. Any other use, such as copying or installing it, needs written permission.'],
       ],
     },
