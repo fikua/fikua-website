@@ -152,7 +152,7 @@
       {
         "id": "starflux",
         "name": "Starflux",
-        "status": "En pruebas · versión 0.2",
+        "status": "En pruebas",
         "summary": "Mide el brillo de una estrella a lo largo de una noche, a partir de las fotos de un telescopio.",
         "problem": "Quien observa tránsitos de exoplanetas o estrellas variables trabaja con cientos de imágenes por noche. Starflux las mide todas y obtiene una curva de luz que se puede publicar.",
         "built": [
