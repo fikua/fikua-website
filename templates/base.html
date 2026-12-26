@@ -42,7 +42,7 @@
         <a href="/{{lang}}/#com">{{nav_how}}</a>
         <a href="/{{lang}}/#qui">{{nav_who}}</a>
       </nav>
-      <a class="btn btn-p btn-sm" href="/correu/">{{nav_call}}</a>
+      <a class="btn btn-p btn-sm" {{mail_link}}>{{nav_call}}</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="{{nav_menu}}">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 5h13M2.5 9h13M2.5 13h13"/></svg>
       </button>
@@ -52,7 +52,7 @@
       <a href="/{{lang}}/{{routes_build}}/">{{nav_build}}</a>
       <a href="/{{lang}}/#com">{{nav_how}}</a>
       <a href="/{{lang}}/#qui">{{nav_who}}</a>
-      <a class="btn btn-p" href="/correu/">{{nav_call}}</a>
+      <a class="btn btn-p" {{mail_link}}>{{nav_call}}</a>
     </nav>
   </header>
 
@@ -68,7 +68,7 @@
         <a href="/{{lang}}/{{routes_privacy}}/">{{nav_privacy}}</a>
         <a href="https://www.linkedin.com/company/fikua" rel="noopener">LinkedIn</a>
         <a href="https://github.com/fikua" rel="noopener">GitHub</a>
-        <a href="/correu/">hola@fikua.com</a>
+        <a {{mail_link}}>hola@fikua.com</a>
       </nav>
       <nav aria-label="{{nav_lang_label}}">{{lang_switcher}}</nav>
     </div>

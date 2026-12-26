@@ -7,6 +7,7 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 ## [Unreleased]
 
 ### Changed
+- fikua.com counts visits and clicks to write with Umami on our own server (`stats.fikua.com`), not with Cloudflare Web Analytics. The contact links open the mail directly: `/correu/` stays for links already sent. The privacy policy says what is kept, for fikua.com, trust.fikua.com and ohvea.fikua.com (#26).
 - The privacy policy says which Fikua sites it covers.
 - fikua.com and trust.fikua.com have the header and the one-line footer of every Fikua site (`fikua-docs/docs/brand.md`, "Webs"): palette hairline, one cobalt button, and the languages in the footer.
 - The legal notice covers every site under fikua.com, and leaves the code to the licence of each repository.

@@ -10,30 +10,19 @@ const TEMPLATES = path.join(ROOT, 'templates');
 const CONTENT = path.join(ROOT, 'content');
 const SITE_URL = 'https://fikua.com';
 const LEGAL = path.join(ROOT, 'legal');
+const { HOST, MAIL_LINK, countMailLinks, measureTag } = require('./measure.js');
 const { APPS, TITLES, TRANSLATED, LABELS } = require('./legal/apps.js');
 
 // Google Calendar appointment-scheduling page (booking happens on Google's side,
 // so the site itself collects no personal data — privacy policy stays accurate).
 const MEETING_URL = 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0wCeTN_rFOggl-Rdkw4h64vJ97xFujzh4egCdqcTi7-BgprNka-bmXpzCEGVd543Z17N7SPHna';
 
-// Cloudflare Web Analytics site token (cookieless). Public by design: it ends
-// up in the HTML. Empty = no beacon. Created in the Cloudflare dashboard
-// (Analytics & Logs > Web Analytics, host fikua.com, manual JS snippet).
-const ANALYTICS_TOKEN = '91dd8ac0653f45e7ad103fe6f3541fe3';
-
-// Contact clicks cannot be counted as events in Web Analytics, so each contact
-// link goes through a small page that loads the beacon and then redirects.
-// A page view of /trucada/ or /correu/ is one click.
+// Old addresses of the contact links. No page links to them any more; they stay
+// for links already sent, and are not measured.
 const CONTACT_REDIRECTS = [
-  // No page links to /trucada/ any more; it stays for links already sent.
   { dir: 'trucada', target: MEETING_URL },
   { dir: 'correu', target: 'mailto:hola@fikua.com' },
 ];
-
-function analyticsTag() {
-  if (!ANALYTICS_TOKEN) return '';
-  return `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>`;
-}
 
 function redirectPage(target) {
   return `<!DOCTYPE html>
@@ -44,7 +33,6 @@ function redirectPage(target) {
   <meta name="robots" content="noindex">
   <title>Fikua</title>
   <noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript>
-  ${analyticsTag()}
 </head>
 <body>
   <p><a href="${target}">Continua · Continúa · Continue</a></p>
@@ -208,7 +196,8 @@ function build() {
       ...flatten(c),
       lang,
       site_url: SITE_URL,
-      analytics: analyticsTag(),
+      analytics: measureTag('fikua.com'),
+      mail_link: MAIL_LINK,
       year: new Date().getFullYear().toString(),
       skip_to_content: skipLabel(lang),
       org_jsonld: orgJsonLd(c),
@@ -217,7 +206,7 @@ function build() {
     };
 
     function renderPage(content, vars) {
-      return render(baseTemplate, { ...baseVars, ...vars, content });
+      return countMailLinks(render(baseTemplate, { ...baseVars, ...vars, content }));
     }
 
     // --- Home ---
@@ -335,7 +324,7 @@ ${body}`,
   const rootIndex = readFile(path.join(SRC, 'index.html'));
   fs.writeFileSync(path.join(DIST, 'index.html'), rootIndex);
 
-  // --- Contact redirect pages (count clicks) ---
+  // --- Contact redirect pages ---
   for (const r of CONTACT_REDIRECTS) {
     const dir = path.join(DIST, r.dir);
     ensureDir(dir);
@@ -366,8 +355,8 @@ ${body}`,
 // Content-Security-Policy for every page. Inline scripts are allowed one by
 // one by their SHA-256 hash, computed from the built pages, so a new inline
 // script is blocked until the next build. No inline styles (style="" or
-// <style>): use classes in main.css. Cloudflare Web Analytics loads its beacon
-// from static.cloudflareinsights.com and reports to cloudflareinsights.com.
+// <style>): use classes in main.css. The visit counts load their
+// script from stats.fikua.com and report to it (measure.js).
 function inlineScriptHashes(dir) {
   const hashes = new Set();
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -390,11 +379,11 @@ function securityHeaders() {
   const scripts = [...inlineScriptHashes(DIST)].sort().join(' ');
   const csp = [
     "default-src 'self'",
-    `script-src 'self' https://static.cloudflareinsights.com ${scripts}`.trim(),
+    `script-src 'self' ${HOST} ${scripts}`.trim(),
     "style-src 'self'",
     "img-src 'self' data:",
     "font-src 'self'",
-    "connect-src 'self' https://cloudflareinsights.com",
+    `connect-src 'self' ${HOST}`,
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",

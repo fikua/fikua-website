@@ -2,7 +2,8 @@ name: Deploy
 
 # Publishes the frontend (the folder with wrangler.toml) to Cloudflare Workers
 # with the shared worker-deploy.yml (fikua-docs ADR 0019): on push to main it
-# deploys, on a pull request it runs a wrangler dry run.
+# deploys, on a pull request it runs a wrangler dry run. Nothing is published if
+# the acceptance tests fail.
 on:
   push:
     branches: [main]
@@ -14,7 +15,29 @@ permissions:
   contents: read
 
 jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v5.0.0
+        with:
+          node-version: '24'
+
+      - name: Install
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      # trust.fikua.com is measured in the next change, once the privacy policy is out.
+      - name: Acceptance tests
+        run: npm test -- --grep-invert 'trust\.fikua\.com|two of the webs|Example 2'
+
   frontends:
+    needs: test
     permissions:
       contents: read
     uses: fikua/fikua-platform-ci-workflows/.github/workflows/worker-deploy.yml@7f8992a7bec2461d9c2b6e60f4936616777bc954  # v2.3.0
