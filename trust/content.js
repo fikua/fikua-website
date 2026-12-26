@@ -1,5 +1,5 @@
 // Texts of trust.fikua.com. The ones shared with the projects page of fikua.com
-// (summary, problem, note, videos) are in ../content/<lang>.json.
+// (summary, problem, note, state, videos) are in ../content/<lang>.json.
 const PKI = 'https://pki.fikua.com';
 const CPS = 'https://pki.fikua.com/cps/';
 const SIGN = 'https://github.com/fikua/fikua-sign-service';
@@ -9,7 +9,7 @@ module.exports = {
   ca: {
     title: 'Fikua Trust: certificats i signatura remota de proves',
     skip: 'Vés al contingut principal',
-    nav: { what: 'Què és', how: 'Com funciona', videos: 'Mira els vídeos', open: 'Què és públic' },
+    nav: { open: 'Què hi pots fer', what: 'Què és', how: 'Com funciona', videos: 'Mira els vídeos' },
     by: 'Fikua Trust · un projecte de',
     hero: 'Certificats i signatures de proves que funcionen de debò',
     what: {
@@ -48,21 +48,26 @@ module.exports = {
     },
     videos: "Són gravacions d'un entorn local, amb dades inventades i autoritats d'un sol ús. No tenen so i porten subtítols.",
     open: {
-      title: 'Què és públic',
-      lead: 'La consola és només per a qui opera el servei. Tot això ho pot consultar tothom:',
+      title: 'Què hi pots fer',
+      lead: 'Tot això és públic. No cal compte ni permís per mirar-ho:',
       links: [
-        ['Certificats i CRL', PKI, 'Les autoritats, les seves empremtes i les llistes de revocació (en anglès).'],
-        ['Política de certificació', CPS, "Com s'emeten i com es revoquen els certificats (en anglès)."],
-        ['Codi de Fikua CA', CA, 'A GitHub.'],
-        ['Codi de Fikua Sign', SIGN, 'A GitHub.'],
+        ['Mirar els vídeos', '#videos', "Com s'emet i com es revoca un certificat, i com s'emet un segell."],
+        ['Consultar els certificats i les CRL', PKI, 'Les autoritats, les seves empremtes i les llistes de revocació (en anglès).'],
+        ['Llegir la política de certificació', CPS, "Com s'emeten i com es revoquen els certificats (en anglès)."],
+        ['Veure el codi de Fikua CA', CA, 'A GitHub.'],
+        ['Veure el codi de Fikua Sign', SIGN, 'A GitHub.'],
+      ],
+      limits: [
+        ['Fikua no dona certificats a tercers, de moment', "El motiu és que Fikua Trust és un laboratori. Una persona aprova cada emissió, i no hi ha suport per a gent de fora. La consola és només per a qui opera el servei."],
+        ['El codi es pot llegir', 'És a la vista a GitHub. Per a qualsevol altre ús, com copiar-lo o instal·lar-lo, cal permís per escrit.'],
       ],
     },
-    end: { title: 'Vols veure\'l en marxa?', lead: "Escriu-me i digues-me per què t'interessa. Et respon l'Oriol." },
+    end: { title: 'Tens una pregunta?', lead: "Escriu-me si vols preguntar res o comentar el projecte. Et respon l'Oriol." },
   },
   es: {
     title: 'Fikua Trust: certificados y firma remota de pruebas',
     skip: 'Saltar al contenido principal',
-    nav: { what: 'Qué es', how: 'Cómo funciona', videos: 'Mira los vídeos', open: 'Qué es público' },
+    nav: { open: 'Qué puedes hacer', what: 'Qué es', how: 'Cómo funciona', videos: 'Mira los vídeos' },
     by: 'Fikua Trust · un proyecto de',
     hero: 'Certificados y firmas de pruebas que funcionan de verdad',
     what: {
@@ -101,21 +106,26 @@ module.exports = {
     },
     videos: 'Son grabaciones de un entorno local, con datos inventados y autoridades de un solo uso. No tienen sonido y llevan subtítulos.',
     open: {
-      title: 'Qué es público',
-      lead: 'La consola es solo para quien opera el servicio. Todo esto lo puede consultar cualquiera:',
+      title: 'Qué puedes hacer',
+      lead: 'Todo esto es público. No hace falta cuenta ni permiso para mirarlo:',
       links: [
-        ['Certificados y CRL', PKI, 'Las autoridades, sus huellas y las listas de revocación (en inglés).'],
-        ['Política de certificación', CPS, 'Cómo se emiten y cómo se revocan los certificados (en inglés).'],
-        ['Código de Fikua CA', CA, 'En GitHub.'],
-        ['Código de Fikua Sign', SIGN, 'En GitHub.'],
+        ['Ver los vídeos', '#videos', 'Cómo se emite y cómo se revoca un certificado, y cómo se emite un sello.'],
+        ['Consultar los certificados y las CRL', PKI, 'Las autoridades, sus huellas y las listas de revocación (en inglés).'],
+        ['Leer la política de certificación', CPS, 'Cómo se emiten y cómo se revocan los certificados (en inglés).'],
+        ['Ver el código de Fikua CA', CA, 'En GitHub.'],
+        ['Ver el código de Fikua Sign', SIGN, 'En GitHub.'],
+      ],
+      limits: [
+        ['Fikua no da certificados a terceros, de momento', 'El motivo es que Fikua Trust es un laboratorio. Una persona aprueba cada emisión, y no hay soporte para gente de fuera. La consola es solo para quien opera el servicio.'],
+        ['El código se puede leer', 'Está a la vista en GitHub. Para cualquier otro uso, como copiarlo o instalarlo, hace falta permiso por escrito.'],
       ],
     },
-    end: { title: '¿Quieres verlo en marcha?', lead: 'Escríbeme y dime por qué te interesa. Te responde Oriol.' },
+    end: { title: '¿Tienes una pregunta?', lead: 'Escríbeme si quieres preguntar algo o comentar el proyecto. Te responde Oriol.' },
   },
   en: {
     title: 'Fikua Trust: test certificates and remote signing',
     skip: 'Skip to main content',
-    nav: { what: 'What it is', how: 'How it works', videos: 'Watch the videos', open: 'What is public' },
+    nav: { open: 'What you can do', what: 'What it is', how: 'How it works', videos: 'Watch the videos' },
     by: 'Fikua Trust · a project by',
     hero: 'Test certificates and signatures that really work',
     what: {
@@ -154,15 +164,20 @@ module.exports = {
     },
     videos: 'They were recorded in a local environment, with invented data and single-use authorities. They have captions and no sound.',
     open: {
-      title: 'What is public',
-      lead: 'The console is only for the people who operate the service. Anyone can look at all of this:',
+      title: 'What you can do',
+      lead: 'All of this is public. You need no account and no permission to look at it:',
       links: [
-        ['Certificates and CRLs', PKI, 'The authorities, their fingerprints and the revocation lists.'],
-        ['Certification policy', CPS, 'How certificates are issued and revoked.'],
-        ['Fikua CA code', CA, 'On GitHub.'],
-        ['Fikua Sign code', SIGN, 'On GitHub.'],
+        ['Watch the videos', '#videos', 'How a certificate is issued and revoked, and how a seal is issued.'],
+        ['Look up the certificates and the CRLs', PKI, 'The authorities, their fingerprints and the revocation lists.'],
+        ['Read the certification policy', CPS, 'How certificates are issued and revoked.'],
+        ['See the code of Fikua CA', CA, 'On GitHub.'],
+        ['See the code of Fikua Sign', SIGN, 'On GitHub.'],
+      ],
+      limits: [
+        ['Fikua gives no certificates to third parties, for now', 'The reason is that Fikua Trust is a laboratory. A person approves every issuance, and there is no support for people from outside. The console is only for the people who operate the service.'],
+        ['You can read the code', 'It is in plain view on GitHub. Any other use, such as copying or installing it, needs written permission.'],
       ],
     },
-    end: { title: 'Do you want to see it running?', lead: 'Write to me and tell me why it interests you. Oriol will answer.' },
+    end: { title: 'Do you have a question?', lead: 'Write to me to ask something or to talk about the project. Oriol will answer.' },
   },
 };

@@ -1,6 +1,6 @@
 // Builds trust.fikua.com into dist/. The brand (CSS, font, logo, header script),
 // the picture and the videos are those of fikua.com, copied from ../assets.
-// The texts of the project (note, videos, alt) are those of its projects page,
+// The texts of the project (note, state, videos, alt) are those of its projects page,
 // ../content/<lang>.json, so both sites say the same; the rest is in content.js.
 const fs = require('fs');
 const path = require('path');
@@ -35,7 +35,7 @@ function page(lang) {
   const site = JSON.parse(fs.readFileSync(path.join(SITE, 'content', `${lang}.json`), 'utf8'));
   const p = site.projects.items.find(i => i.id === 'fikua-trust');
   const home = `https://fikua.com/${lang}/`;
-  const nav = `<a href="#que">${t.nav.what}</a><a href="#com">${t.nav.how}</a><a href="#public">${t.nav.open}</a>`;
+  const nav = `<a href="#public">${t.nav.open}</a><a href="#que">${t.nav.what}</a><a href="#com">${t.nav.how}</a>`;
   const video = v => `
           <li><figure>
             <video controls muted playsinline preload="none" width="1280" height="800" poster="/assets/video/fikua-trust/${v.id}.webp">
@@ -85,11 +85,23 @@ function page(lang) {
   <main id="main-content">
     <section class="hero sm" aria-labelledby="t-hero">
       <div class="in">
-        <span class="status">${p.status}</span>
+        <span class="status">${p.state}</span>
         <h1 id="t-hero">${t.hero}</h1>
         <p class="sub">${p.problem}</p>
         <p class="note">${p.note}</p>
         <figure class="shot"><img src="/assets/img/projects/fikua-trust.webp" width="1280" height="800" alt="${p.alt}"></figure>
+      </div>
+    </section>
+
+    <section class="sec" id="public" aria-labelledby="t-public">
+      <div class="in">
+        <div class="intro"><h2 id="t-public">${t.open.title}</h2><p class="lead">${t.open.lead}</p></div>
+        <ul class="linklist">${t.open.links.map(([label, url, text]) => `
+          <li><a class="textlink" href="${url}" rel="noopener">${label}</a><span>${text}</span></li>`).join('')}
+        </ul>
+        <div class="two">${t.open.limits.map(([name, text]) => `
+          <div><h3>${name}</h3><p>${text}</p></div>`).join('')}
+        </div>
       </div>
     </section>
 
@@ -117,15 +129,6 @@ function page(lang) {
         <div class="intro"><h2 id="t-videos">${p.videos_title}</h2><p class="lead">${t.videos}</p></div>
         <div class="videos"><ul>${p.videos.map(video).join('')}
         </ul></div>
-      </div>
-    </section>
-
-    <section class="sec" id="public" aria-labelledby="t-public">
-      <div class="in">
-        <div class="intro"><h2 id="t-public">${t.open.title}</h2><p class="lead">${t.open.lead}</p></div>
-        <ul class="linklist">${t.open.links.map(([label, url, text]) => `
-          <li><a class="textlink" href="${url}" rel="noopener">${label}</a><span>${text}</span></li>`).join('')}
-        </ul>
       </div>
     </section>
 

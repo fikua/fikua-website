@@ -122,7 +122,7 @@ function projectDetail(p, t, lang) {
           <p class="note">${p.note}</p>` : ''}
           <h3>${t.problem}</h3><p>${p.problem}</p>
           <h3>${t.built}</h3><ul>${p.built.map(b => `<li>${b}</li>`).join('')}</ul>
-          <h3>${t.state}</h3><p>${p.state}</p>
+          <h3>${t.state}</h3><p>${p.state}</p>${p.state_note ? `<p>${p.state_note}</p>` : ''}
           <p class="plinks">${p.links.map(([label, url]) => `<a class="textlink" href="${url}" rel="noopener">${label}</a>`).join('')}</p>
         </div>${projectVideos(p, lang)}
       </div>

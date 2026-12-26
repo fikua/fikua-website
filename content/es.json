@@ -53,7 +53,8 @@
           "Una sola consola para los dos servicios, con segundo factor.",
           "Las raíces se guardan fuera de línea, en dos memorias USB."
         ],
-        "state": "Funciona en producción para los entornos de pruebas de Fikua Ohvea y de otros sistemas. Los vídeos se han grabado en un entorno local, con autoridades de un solo uso.",
+        "state": "Sandbox · en marcha para los entornos de pruebas de Fikua Ohvea y de otros sistemas",
+        "state_note": "Los vídeos se han grabado en un entorno local, con autoridades de un solo uso.",
         "videos_title": "Cómo se usa",
         "links": [
           [

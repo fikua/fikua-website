@@ -7,6 +7,7 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 ## [Unreleased]
 
 ### Changed
+- trust.fikua.com says first what a visitor can do, that Fikua gives no certificates to third parties for now, and that the code can be read but not used without written permission. It and fikua.com say the same state (#27).
 - The projects page says that Starflux is in testing, with no version number: starflux.fikua.com says the version (fikua-starflux-web#14).
 - fikua.com counts visits and clicks to write with Umami on our own server (`stats.fikua.com`), not with Cloudflare Web Analytics. The contact links open the mail directly: `/correu/` stays for links already sent. The privacy policy says what is kept, for fikua.com, trust.fikua.com and ohvea.fikua.com (#26).
 - The privacy policy says which Fikua sites it covers.

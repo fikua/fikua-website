@@ -53,7 +53,8 @@
           "Una sola consola per als dos serveis, amb segon factor.",
           "Les arrels es guarden fora de línia, en dos llapis USB."
         ],
-        "state": "Funciona en producció per als entorns de proves de Fikua Ohvea i d'altres sistemes. Els vídeos s'han gravat en un entorn local, amb autoritats d'un sol ús.",
+        "state": "Sandbox · en marxa per als entorns de proves de Fikua Ohvea i d'altres sistemes",
+        "state_note": "Els vídeos s'han gravat en un entorn local, amb autoritats d'un sol ús.",
         "videos_title": "Com es fa servir",
         "links": [
           [
