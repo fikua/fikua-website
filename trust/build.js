@@ -11,6 +11,7 @@ const DIST = path.join(ROOT, 'dist');
 const SITE_URL = 'https://trust.fikua.com';
 const LANGS = { ca: 'Català', es: 'Español', en: 'English' };
 const TEXTS = require('./content.js');
+const { HOST, MAIL_LINK, measureTag } = require('../measure.js');
 
 const SHARED = [
   'css/main.css', 'js/main.js', 'fonts', 'video/fikua-trust',
@@ -19,7 +20,7 @@ const SHARED = [
 
 // No inline script or style: the policy needs no hashes.
 const HEADERS = `/*
-  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' ${HOST}; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self' ${HOST}; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -65,6 +66,7 @@ function page(lang) {
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/trust.css">
   <script src="/assets/js/main.js" defer></script>
+  ${measureTag('trust.fikua.com')}
 </head>
 <body>
   <a href="#main-content" class="skip-link">${t.skip}</a>
@@ -130,7 +132,7 @@ function page(lang) {
     <section class="sec end" aria-labelledby="t-end">
       <div class="in">
         <div><h2 id="t-end">${t.end.title}</h2><p class="lead">${t.end.lead}</p></div>
-        <div class="acts"><a class="btn btn-p" href="mailto:hola@fikua.com">${site.hero.mail}</a></div>
+        <div class="acts"><a class="btn btn-p" ${MAIL_LINK}>${site.hero.mail}</a></div>
       </div>
     </section>
   </main>
@@ -141,7 +143,7 @@ function page(lang) {
       <nav aria-label="${site.footer.legal_title}">
         <a href="${home}${site.routes.legal}/">${site.nav.legal}</a>
         <a href="${home}${site.routes.privacy}/">${site.nav.privacy}</a>
-        <a href="mailto:hola@fikua.com">hola@fikua.com</a>
+        <a ${MAIL_LINK}>hola@fikua.com</a>
       </nav>
       <nav aria-label="${site.nav.lang_label}">${Object.entries(LANGS).map(([l, name]) => `<a href="/${l}/" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</nav>
     </div>

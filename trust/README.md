@@ -1,6 +1,6 @@
 # trust.fikua.com
 
-Public page of Fikua Trust, in Catalan, Spanish and English. Static, no Worker code, no cookies and no analytics. It is a second Cloudflare Worker of this repository: `.github/workflows/deploy.yml` publishes every folder that has a `wrangler.toml`.
+Public page of Fikua Trust, in Catalan, Spanish and English. Static, no Worker code and no cookies. It counts visits and clicks to write (`../measure.js`). It is a second Cloudflare Worker of this repository: `.github/workflows/deploy.yml` publishes every folder that has a `wrangler.toml`.
 
 ```bash
 node build.js   # emits dist/
