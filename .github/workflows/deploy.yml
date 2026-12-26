@@ -32,9 +32,8 @@ jobs:
           npm ci --ignore-scripts --no-audit --no-fund
           npx playwright install --with-deps chromium
 
-      # trust.fikua.com is measured in the next change, once the privacy policy is out.
       - name: Acceptance tests
-        run: npm test -- --grep-invert 'trust\.fikua\.com|two of the webs|Example 2'
+        run: npm test
 
   frontends:
     needs: test
