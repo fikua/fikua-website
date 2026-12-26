@@ -1,6 +1,7 @@
 // fikua/fikua-website#26: no web is measured before its privacy policy says so.
-const { test, expect } = require('./support.js');
+const { test, expect, sleep } = require('./support.js');
 const { WEBS, LANGS, routes } = require('./webs.js');
+const { CLAIMS } = require('./policy.js');
 
 const FIKUA = WEBS.find(w => w.host === 'fikua.com');
 // "There is no analytics", in the three languages.
@@ -10,6 +11,8 @@ const NO_ANALYTICS = {
   en: /\b(no|without|any)\s(?:\w+\s)?analytics/i,
 };
 const names = (text, host) => new RegExp(`(?<![\\w.-])${host.replaceAll('.', '\\.')}(?![\\w-])`).test(text);
+
+const toSentences = text => text.split(/(?<=[.!?;])\s+|\n/).filter(Boolean);
 
 // The text under each heading of the policy, and all its sentences.
 async function readPolicy(page) {
@@ -21,7 +24,7 @@ async function readPolicy(page) {
     }
     return out;
   });
-  return { sections, sentences: sections.join('\n').split(/(?<=[.!?;])\s+|\n/), measurement: sections.filter(s => s.includes('Umami')).join('\n') };
+  return { sections, sentences: toSentences(sections.join('\n')), measurement: sections.filter(s => s.includes('Umami')).join('\n') };
 }
 
 for (const lang of LANGS) {
@@ -59,6 +62,29 @@ for (const lang of LANGS) {
     await expect(visitor.page.locator('main')).not.toContainText('Cloudflare Web Analytics');
   });
 }
+
+// The policy says what the service does with the data, and does not contradict it.
+for (const lang of LANGS) {
+  for (const [claim, check] of Object.entries(CLAIMS)) {
+    test(`Never: the privacy policy says something else than what the service does: ${claim} (${lang})`, async ({ newVisitor }) => {
+      const visitor = await newVisitor();
+      await visitor.open(FIKUA, `/${lang}/${routes[lang].privacy}/`);
+      const { measurement, sentences } = await readPolicy(visitor.page);
+      const { says, contradicts } = check(toSentences(measurement), sentences, lang);
+      expect.soft(contradicts, 'sentences that say the opposite').toEqual([]);
+      expect(says, `the part about Umami says it:\n${measurement}`).toBe(true);
+    });
+  }
+}
+
+test('Never: the old address fikua.com/correu/ measured; it only opens the mail', async ({ newVisitor }) => {
+  const visitor = await newVisitor();
+  const response = await visitor.open(FIKUA, '/correu/', { waitUntil: 'commit' });
+  expect(response.status()).toBe(200);
+  await visitor.expectMailOpens();
+  await sleep(700);
+  expect(visitor.attempts, 'requests to the measurement service').toEqual([]);
+});
 
 for (const service of [undefined, 'refused', 'error 503', 'no answer']) {
   test(`Example 4: an old link to fikua.com/correu/ still opens the mail (service: ${service || 'up'})`, async ({ newVisitor }) => {
