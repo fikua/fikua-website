@@ -1,4 +1,6 @@
 /* trust.fikua.com: what main.css (fikua.com) does not have. */
+.hero .status { margin-bottom: 16px; }
+.hero .status::before { flex: none; }
 .hero .note { display: block; max-width: 62ch; margin: 28px 0 0; padding: 12px 16px; border-left: 4px solid var(--yel); border-radius: 8px; background: #FEF3C7; color: #6B4600; font-size: 15px; }
 .shot { margin: 48px 0 0; border-radius: 16px; overflow: hidden; box-shadow: 0 0 0 1px var(--hair2), var(--sh2); }
 .shot img { display: block; width: 100%; height: auto; }

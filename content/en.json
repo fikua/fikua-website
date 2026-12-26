@@ -53,7 +53,8 @@
           "One console for both services, with a second factor.",
           "The roots are kept offline, on two USB drives."
         ],
-        "state": "It runs in production for the test environments of Fikua Ohvea and other systems. The videos were recorded in a local environment, with single-use authorities.",
+        "state": "Sandbox · running for the test environments of Fikua Ohvea and other systems",
+        "state_note": "The videos were recorded in a local environment, with single-use authorities.",
         "videos_title": "How it is used",
         "links": [
           [
