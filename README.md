@@ -16,7 +16,10 @@ Corporate website for [fikua.com](https://fikua.com). Static single-page site, d
 make build      # build to dist/
 make dev        # watch mode
 make clean      # remove dist/
+npm ci && npx playwright install chromium && npm test   # acceptance tests
 ```
+
+`measure.js`: the visit counts (Umami on our own server). A web may be measured only after the published privacy policy names it.
 
 ## Structure
 

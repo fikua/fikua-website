@@ -44,7 +44,7 @@ const APPS = {
     name: 'Fikua Ohvea',
     home: 'https://ohvea.fikua.com/',
     docs: ['privacy', 'terms', 'cookies'],
-    updated: '2026-12-20',
+    updated: '2026-12-26',
     licenses: lang => `https://ohvea.fikua.com/${lang}/legal/licenses/`,
   },
 };
