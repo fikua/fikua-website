@@ -152,7 +152,7 @@
       {
         "id": "starflux",
         "name": "Starflux",
-        "status": "In testing · version 0.2",
+        "status": "In testing",
         "summary": "Measures the brightness of a star through a night, from the pictures of a telescope.",
         "problem": "People who observe exoplanet transits or variable stars work with hundreds of images a night. Starflux measures all of them and produces a light curve that can be published.",
         "built": [

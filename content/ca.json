@@ -152,7 +152,7 @@
       {
         "id": "starflux",
         "name": "Starflux",
-        "status": "En proves · versió 0.2",
+        "status": "En proves",
         "summary": "Mesura la brillantor d'una estrella al llarg d'una nit, a partir de les fotos d'un telescopi.",
         "problem": "Qui observa trànsits d'exoplanetes o estrelles variables treballa amb centenars d'imatges per nit. Starflux les mesura totes i en treu una corba de llum que es pot publicar.",
         "built": [
